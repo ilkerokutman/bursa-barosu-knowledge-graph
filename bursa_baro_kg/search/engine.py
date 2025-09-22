@@ -61,6 +61,11 @@ class SemanticSearchEngine:
         try:
             with self.driver.session() as session:
                 if entity_type:
+                    # Güvenli entity type kontrolü
+                    valid_types = ['Person', 'Organization', 'Location', 'Date', 'LegalTerm', 'Entity']
+                    if entity_type not in valid_types:
+                        entity_type = 'Entity'
+                    
                     cypher_query = f"""
                     MATCH (n:{entity_type})
                     WHERE toLower(n.name) CONTAINS toLower($query)
@@ -435,14 +440,87 @@ class SemanticSearchEngine:
                 self.cache.set(cache_key, statistics, ttl=600)
                 
                 return statistics
-                
         except Exception as e:
-            logger.error(f"İstatistik alma hatası: {e}")
+            logger.error(f"Graf istatistik hatası: {e}")
             return {}
     
+    def search_relationships(self, query: str, limit: int = 10) -> List[Dict]:
+        """
+        İlişki arama
+        
+        Args:
+            query (str): Arama sorgusu
+            limit (int): Maksimum sonuç sayısı
+            
+        Returns:
+            List[Dict]: Bulunan ilişkiler
+        """
+        try:
+            with self.driver.session() as session:
+                cypher_query = """
+                MATCH (a)-[r]->(b)
+                WHERE toLower(a.name) CONTAINS toLower($query) 
+                   OR toLower(b.name) CONTAINS toLower($query)
+                   OR toLower(type(r)) CONTAINS toLower($query)
+                RETURN a.name as entity1, type(r) as relation_type, b.name as entity2,
+                       r.confidence as confidence, r.extraction_method as method
+                ORDER BY r.confidence DESC
+                LIMIT $limit
+                """
+                
+                result = session.run(cypher_query, {'query': query, 'limit': limit})
+                
+                relationships = []
+                for record in result:
+                    relationships.append({
+                        'entity1': record['entity1'],
+                        'relation_type': record['relation_type'],
+                        'entity2': record['entity2'],
+                        'confidence': record['confidence'] or 0.5,
+                        'method': record['method'] or 'unknown'
+                    })
+                
+                logger.info(f"İlişki araması: '{query}' -> {len(relationships)} sonuç")
+                return relationships
+                
+        except Exception as e:
+            logger.error(f"İlişki arama hatası: {e}")
+            return []
+    
+    def get_graph_statistics(self) -> Dict:
+        """Graf istatistiklerini al"""
+        try:
+            with self.driver.session() as session:
+                # Toplam düğüm sayısı
+                result = session.run("MATCH (n) RETURN count(n) as total_nodes")
+                total_nodes = result.single()['total_nodes']
+                
+                # Toplam ilişki sayısı
+                result = session.run("MATCH ()-[r]->() RETURN count(r) as total_relationships")
+                total_relationships = result.single()['total_relationships']
+                
+                # Düğüm türlerine göre dağılım
+                result = session.run("""
+                    MATCH (n) 
+                    WHERE NOT 'Document' IN labels(n)
+                    RETURN labels(n)[0] as label, count(n) as count 
+                    ORDER BY count DESC
+                """)
+                node_types = {record['label']: record['count'] for record in result}
+                
+                return {
+                    'total_nodes': total_nodes,
+                    'total_relationships': total_relationships,
+                    'node_types': node_types
+                }
+                
+        except Exception as e:
+            logger.error(f"Graf istatistik hatası: {e}")
+            return {}
+
     def close(self):
         """Neo4j bağlantısını kapat"""
-        if hasattr(self, 'driver'):
+        if self.driver:
             self.driver.close()
             logger.info("Arama motoru Neo4j bağlantısı kapatıldı")
 

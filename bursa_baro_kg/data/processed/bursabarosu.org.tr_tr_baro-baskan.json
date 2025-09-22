@@ -1,44 +1,20 @@
 {
   "url": "https://bursabarosu.org.tr/tr/baro-baskan",
   "title": "BURSA BAROSU - Başkan",
-  "content": "ANA SAYFA Baro Başkan Av. Metin Öztosun Bursa Barosu Başkanı 1971 Bursa doğumlu. İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu. 1993'ten beri serbest avukatlık yapmaktadır. Bursa Barosu'nun Staj, CMK, Dergi komisyonlarında ve yayın kurulunda görev aldı. 2017 yılı Anayasa referandumu sürecinde Anayasa Komisyonu Başkanlığı görevinde bulundu. Halen aktif CMK eğitmeni olan Öztosun, Baro Bülteninde Kültür Sanat Editörlüğü yaptı. Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı. Bursa Büyükşehir Belediyesi Konservatuvarı TSM Bölümü'nü bitiren Öztosun'un, edebiyat dergilerinde yayınlanmış ve seçkilere girmiş şiirleri ve konserlerde icra ettiği kendine ait Türk Müziği besteleri bulunuyor. 2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir. Evli ve bir çocuk babasıdır. PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:15.705301",
-  "processed_at": "2025-09-22T07:41:38.597855",
+  "content": "ANA SAYFA Baro Başkan Av. Metin Öztosun Bursa Barosu Başkanı 1971 Bursa doğumlu. İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu. 1993'ten beri serbest avukatlık yapmaktadır. Bursa Barosu'nun Staj, CMK, Dergi komisyonlarında ve yayın kurulunda görev aldı. 2017 yılı Anayasa referandumu sürecinde Anayasa Komisyonu Başkanlığı görevinde bulundu. Halen aktif CMK eğitmeni olan Öztosun, Baro Bülteninde Kültür Sanat Editörlüğü yaptı. Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı. Bursa Büyükşehir Belediyesi Konservatuvarı TSM Bölümü'nü bitiren Öztosun'un, edebiyat dergilerinde yayınlanmış ve seçkilere girmiş şiirleri ve konserlerde icra ettiği kendine ait Türk Müziği besteleri bulunuyor. 2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir. Evli ve bir çocuk babasıdır. PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
+  "scraped_at": "2025-09-22T14:04:41.719732",
+  "processed_at": "2025-09-22T14:05:11.646705",
   "nlp_result": {
     "entities": [
       {
-        "text": "Baro Başkan",
+        "text": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
         "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Başkan Av"
-      },
-      {
-        "text": "ANA SAYFA Baro",
-        "label": "ORGANIZATION",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Başkan Av"
+        "sentence_idx": 11,
+        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası"
       },
       {
         "text": "Metin Öztosun Bursa",
         "label": "PERSON",
-        "sentence_idx": 1,
-        "sentence": "Metin Öztosun Bursa Barosu Başkanı 1971 Bursa doğumlu"
-      },
-      {
-        "text": "Barosu Başkanı",
-        "label": "PERSON",
-        "sentence_idx": 1,
-        "sentence": "Metin Öztosun Bursa Barosu Başkanı 1971 Bursa doğumlu"
-      },
-      {
-        "text": "Öztosun Bursa Barosu",
-        "label": "ORGANIZATION",
-        "sentence_idx": 1,
-        "sentence": "Metin Öztosun Bursa Barosu Başkanı 1971 Bursa doğumlu"
-      },
-      {
-        "text": "Bursa",
-        "label": "LOCATION",
         "sentence_idx": 1,
         "sentence": "Metin Öztosun Bursa Barosu Başkanı 1971 Bursa doğumlu"
       },
@@ -49,44 +25,8 @@
         "sentence": "İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu"
       },
       {
-        "text": "İstanbul Üniversitesi Hukuk Fakültesi",
-        "label": "ORGANIZATION",
-        "sentence_idx": 2,
-        "sentence": "İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu"
-      },
-      {
-        "text": "İstanbul",
-        "label": "LOCATION",
-        "sentence_idx": 2,
-        "sentence": "İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu"
-      },
-      {
-        "text": "Hukuk",
-        "label": "LEGAL_TERM",
-        "sentence_idx": 2,
-        "sentence": "İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu"
-      },
-      {
-        "text": "Bursa Barosu",
-        "label": "PERSON",
-        "sentence_idx": 4,
-        "sentence": "Bursa Barosu'nun Staj, CMK, Dergi komisyonlarında ve yayın kurulunda görev aldı"
-      },
-      {
-        "text": "Bursa Barosu'nun",
-        "label": "ORGANIZATION",
-        "sentence_idx": 4,
-        "sentence": "Bursa Barosu'nun Staj, CMK, Dergi komisyonlarında ve yayın kurulunda görev aldı"
-      },
-      {
         "text": "Anayasa Komisyonu Başkanlığı",
         "label": "PERSON",
-        "sentence_idx": 5,
-        "sentence": "2017 yılı Anayasa referandumu sürecinde Anayasa Komisyonu Başkanlığı görevinde bulundu"
-      },
-      {
-        "text": "Komisyonu Başkanlığı",
-        "label": "ORGANIZATION",
         "sentence_idx": 5,
         "sentence": "2017 yılı Anayasa referandumu sürecinde Anayasa Komisyonu Başkanlığı görevinde bulundu"
       },
@@ -99,12 +39,6 @@
       {
         "text": "Sanat Editörlüğü",
         "label": "PERSON",
-        "sentence_idx": 6,
-        "sentence": "Halen aktif CMK eğitmeni olan Öztosun, Baro Bülteninde Kültür Sanat Editörlüğü yaptı"
-      },
-      {
-        "text": "olan Öztosun, Baro",
-        "label": "ORGANIZATION",
         "sentence_idx": 6,
         "sentence": "Halen aktif CMK eğitmeni olan Öztosun, Baro Bülteninde Kültür Sanat Editörlüğü yaptı"
       },
@@ -127,36 +61,6 @@
         "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı"
       },
       {
-        "text": "Bursa Barosu Tiyatro",
-        "label": "PERSON",
-        "sentence_idx": 7,
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı"
-      },
-      {
-        "text": "yardımcılığı, Bursa Barosu",
-        "label": "ORGANIZATION",
-        "sentence_idx": 7,
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı"
-      },
-      {
-        "text": "ile Bursa Barosu",
-        "label": "ORGANIZATION",
-        "sentence_idx": 7,
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı"
-      },
-      {
-        "text": "Bursa Zeki Müren Kültür Sanat Derneği",
-        "label": "ORGANIZATION",
-        "sentence_idx": 7,
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı"
-      },
-      {
-        "text": "Kültür Sanat Derneği",
-        "label": "ORGANIZATION",
-        "sentence_idx": 7,
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı"
-      },
-      {
         "text": "Bursa Büyükşehir Belediyesi",
         "label": "PERSON",
         "sentence_idx": 8,
@@ -169,40 +73,46 @@
         "sentence": "Bursa Büyükşehir Belediyesi Konservatuvarı TSM Bölümü'nü bitiren Öztosun'un, edebiyat dergilerinde yayınlanmış ve seçkilere girmiş şiirleri ve konserlerde icra ettiği kendine ait Türk Müziği besteleri bulunuyor"
       },
       {
-        "text": "Bursa Barosu Yönetim",
-        "label": "PERSON",
-        "sentence_idx": 9,
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir"
-      },
-      {
-        "text": "Bursa Barosu Başkan",
-        "label": "PERSON",
-        "sentence_idx": 9,
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir"
-      },
-      {
-        "text": "Bursa Barosu Başkanlığı",
-        "label": "PERSON",
-        "sentence_idx": 9,
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir"
-      },
-      {
-        "text": "döneminde Bursa Barosu",
+        "text": "Delegeleri Bursa Barosu",
         "label": "ORGANIZATION",
-        "sentence_idx": 9,
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir"
+        "sentence_idx": 11,
+        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası"
       },
       {
-        "text": "yıllarında Bursa Barosu",
+        "text": "Bursa Zeki Müren Kültür Sanat Derneği",
         "label": "ORGANIZATION",
-        "sentence_idx": 9,
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir"
+        "sentence_idx": 7,
+        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı"
       },
       {
-        "text": "Bursa Barosu",
+        "text": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
         "label": "ORGANIZATION",
-        "sentence_idx": 9,
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir"
+        "sentence_idx": 11,
+        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası"
+      },
+      {
+        "text": "ANA SAYFA Baro",
+        "label": "ORGANIZATION",
+        "sentence_idx": 0,
+        "sentence": "ANA SAYFA Baro Başkan Av"
+      },
+      {
+        "text": "İstanbul Üniversitesi Hukuk Fakültesi",
+        "label": "ORGANIZATION",
+        "sentence_idx": 2,
+        "sentence": "İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu"
+      },
+      {
+        "text": "Komisyonu Başkanlığı",
+        "label": "ORGANIZATION",
+        "sentence_idx": 5,
+        "sentence": "2017 yılı Anayasa referandumu sürecinde Anayasa Komisyonu Başkanlığı görevinde bulundu"
+      },
+      {
+        "text": "olan Öztosun, Baro",
+        "label": "ORGANIZATION",
+        "sentence_idx": 6,
+        "sentence": "Halen aktif CMK eğitmeni olan Öztosun, Baro Bülteninde Kültür Sanat Editörlüğü yaptı"
       },
       {
         "text": "Barosu Başkanlığı",
@@ -211,108 +121,52 @@
         "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir"
       },
       {
-        "text": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri",
-        "label": "PERSON",
-        "sentence_idx": 11,
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası"
-      },
-      {
-        "text": "Baro Tarihçe Başkan",
-        "label": "PERSON",
-        "sentence_idx": 11,
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası"
-      },
-      {
-        "text": "Yönetim Kurulu Disiplin",
-        "label": "PERSON",
-        "sentence_idx": 11,
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası"
-      },
-      {
-        "text": "Kurulu Denetleme Kurulu",
-        "label": "PERSON",
-        "sentence_idx": 11,
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası"
-      },
-      {
-        "text": "Türkiye Barolar Birliği",
-        "label": "PERSON",
-        "sentence_idx": 11,
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası"
-      },
-      {
-        "text": "Temsilcilikleri Bursa Barosu",
-        "label": "PERSON",
-        "sentence_idx": 11,
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası"
-      },
-      {
-        "text": "Personeli Merkezler Komisyonlar",
-        "label": "PERSON",
-        "sentence_idx": 11,
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası"
-      },
-      {
-        "text": "Servisler Baro Meclisi",
-        "label": "PERSON",
-        "sentence_idx": 11,
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası"
-      },
-      {
-        "text": "Basın Kiti Daha",
-        "label": "PERSON",
-        "sentence_idx": 11,
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası"
-      },
-      {
-        "text": "PAYLAŞ Baro",
+        "text": "Aramızdan Ayrılanlar Baro",
         "label": "ORGANIZATION",
         "sentence_idx": 11,
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası"
+        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası"
       },
       {
-        "text": "Temsilcilikleri Bursa Barosu",
-        "label": "ORGANIZATION",
-        "sentence_idx": 11,
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası"
+        "text": "Bursa",
+        "label": "LOCATION",
+        "sentence_idx": 1,
+        "sentence": "Metin Öztosun Bursa Barosu Başkanı 1971 Bursa doğumlu"
       },
       {
-        "text": "Baro",
-        "label": "ORGANIZATION",
-        "sentence_idx": 11,
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası"
+        "text": "İstanbul",
+        "label": "LOCATION",
+        "sentence_idx": 2,
+        "sentence": "İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu"
       },
       {
-        "text": "Türkiye Barolar Birliği",
-        "label": "ORGANIZATION",
-        "sentence_idx": 11,
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası"
-      },
-      {
-        "text": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
-        "label": "ORGANIZATION",
-        "sentence_idx": 11,
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası"
+        "text": "Hukuk",
+        "label": "LEGAL_TERM",
+        "sentence_idx": 2,
+        "sentence": "İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu"
       }
     ],
     "relationships": [
       {
-        "entity1": "Baro Başkan",
+        "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
         "entity1_label": "PERSON",
         "entity2": "ANA SAYFA Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Baro Başkan Av",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Metin Öztosun Bursa",
         "entity1_label": "PERSON",
-        "entity2": "Öztosun Bursa Barosu",
+        "entity2": "Delegeleri Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "Metin Öztosun Bursa Barosu Başkanı 1971 Bursa doğumlu",
-        "sentence_idx": 1
+        "sentence_idx": 1,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Metin Öztosun Bursa",
@@ -320,35 +174,43 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "Metin Öztosun Bursa Barosu Başkanı 1971 Bursa doğumlu",
-        "sentence_idx": 1
+        "sentence_idx": 1,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Barosu Başkanı",
+        "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
         "entity1_label": "PERSON",
-        "entity2": "Öztosun Bursa Barosu",
+        "entity2": "Delegeleri Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "Metin Öztosun Bursa Barosu Başkanı 1971 Bursa doğumlu",
-        "sentence_idx": 1
+        "sentence_idx": 1,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Barosu Başkanı",
+        "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
         "entity1_label": "PERSON",
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "Metin Öztosun Bursa Barosu Başkanı 1971 Bursa doğumlu",
-        "sentence_idx": 1
+        "sentence_idx": 1,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Öztosun Bursa Barosu",
+        "entity1": "Delegeleri Bursa Barosu",
         "entity1_label": "ORGANIZATION",
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "Metin Öztosun Bursa Barosu Başkanı 1971 Bursa doğumlu",
-        "sentence_idx": 1
+        "sentence_idx": 1,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Üniversitesi Hukuk Fakültesi",
@@ -356,8 +218,10 @@
         "entity2": "İstanbul Üniversitesi Hukuk Fakültesi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu",
-        "sentence_idx": 2
+        "sentence_idx": 2,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Üniversitesi Hukuk Fakültesi",
@@ -365,8 +229,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu",
-        "sentence_idx": 2
+        "sentence_idx": 2,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Üniversitesi Hukuk Fakültesi",
@@ -374,8 +240,10 @@
         "entity2": "İstanbul",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu",
-        "sentence_idx": 2
+        "sentence_idx": 2,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Üniversitesi Hukuk Fakültesi",
@@ -383,8 +251,10 @@
         "entity2": "Hukuk",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu",
-        "sentence_idx": 2
+        "sentence_idx": 2,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "İstanbul Üniversitesi Hukuk Fakültesi",
@@ -392,8 +262,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu",
-        "sentence_idx": 2
+        "sentence_idx": 2,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "İstanbul Üniversitesi Hukuk Fakültesi",
@@ -401,8 +273,10 @@
         "entity2": "İstanbul",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu",
-        "sentence_idx": 2
+        "sentence_idx": 2,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "İstanbul Üniversitesi Hukuk Fakültesi",
@@ -410,8 +284,10 @@
         "entity2": "Hukuk",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu",
-        "sentence_idx": 2
+        "sentence_idx": 2,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa",
@@ -419,8 +295,10 @@
         "entity2": "Hukuk",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu",
-        "sentence_idx": 2
+        "sentence_idx": 2,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "İstanbul",
@@ -428,35 +306,10 @@
         "entity2": "Hukuk",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "İlk-orta öğrenimini Bursa'da tamamladı, İstanbul Üniversitesi Hukuk Fakültesi'nden mezun oldu",
-        "sentence_idx": 2
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa Barosu'nun",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Barosu'nun Staj, CMK, Dergi komisyonlarında ve yayın kurulunda görev aldı",
-        "sentence_idx": 4
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Barosu'nun Staj, CMK, Dergi komisyonlarında ve yayın kurulunda görev aldı",
-        "sentence_idx": 4
-      },
-      {
-        "entity1": "Bursa Barosu'nun",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Barosu'nun Staj, CMK, Dergi komisyonlarında ve yayın kurulunda görev aldı",
-        "sentence_idx": 4
+        "sentence_idx": 2,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Anayasa Komisyonu Başkanlığı",
@@ -464,8 +317,10 @@
         "entity2": "Komisyonu Başkanlığı",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "2017 yılı Anayasa referandumu sürecinde Anayasa Komisyonu Başkanlığı görevinde bulundu",
-        "sentence_idx": 5
+        "sentence_idx": 5,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Bülteninde Kültür",
@@ -473,8 +328,10 @@
         "entity2": "olan Öztosun, Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "Halen aktif CMK eğitmeni olan Öztosun, Baro Bülteninde Kültür Sanat Editörlüğü yaptı",
-        "sentence_idx": 6
+        "sentence_idx": 6,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Sanat Editörlüğü",
@@ -482,26 +339,21 @@
         "entity2": "olan Öztosun, Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "Halen aktif CMK eğitmeni olan Öztosun, Baro Bülteninde Kültür Sanat Editörlüğü yaptı",
-        "sentence_idx": 6
+        "sentence_idx": 6,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa Zeki Müren",
         "entity1_label": "PERSON",
-        "entity2": "yardımcılığı, Bursa Barosu",
+        "entity2": "Delegeleri Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Bursa Zeki Müren",
-        "entity1_label": "PERSON",
-        "entity2": "ile Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa Zeki Müren",
@@ -509,17 +361,10 @@
         "entity2": "Bursa Zeki Müren Kültür Sanat Derneği",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Bursa Zeki Müren",
-        "entity1_label": "PERSON",
-        "entity2": "Kültür Sanat Derneği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa Zeki Müren",
@@ -527,206 +372,87 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Kültür Sanat Derneği",
-        "entity1_label": "PERSON",
-        "entity2": "yardımcılığı, Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Kültür Sanat Derneği",
-        "entity1_label": "PERSON",
-        "entity2": "ile Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Kültür Sanat Derneği",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa Zeki Müren Kültür Sanat Derneği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Kültür Sanat Derneği",
-        "entity1_label": "PERSON",
-        "entity2": "Kültür Sanat Derneği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Kültür Sanat Derneği",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "yardımcılığı, Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "ile Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa Zeki Müren Kültür Sanat Derneği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Kültür Sanat Derneği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Korosu Koordinatörlüğü",
-        "entity1_label": "PERSON",
-        "entity2": "yardımcılığı, Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Korosu Koordinatörlüğü",
-        "entity1_label": "PERSON",
-        "entity2": "ile Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Korosu Koordinatörlüğü",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa Zeki Müren Kültür Sanat Derneği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Korosu Koordinatörlüğü",
-        "entity1_label": "PERSON",
-        "entity2": "Kültür Sanat Derneği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Korosu Koordinatörlüğü",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Bursa Barosu Tiyatro",
-        "entity1_label": "PERSON",
-        "entity2": "yardımcılığı, Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Bursa Barosu Tiyatro",
-        "entity1_label": "PERSON",
-        "entity2": "ile Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Bursa Barosu Tiyatro",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa Zeki Müren Kültür Sanat Derneği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Bursa Barosu Tiyatro",
-        "entity1_label": "PERSON",
-        "entity2": "Kültür Sanat Derneği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "Bursa Barosu Tiyatro",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "yardımcılığı, Bursa Barosu",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "ile Bursa Barosu",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa Zeki Müren Kültür Sanat Derneği",
-        "entity1_label": "ORGANIZATION",
+        "entity1_label": "PERSON",
+        "entity2": "Delegeleri Bursa Barosu",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Bursa Zeki Müren Kültür Sanat Derneği",
+        "entity1_label": "PERSON",
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Delegeleri Bursa Barosu",
+        "entity1_label": "PERSON",
+        "entity2": "Bursa Zeki Müren Kültür Sanat Derneği",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Korosu Koordinatörlüğü",
+        "entity1_label": "PERSON",
+        "entity2": "Delegeleri Bursa Barosu",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Korosu Koordinatörlüğü",
+        "entity1_label": "PERSON",
+        "entity2": "Bursa Zeki Müren Kültür Sanat Derneği",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Korosu Koordinatörlüğü",
+        "entity1_label": "PERSON",
+        "entity2": "Bursa",
+        "entity2_label": "LOCATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
+        "entity1_label": "PERSON",
+        "entity2": "Bursa Zeki Müren Kültür Sanat Derneği",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "Bursa Zeki Müren Kültür Sanat Derneği başkan yardımcılığı, Bursa Barosu TSM Korosu Koordinatörlüğü ve koristliği ile Bursa Barosu Tiyatro Topluluğu'nda da oyuncu ve idari koordinatör görevlerini yaptı",
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa Büyükşehir Belediyesi",
@@ -734,8 +460,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "Bursa Büyükşehir Belediyesi Konservatuvarı TSM Bölümü'nü bitiren Öztosun'un, edebiyat dergilerinde yayınlanmış ve seçkilere girmiş şiirleri ve konserlerde icra ettiği kendine ait Türk Müziği besteleri bulunuyor",
-        "sentence_idx": 8
+        "sentence_idx": 8,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Türk Müziği",
@@ -743,161 +471,21 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "Bursa Büyükşehir Belediyesi Konservatuvarı TSM Bölümü'nü bitiren Öztosun'un, edebiyat dergilerinde yayınlanmış ve seçkilere girmiş şiirleri ve konserlerde icra ettiği kendine ait Türk Müziği besteleri bulunuyor",
-        "sentence_idx": 8
+        "sentence_idx": 8,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Bursa Barosu Yönetim",
-        "entity1_label": "PERSON",
-        "entity2": "döneminde Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "Bursa Barosu Yönetim",
-        "entity1_label": "PERSON",
-        "entity2": "yıllarında Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "Bursa Barosu Yönetim",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "Bursa Barosu Yönetim",
+        "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
         "entity1_label": "PERSON",
         "entity2": "Barosu Başkanlığı",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "Bursa Barosu Yönetim",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "Bursa Barosu Başkan",
-        "entity1_label": "PERSON",
-        "entity2": "döneminde Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "Bursa Barosu Başkan",
-        "entity1_label": "PERSON",
-        "entity2": "yıllarında Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "Bursa Barosu Başkan",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "Bursa Barosu Başkan",
-        "entity1_label": "PERSON",
-        "entity2": "Barosu Başkanlığı",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "Bursa Barosu Başkan",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "Bursa Barosu Başkanlığı",
-        "entity1_label": "PERSON",
-        "entity2": "döneminde Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "Bursa Barosu Başkanlığı",
-        "entity1_label": "PERSON",
-        "entity2": "yıllarında Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "Bursa Barosu Başkanlığı",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "Bursa Barosu Başkanlığı",
-        "entity1_label": "PERSON",
-        "entity2": "Barosu Başkanlığı",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "Bursa Barosu Başkanlığı",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "döneminde Bursa Barosu",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "yıllarında Bursa Barosu",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
+        "sentence_idx": 9,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Barosu Başkanlığı",
@@ -905,524 +493,147 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "2016-2018 döneminde Bursa Barosu Yönetim kurulunda saymanlık, 2018-2021 yıllarında Bursa Barosu Başkan yardımcılığı, 2021-2022 yıllarında Bursa Barosu Başkanlığı yapan Öztosun halen bu görevine devam etmektedir",
-        "sentence_idx": 9
+        "sentence_idx": 9,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri",
-        "entity1_label": "PERSON",
-        "entity2": "PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri",
-        "entity1_label": "PERSON",
-        "entity2": "Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri",
+        "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
         "entity1_label": "PERSON",
         "entity2": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
+        "confidence": 0.5,
+        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
+        "sentence_idx": 11,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri",
+        "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
         "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Baro Tarihçe Başkan",
-        "entity1_label": "PERSON",
-        "entity2": "PAYLAŞ Baro",
+        "entity2": "Aramızdan Ayrılanlar Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Baro Tarihçe Başkan",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Baro Tarihçe Başkan",
-        "entity1_label": "PERSON",
-        "entity2": "Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Baro Tarihçe Başkan",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Baro Tarihçe Başkan",
-        "entity1_label": "PERSON",
-        "entity2": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Baro Tarihçe Başkan",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Yönetim Kurulu Disiplin",
-        "entity1_label": "PERSON",
-        "entity2": "PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Yönetim Kurulu Disiplin",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Yönetim Kurulu Disiplin",
-        "entity1_label": "PERSON",
-        "entity2": "Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Yönetim Kurulu Disiplin",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Yönetim Kurulu Disiplin",
-        "entity1_label": "PERSON",
-        "entity2": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Yönetim Kurulu Disiplin",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Kurulu Denetleme Kurulu",
-        "entity1_label": "PERSON",
-        "entity2": "PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Kurulu Denetleme Kurulu",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Kurulu Denetleme Kurulu",
-        "entity1_label": "PERSON",
-        "entity2": "Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Kurulu Denetleme Kurulu",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Kurulu Denetleme Kurulu",
-        "entity1_label": "PERSON",
-        "entity2": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Kurulu Denetleme Kurulu",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Türkiye Barolar Birliği",
-        "entity1_label": "PERSON",
-        "entity2": "PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Türkiye Barolar Birliği",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Türkiye Barolar Birliği",
-        "entity1_label": "PERSON",
-        "entity2": "Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Türkiye Barolar Birliği",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Türkiye Barolar Birliği",
-        "entity1_label": "PERSON",
-        "entity2": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Türkiye Barolar Birliği",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Temsilcilikleri Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Temsilcilikleri Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Temsilcilikleri Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Temsilcilikleri Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Temsilcilikleri Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Temsilcilikleri Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Personeli Merkezler Komisyonlar",
-        "entity1_label": "PERSON",
-        "entity2": "PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Personeli Merkezler Komisyonlar",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Personeli Merkezler Komisyonlar",
-        "entity1_label": "PERSON",
-        "entity2": "Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Personeli Merkezler Komisyonlar",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Personeli Merkezler Komisyonlar",
-        "entity1_label": "PERSON",
-        "entity2": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Personeli Merkezler Komisyonlar",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Servisler Baro Meclisi",
-        "entity1_label": "PERSON",
-        "entity2": "PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Servisler Baro Meclisi",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Servisler Baro Meclisi",
-        "entity1_label": "PERSON",
-        "entity2": "Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Servisler Baro Meclisi",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Servisler Baro Meclisi",
-        "entity1_label": "PERSON",
-        "entity2": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Servisler Baro Meclisi",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Basın Kiti Daha",
-        "entity1_label": "PERSON",
-        "entity2": "PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Basın Kiti Daha",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Basın Kiti Daha",
-        "entity1_label": "PERSON",
-        "entity2": "Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Basın Kiti Daha",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Basın Kiti Daha",
-        "entity1_label": "PERSON",
-        "entity2": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Basın Kiti Daha",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "PAYLAŞ Baro",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
-      },
-      {
-        "entity1": "Baro",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
+        "confidence": 0.5,
+        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
+        "sentence_idx": 11,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
+        "entity1_label": "PERSON",
+        "entity2": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
+        "sentence_idx": 11,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
+        "entity1_label": "PERSON",
+        "entity2": "Aramızdan Ayrılanlar Baro",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
+        "sentence_idx": 11,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
+        "entity1_label": "PERSON",
+        "entity2": "Bursa",
+        "entity2_label": "LOCATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
+        "sentence_idx": 11,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Aramızdan Ayrılanlar Baro",
         "entity1_label": "ORGANIZATION",
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Baro Meclisi Basın Kiti Daha Fazlası",
-        "sentence_idx": 11
+        "confidence": 0.5,
+        "sentence": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
+        "sentence_idx": 11,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Metin Öztosun Bursa",
+        "entity1_label": "PERSON",
+        "entity2": "Barosu",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "BAŞKANIDIR",
+        "confidence": 0.9,
+        "sentence": "Metin Öztosun Bursa Barosu Başkanı 1971 Bursa doğumlu",
+        "sentence_idx": 1,
+        "pattern_description": "X, Y Başkanı -> X, Y'nin başkanıdır",
+        "extraction_method": "rule_based"
       }
     ],
     "total_sentences": 12,
-    "processed_sentences": 12
+    "processed_sentences": 12,
+    "fuzzy_merge_log": [
+      {
+        "primary": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
+        "merged": [
+          "Bursa Barosu",
+          "Bursa Barosu Tiyatro",
+          "Bursa Barosu Yönetim",
+          "Bursa Barosu Başkan",
+          "Bursa Barosu Başkanlığı",
+          "Baro Başkan",
+          "Baro Tarihçe Başkan",
+          "Delegeleri Bursa Barosu",
+          "Yönetim Kurulu Disiplin",
+          "Kurulu Denetleme Kurulu",
+          "Türkiye Barolar Birliği",
+          "Personeli Merkezler Komisyonlar",
+          "Servisler Aramızdan Ayrılanlar",
+          "Baro Meclisi Basın",
+          "Kiti Daha Fazlası",
+          "Barosu Başkanı"
+        ],
+        "type": "PERSON",
+        "count": 17
+      },
+      {
+        "primary": "Delegeleri Bursa Barosu",
+        "merged": [
+          "Öztosun Bursa Barosu",
+          "Bursa Barosu",
+          "Bursa Barosu'nun",
+          "yardımcılığı, Bursa Barosu",
+          "ile Bursa Barosu",
+          "döneminde Bursa Barosu",
+          "yıllarında Bursa Barosu"
+        ],
+        "type": "ORGANIZATION",
+        "count": 8
+      },
+      {
+        "primary": "Bursa Zeki Müren Kültür Sanat Derneği",
+        "merged": [
+          "Kültür Sanat Derneği"
+        ],
+        "type": "ORGANIZATION",
+        "count": 2
+      },
+      {
+        "primary": "PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
+        "merged": [
+          "PAYLAŞ Baro",
+          "Türkiye Barolar Birliği"
+        ],
+        "type": "ORGANIZATION",
+        "count": 3
+      }
+    ]
   }
 }

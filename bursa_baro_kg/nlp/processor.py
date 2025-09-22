@@ -20,6 +20,8 @@ from config import (
 
 # Normalizasyon yardımcıları
 from nlp.normalizer import normalize_text
+from nlp.relationship_extractor import TurkishRelationshipExtractor
+from nlp.fuzzy_matcher import TurkishFuzzyMatcher
 
 # Logging ayarları
 logging.basicConfig(level=logging.INFO)
@@ -33,6 +35,12 @@ class NLPProcessor:
         """NLP Processor'ı başlat"""
         self.use_spacy = USE_SPACY
         self.use_transformers_ner = USE_TRANSFORMERS_NER
+        
+        # İlişki çıkarım motorunu başlat
+        self.relationship_extractor = TurkishRelationshipExtractor()
+        
+        # Fuzzy matcher'ı başlat
+        self.fuzzy_matcher = TurkishFuzzyMatcher(similarity_threshold=85.0)
         
         if self.use_spacy:
             try:
@@ -194,8 +202,12 @@ class NLPProcessor:
             if e['label'] in ('DATE', 'LEGAL_TERM'):
                 entities.append(e)
         
-        # Cümle bazlı ilişki: aynı cümlede geçen farklı tipte varlıklar
-        # Basit cümle bölme; ileride Stanza ile geliştirilebilir
+        # Gelişmiş ilişki çıkarımı - önce kural tabanlı
+        advanced_relationships = self.relationship_extractor.extract_relationships(text, entities)
+        relationships.extend(advanced_relationships)
+        
+        # Cümle bazlı ilişki: aynı cümlede geçen farklı tipte varlıklar (fallback)
+        # Sadece kural tabanlı çıkarımın bulamadığı ilişkiler için
         for sentence_idx, sentence in enumerate(sentences):
             s = sentence.strip()
             if len(s) < 10:
@@ -210,20 +222,31 @@ class NLPProcessor:
                     ent_local['sentence_idx'] = sentence_idx
                     ent_local['sentence'] = s
                     sent_ents.append(ent_local)
-            # farklı tiplerdeki her çiftten ilişki kur
+            
+            # farklı tiplerdeki her çiftten ilişki kur (sadece kural tabanlı bulamazsa)
             for i in range(len(sent_ents)):
                 for j in range(i + 1, len(sent_ents)):
                     e1, e2 = sent_ents[i], sent_ents[j]
                     if e1['label'] != e2['label']:
-                        relationships.append({
-                            'entity1': e1['text'],
-                            'entity1_label': e1['label'],
-                            'entity2': e2['text'],
-                            'entity2_label': e2['label'],
-                            'relation_type': 'MENTIONED_WITH',
-                            'sentence': s,
-                            'sentence_idx': sentence_idx,
-                        })
+                        # Bu ilişki zaten kural tabanlı çıkarımda bulunmuş mu kontrol et
+                        existing = any(
+                            rel['entity1'].lower() == e1['text'].lower() and 
+                            rel['entity2'].lower() == e2['text'].lower()
+                            for rel in advanced_relationships
+                        )
+                        
+                        if not existing:
+                            relationships.append({
+                                'entity1': e1['text'],
+                                'entity1_label': e1['label'],
+                                'entity2': e2['text'],
+                                'entity2_label': e2['label'],
+                                'relation_type': 'MENTIONED_WITH',
+                                'confidence': 0.5,  # Düşük güven skoru
+                                'sentence': s,
+                                'sentence_idx': sentence_idx,
+                                'extraction_method': 'co_occurrence'
+                            })
         
         # Duplicate temizliği (regex yöntemindekiyle aynı mantık)
         unique_entities = []
@@ -242,12 +265,62 @@ class NLPProcessor:
                 seen_relationships.add(key)
                 unique_relationships.append(rel)
         
-        return {
-            'entities': unique_entities,
-            'relationships': unique_relationships,
+        # Fuzzy matching uygula
+        merged_entities, merge_log = self.fuzzy_matcher.merge_similar_entities(unique_entities)
+        
+        # Birleştirilen varlıklara göre ilişkileri güncelle
+        updated_relationships = self._update_relationships_after_merge(unique_relationships, merge_log)
+        
+        result = {
+            'entities': merged_entities,
+            'relationships': updated_relationships,
             'total_sentences': len(sentences),
-            'processed_sentences': len([s for s in sentences if len(s.strip()) >= 10])
+            'processed_sentences': len([s for s in sentences if len(s.strip()) >= 10]),
+            'fuzzy_merge_log': merge_log
         }
+        
+        if merge_log:
+            logger.info(f"Fuzzy matching: {len(merge_log)} grup birleştirildi")
+        
+        return result
+    
+    def _update_relationships_after_merge(self, relationships: List[Dict], merge_log: List[Dict]) -> List[Dict]:
+        """Varlık birleştirmelerinden sonra ilişkileri güncelle"""
+        if not merge_log:
+            return relationships
+        
+        # Birleştirme haritası oluştur (eski_isim -> yeni_isim)
+        merge_map = {}
+        for merge_info in merge_log:
+            primary = merge_info['primary']
+            for merged_name in merge_info['merged']:
+                merge_map[merged_name] = primary
+        
+        updated_relationships = []
+        seen_relationships = set()
+        
+        for rel in relationships:
+            # Varlık isimlerini güncelle
+            entity1 = merge_map.get(rel['entity1'], rel['entity1'])
+            entity2 = merge_map.get(rel['entity2'], rel['entity2'])
+            
+            # Aynı varlığa işaret eden ilişkileri filtrele
+            if entity1 == entity2:
+                continue
+            
+            # Güncellenmiş ilişki oluştur
+            updated_rel = rel.copy()
+            updated_rel['entity1'] = entity1
+            updated_rel['entity2'] = entity2
+            
+            # Duplicate kontrolü
+            rel_key = (entity1.lower(), entity2.lower(), rel['relation_type'])
+            if rel_key not in seen_relationships:
+                seen_relationships.add(rel_key)
+                updated_relationships.append(updated_rel)
+        
+        logger.debug(f"İlişkiler güncellendi: {len(relationships)} -> {len(updated_relationships)}")
+        return updated_relationships
     
     def _process_with_regex(self, text: str) -> Dict:
         """Regex ile metin işleme"""
@@ -353,7 +426,7 @@ class NLPProcessor:
                     entities.append(entity)
                     sentence_entities.append(entity)
             
-            # Aynı cümlede bulunan varlıklar arasında ilişki kur
+            # Aynı cümlede bulunan varlıklar arasında ilişki kur (basit fallback)
             for i in range(len(sentence_entities)):
                 for j in range(i + 1, len(sentence_entities)):
                     entity1 = sentence_entities[i]
@@ -367,10 +440,32 @@ class NLPProcessor:
                             'entity2': entity2['text'],
                             'entity2_label': entity2['label'],
                             'relation_type': 'MENTIONED_WITH',
+                            'confidence': 0.5,  # Düşük güven skoru
                             'sentence': sentence,
-                            'sentence_idx': sentence_idx
+                            'sentence_idx': sentence_idx,
+                            'extraction_method': 'co_occurrence'
                         }
                         relationships.append(relationship)
+        
+        # Gelişmiş ilişki çıkarımı uygula
+        advanced_relationships = self.relationship_extractor.extract_relationships(text, entities)
+        
+        # Kural tabanlı ilişkileri ekle (daha yüksek öncelikle)
+        for adv_rel in advanced_relationships:
+            # Mevcut basit ilişkileri güncelle veya yeni ekle
+            existing_idx = -1
+            for i, rel in enumerate(relationships):
+                if (rel['entity1'].lower() == adv_rel['entity1'].lower() and 
+                    rel['entity2'].lower() == adv_rel['entity2'].lower()):
+                    existing_idx = i
+                    break
+            
+            if existing_idx >= 0:
+                # Mevcut ilişkiyi güncelle (kural tabanlı daha güvenilir)
+                relationships[existing_idx] = adv_rel
+            else:
+                # Yeni ilişki ekle
+                relationships.append(adv_rel)
         
         # Duplicate'leri temizle
         unique_entities = []
@@ -389,14 +484,24 @@ class NLPProcessor:
                 seen_relationships.add(rel_key)
                 unique_relationships.append(rel)
         
+        # Fuzzy matching uygula
+        merged_entities, merge_log = self.fuzzy_matcher.merge_similar_entities(unique_entities)
+        
+        # Birleştirilen varlıklara göre ilişkileri güncelle
+        updated_relationships = self._update_relationships_after_merge(unique_relationships, merge_log)
+        
         result = {
-            'entities': unique_entities,
-            'relationships': unique_relationships,
+            'entities': merged_entities,
+            'relationships': updated_relationships,
             'total_sentences': len(sentences),
-            'processed_sentences': len([s for s in sentences if len(s.strip()) >= 10])
+            'processed_sentences': len([s for s in sentences if len(s.strip()) >= 10]),
+            'fuzzy_merge_log': merge_log
         }
         
-        logger.info(f"Metin işlendi: {len(unique_entities)} varlık, {len(unique_relationships)} ilişki bulundu")
+        if merge_log:
+            logger.info(f"Fuzzy matching: {len(merge_log)} grup birleştirildi")
+        
+        logger.info(f"Metin işlendi: {len(merged_entities)} varlık, {len(updated_relationships)} ilişki bulundu")
         
         return result
 

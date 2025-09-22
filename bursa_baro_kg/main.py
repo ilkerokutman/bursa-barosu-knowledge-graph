@@ -213,11 +213,16 @@ class BursaBaroKnowledgeGraph:
                         'label': relationship['entity2_label']
                     }
                     
+                    confidence = relationship.get('confidence', 1.0)
+                    extraction_method = relationship.get('extraction_method', 'unknown')
+                    
                     self.graph_builder.create_relationship(
                         entity1, 
                         entity2, 
                         relationship['relation_type'],
-                        processed_data['url']
+                        processed_data['url'],
+                        confidence,
+                        extraction_method
                     )
                 
                 graph_count += 1

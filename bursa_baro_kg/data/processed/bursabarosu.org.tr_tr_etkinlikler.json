@@ -1,70 +1,70 @@
 {
   "url": "https://bursabarosu.org.tr/tr/etkinlikler",
   "title": "BURSA BAROSU - Etkinlikler",
-  "content": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:21.387096",
-  "processed_at": "2025-09-22T07:41:39.199132",
+  "content": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+  "scraped_at": "2025-09-22T14:04:58.958177",
+  "processed_at": "2025-09-22T14:05:12.133081",
   "nlp_result": {
     "entities": [
       {
         "text": "Etkinlikler Eğitim Merkezi",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Tiyatro Advocato Müzik",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Aktiviteleri Spor Aktiviteleri",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Ruhsat Törenleri Söyleşiler",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Ana Dizin Baro",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
-        "text": "Etkinlikler Bilgi Bankası",
+        "text": "Etkinlikler Gündem Bilgi",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Merkezi Daha Fazlası",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Ana Dizin Baro",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Etkinlikler Eğitim Merkezi",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "İletişim İlan Merkezi",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       }
     ],
     "relationships": [
@@ -74,8 +74,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Etkinlikler Eğitim Merkezi",
@@ -83,8 +85,10 @@
         "entity2": "Etkinlikler Eğitim Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Etkinlikler Eğitim Merkezi",
@@ -92,8 +96,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Tiyatro Advocato Müzik",
@@ -101,8 +107,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Tiyatro Advocato Müzik",
@@ -110,8 +118,10 @@
         "entity2": "Etkinlikler Eğitim Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Tiyatro Advocato Müzik",
@@ -119,8 +129,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Aktiviteleri Spor Aktiviteleri",
@@ -128,8 +140,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Aktiviteleri Spor Aktiviteleri",
@@ -137,8 +151,10 @@
         "entity2": "Etkinlikler Eğitim Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Aktiviteleri Spor Aktiviteleri",
@@ -146,8 +162,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ruhsat Törenleri Söyleşiler",
@@ -155,8 +173,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ruhsat Törenleri Söyleşiler",
@@ -164,8 +184,10 @@
         "entity2": "Etkinlikler Eğitim Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ruhsat Törenleri Söyleşiler",
@@ -173,8 +195,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -182,8 +206,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -191,8 +217,10 @@
         "entity2": "Etkinlikler Eğitim Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -200,35 +228,43 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "Etkinlikler Eğitim Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -236,8 +272,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -245,8 +283,10 @@
         "entity2": "Etkinlikler Eğitim Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -254,11 +294,14 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       }
     ],
     "total_sentences": 1,
-    "processed_sentences": 1
+    "processed_sentences": 1,
+    "fuzzy_merge_log": []
   }
 }

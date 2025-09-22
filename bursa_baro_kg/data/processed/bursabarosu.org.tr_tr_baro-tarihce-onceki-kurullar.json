@@ -1,34 +1,34 @@
 {
   "url": "https://bursabarosu.org.tr/tr/baro-tarihce-onceki-kurullar",
   "title": "BURSA BAROSU - Önceki Kurullar",
-  "content": "ANA SAYFA Baro Tarihçe Önceki Kurullar 2022-2024 Dönemi 2021-2022 Dönemi 2018-2021 Dönemi 2016-2018 Dönemi 2014-2016 Dönemi 2012-2014 Dönemi 2010-2012 Dönemi 2008-2010 Dönemi 2006-2008 Dönemi 2004-2006 Dönemi 2002-2004 Dönemi 2000-2002 Dönemi PAYLAŞ Tarihçe Önceki Başkanlar Önceki Kurullar Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:44.872225",
-  "processed_at": "2025-09-22T07:41:38.849371",
+  "content": "ANA SAYFA Baro Tarihçe Önceki Kurullar 2022-2024 Dönemi 2021-2022 Dönemi 2018-2021 Dönemi 2016-2018 Dönemi 2014-2016 Dönemi 2012-2014 Dönemi 2010-2012 Dönemi 2008-2010 Dönemi 2006-2008 Dönemi 2004-2006 Dönemi 2002-2004 Dönemi 2000-2002 Dönemi PAYLAŞ Tarihçe Tarihçemiz Önceki Kurullar Daha Fazlası",
+  "scraped_at": "2025-09-22T14:03:52.050539",
+  "processed_at": "2025-09-22T14:05:12.137928",
   "nlp_result": {
     "entities": [
       {
         "text": "Baro Tarihçe Önceki",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Önceki Kurullar 2022-2024 Dönemi 2021-2022 Dönemi 2018-2021 Dönemi 2016-2018 Dönemi 2014-2016 Dönemi 2012-2014 Dönemi 2010-2012 Dönemi 2008-2010 Dönemi 2006-2008 Dönemi 2004-2006 Dönemi 2002-2004 Dönemi 2000-2002 Dönemi PAYLAŞ Tarihçe Önceki Başkanlar Önceki Kurullar Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Tarihçe Önceki Kurullar 2022-2024 Dönemi 2021-2022 Dönemi 2018-2021 Dönemi 2016-2018 Dönemi 2014-2016 Dönemi 2012-2014 Dönemi 2010-2012 Dönemi 2008-2010 Dönemi 2006-2008 Dönemi 2004-2006 Dönemi 2002-2004 Dönemi 2000-2002 Dönemi PAYLAŞ Tarihçe Tarihçemiz Önceki Kurullar Daha Fazlası"
       },
       {
-        "text": "Tarihçe Önceki Başkanlar",
+        "text": "Tarihçe Tarihçemiz Önceki",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Önceki Kurullar 2022-2024 Dönemi 2021-2022 Dönemi 2018-2021 Dönemi 2016-2018 Dönemi 2014-2016 Dönemi 2012-2014 Dönemi 2010-2012 Dönemi 2008-2010 Dönemi 2006-2008 Dönemi 2004-2006 Dönemi 2002-2004 Dönemi 2000-2002 Dönemi PAYLAŞ Tarihçe Önceki Başkanlar Önceki Kurullar Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Tarihçe Önceki Kurullar 2022-2024 Dönemi 2021-2022 Dönemi 2018-2021 Dönemi 2016-2018 Dönemi 2014-2016 Dönemi 2012-2014 Dönemi 2010-2012 Dönemi 2008-2010 Dönemi 2006-2008 Dönemi 2004-2006 Dönemi 2002-2004 Dönemi 2000-2002 Dönemi PAYLAŞ Tarihçe Tarihçemiz Önceki Kurullar Daha Fazlası"
       },
       {
-        "text": "Önceki Kurullar Daha",
+        "text": "Kurullar Daha Fazlası",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Önceki Kurullar 2022-2024 Dönemi 2021-2022 Dönemi 2018-2021 Dönemi 2016-2018 Dönemi 2014-2016 Dönemi 2012-2014 Dönemi 2010-2012 Dönemi 2008-2010 Dönemi 2006-2008 Dönemi 2004-2006 Dönemi 2002-2004 Dönemi 2000-2002 Dönemi PAYLAŞ Tarihçe Önceki Başkanlar Önceki Kurullar Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Tarihçe Önceki Kurullar 2022-2024 Dönemi 2021-2022 Dönemi 2018-2021 Dönemi 2016-2018 Dönemi 2014-2016 Dönemi 2012-2014 Dönemi 2010-2012 Dönemi 2008-2010 Dönemi 2006-2008 Dönemi 2004-2006 Dönemi 2002-2004 Dönemi 2000-2002 Dönemi PAYLAŞ Tarihçe Tarihçemiz Önceki Kurullar Daha Fazlası"
       },
       {
         "text": "ANA SAYFA Baro",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Önceki Kurullar 2022-2024 Dönemi 2021-2022 Dönemi 2018-2021 Dönemi 2016-2018 Dönemi 2014-2016 Dönemi 2012-2014 Dönemi 2010-2012 Dönemi 2008-2010 Dönemi 2006-2008 Dönemi 2004-2006 Dönemi 2002-2004 Dönemi 2000-2002 Dönemi PAYLAŞ Tarihçe Önceki Başkanlar Önceki Kurullar Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Tarihçe Önceki Kurullar 2022-2024 Dönemi 2021-2022 Dönemi 2018-2021 Dönemi 2016-2018 Dönemi 2014-2016 Dönemi 2012-2014 Dönemi 2010-2012 Dönemi 2008-2010 Dönemi 2006-2008 Dönemi 2004-2006 Dönemi 2002-2004 Dönemi 2000-2002 Dönemi PAYLAŞ Tarihçe Tarihçemiz Önceki Kurullar Daha Fazlası"
       }
     ],
     "relationships": [
@@ -38,29 +38,36 @@
         "entity2": "ANA SAYFA Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Önceki Kurullar 2022-2024 Dönemi 2021-2022 Dönemi 2018-2021 Dönemi 2016-2018 Dönemi 2014-2016 Dönemi 2012-2014 Dönemi 2010-2012 Dönemi 2008-2010 Dönemi 2006-2008 Dönemi 2004-2006 Dönemi 2002-2004 Dönemi 2000-2002 Dönemi PAYLAŞ Tarihçe Önceki Başkanlar Önceki Kurullar Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Önceki Kurullar 2022-2024 Dönemi 2021-2022 Dönemi 2018-2021 Dönemi 2016-2018 Dönemi 2014-2016 Dönemi 2012-2014 Dönemi 2010-2012 Dönemi 2008-2010 Dönemi 2006-2008 Dönemi 2004-2006 Dönemi 2002-2004 Dönemi 2000-2002 Dönemi PAYLAŞ Tarihçe Tarihçemiz Önceki Kurullar Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Tarihçe Önceki Başkanlar",
+        "entity1": "Tarihçe Tarihçemiz Önceki",
         "entity1_label": "PERSON",
         "entity2": "ANA SAYFA Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Önceki Kurullar 2022-2024 Dönemi 2021-2022 Dönemi 2018-2021 Dönemi 2016-2018 Dönemi 2014-2016 Dönemi 2012-2014 Dönemi 2010-2012 Dönemi 2008-2010 Dönemi 2006-2008 Dönemi 2004-2006 Dönemi 2002-2004 Dönemi 2000-2002 Dönemi PAYLAŞ Tarihçe Önceki Başkanlar Önceki Kurullar Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Önceki Kurullar 2022-2024 Dönemi 2021-2022 Dönemi 2018-2021 Dönemi 2016-2018 Dönemi 2014-2016 Dönemi 2012-2014 Dönemi 2010-2012 Dönemi 2008-2010 Dönemi 2006-2008 Dönemi 2004-2006 Dönemi 2002-2004 Dönemi 2000-2002 Dönemi PAYLAŞ Tarihçe Tarihçemiz Önceki Kurullar Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Önceki Kurullar Daha",
+        "entity1": "Kurullar Daha Fazlası",
         "entity1_label": "PERSON",
         "entity2": "ANA SAYFA Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Önceki Kurullar 2022-2024 Dönemi 2021-2022 Dönemi 2018-2021 Dönemi 2016-2018 Dönemi 2014-2016 Dönemi 2012-2014 Dönemi 2010-2012 Dönemi 2008-2010 Dönemi 2006-2008 Dönemi 2004-2006 Dönemi 2002-2004 Dönemi 2000-2002 Dönemi PAYLAŞ Tarihçe Önceki Başkanlar Önceki Kurullar Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Önceki Kurullar 2022-2024 Dönemi 2021-2022 Dönemi 2018-2021 Dönemi 2016-2018 Dönemi 2014-2016 Dönemi 2012-2014 Dönemi 2010-2012 Dönemi 2008-2010 Dönemi 2006-2008 Dönemi 2004-2006 Dönemi 2002-2004 Dönemi 2000-2002 Dönemi PAYLAŞ Tarihçe Tarihçemiz Önceki Kurullar Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       }
     ],
     "total_sentences": 1,
-    "processed_sentences": 1
+    "processed_sentences": 1,
+    "fuzzy_merge_log": []
   }
 }

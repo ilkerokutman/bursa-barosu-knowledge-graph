@@ -1,58 +1,58 @@
 {
   "url": "https://bursabarosu.org.tr/tr/servisler",
   "title": "BURSA BAROSU - Servisler",
-  "content": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:30.583113",
-  "processed_at": "2025-09-22T07:41:39.343165",
+  "content": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+  "scraped_at": "2025-09-22T14:04:28.825054",
+  "processed_at": "2025-09-22T14:05:11.487661",
   "nlp_result": {
     "entities": [
       {
         "text": "Baro Servisler",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Servisi Adli Yardım",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Ana Dizin Baro",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
-        "text": "Etkinlikler Bilgi Bankası",
+        "text": "Etkinlikler Gündem Bilgi",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Merkezi Daha Fazlası",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "ANA SAYFA Baro",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Ana Dizin Baro",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "İletişim İlan Merkezi",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       }
     ],
     "relationships": [
@@ -62,8 +62,10 @@
         "entity2": "ANA SAYFA Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Servisler",
@@ -71,8 +73,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Servisler",
@@ -80,8 +84,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Servisi Adli Yardım",
@@ -89,8 +95,10 @@
         "entity2": "ANA SAYFA Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Servisi Adli Yardım",
@@ -98,8 +106,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Servisi Adli Yardım",
@@ -107,8 +117,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -116,8 +128,10 @@
         "entity2": "ANA SAYFA Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -125,8 +139,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -134,35 +150,43 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "ANA SAYFA Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -170,8 +194,10 @@
         "entity2": "ANA SAYFA Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -179,8 +205,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -188,11 +216,14 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       }
     ],
     "total_sentences": 1,
-    "processed_sentences": 1
+    "processed_sentences": 1,
+    "fuzzy_merge_log": []
   }
 }

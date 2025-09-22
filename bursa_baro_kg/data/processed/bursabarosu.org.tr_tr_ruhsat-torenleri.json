@@ -2,79 +2,13 @@
   "url": "https://bursabarosu.org.tr/tr/ruhsat-torenleri",
   "title": "BURSA BAROSU - Ruhsat Törenleri",
   "content": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4 ... 31 » PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
-  "scraped_at": "2025-09-22T07:41:38.411023",
-  "processed_at": "2025-09-22T07:41:39.334916",
+  "scraped_at": "2025-09-22T14:04:12.482449",
+  "processed_at": "2025-09-22T14:05:04.688009",
   "nlp_result": {
     "entities": [
       {
         "text": "Etkinlikler Ruhsat Törenleri",
         "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4"
-      },
-      {
-        "text": "Ruhsat Töreni",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4"
-      },
-      {
-        "text": "18 Eylül 2025",
-        "label": "DATE",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4"
-      },
-      {
-        "text": "11 Eylül 2025",
-        "label": "DATE",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4"
-      },
-      {
-        "text": "28 Ağustos 2025",
-        "label": "DATE",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4"
-      },
-      {
-        "text": "14 Ağustos 2025",
-        "label": "DATE",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4"
-      },
-      {
-        "text": "31 Temmuz 2025",
-        "label": "DATE",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4"
-      },
-      {
-        "text": "10 Temmuz 2025",
-        "label": "DATE",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4"
-      },
-      {
-        "text": "03 Temmuz 2025",
-        "label": "DATE",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4"
-      },
-      {
-        "text": "26 Haziran 2025",
-        "label": "DATE",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4"
-      },
-      {
-        "text": "12 Haziran 2025",
-        "label": "DATE",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4"
-      },
-      {
-        "text": "29 Mayıs 2025",
-        "label": "DATE",
         "sentence_idx": 0,
         "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4"
       },
@@ -103,6 +37,36 @@
         "sentence": "31 » PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası"
       },
       {
+        "text": "26 Haziran 2025",
+        "label": "DATE",
+        "sentence_idx": 0,
+        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4"
+      },
+      {
+        "text": "31 Temmuz 2025",
+        "label": "DATE",
+        "sentence_idx": 0,
+        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4"
+      },
+      {
+        "text": "18 Eylül 2025",
+        "label": "DATE",
+        "sentence_idx": 0,
+        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4"
+      },
+      {
+        "text": "28 Ağustos 2025",
+        "label": "DATE",
+        "sentence_idx": 0,
+        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4"
+      },
+      {
+        "text": "29 Mayıs 2025",
+        "label": "DATE",
+        "sentence_idx": 0,
+        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4"
+      },
+      {
         "text": "Etkinlikler Eğitim Merkezi",
         "label": "ORGANIZATION",
         "sentence_idx": 1,
@@ -116,17 +80,10 @@
         "entity2": "18 Eylül 2025",
         "entity2_label": "DATE",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Etkinlikler Ruhsat Törenleri",
-        "entity1_label": "PERSON",
-        "entity2": "11 Eylül 2025",
-        "entity2_label": "DATE",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Etkinlikler Ruhsat Törenleri",
@@ -134,17 +91,10 @@
         "entity2": "28 Ağustos 2025",
         "entity2_label": "DATE",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Etkinlikler Ruhsat Törenleri",
-        "entity1_label": "PERSON",
-        "entity2": "14 Ağustos 2025",
-        "entity2_label": "DATE",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Etkinlikler Ruhsat Törenleri",
@@ -152,26 +102,10 @@
         "entity2": "31 Temmuz 2025",
         "entity2_label": "DATE",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Etkinlikler Ruhsat Törenleri",
-        "entity1_label": "PERSON",
-        "entity2": "10 Temmuz 2025",
-        "entity2_label": "DATE",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Etkinlikler Ruhsat Törenleri",
-        "entity1_label": "PERSON",
-        "entity2": "03 Temmuz 2025",
-        "entity2_label": "DATE",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Etkinlikler Ruhsat Törenleri",
@@ -179,17 +113,10 @@
         "entity2": "26 Haziran 2025",
         "entity2_label": "DATE",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Etkinlikler Ruhsat Törenleri",
-        "entity1_label": "PERSON",
-        "entity2": "12 Haziran 2025",
-        "entity2_label": "DATE",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Etkinlikler Ruhsat Törenleri",
@@ -197,107 +124,10 @@
         "entity2": "29 Mayıs 2025",
         "entity2_label": "DATE",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ruhsat Töreni",
-        "entity1_label": "PERSON",
-        "entity2": "18 Eylül 2025",
-        "entity2_label": "DATE",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ruhsat Töreni",
-        "entity1_label": "PERSON",
-        "entity2": "11 Eylül 2025",
-        "entity2_label": "DATE",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ruhsat Töreni",
-        "entity1_label": "PERSON",
-        "entity2": "28 Ağustos 2025",
-        "entity2_label": "DATE",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ruhsat Töreni",
-        "entity1_label": "PERSON",
-        "entity2": "14 Ağustos 2025",
-        "entity2_label": "DATE",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ruhsat Töreni",
-        "entity1_label": "PERSON",
-        "entity2": "31 Temmuz 2025",
-        "entity2_label": "DATE",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ruhsat Töreni",
-        "entity1_label": "PERSON",
-        "entity2": "10 Temmuz 2025",
-        "entity2_label": "DATE",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ruhsat Töreni",
-        "entity1_label": "PERSON",
-        "entity2": "03 Temmuz 2025",
-        "entity2_label": "DATE",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ruhsat Töreni",
-        "entity1_label": "PERSON",
-        "entity2": "26 Haziran 2025",
-        "entity2_label": "DATE",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ruhsat Töreni",
-        "entity1_label": "PERSON",
-        "entity2": "12 Haziran 2025",
-        "entity2_label": "DATE",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ruhsat Töreni",
-        "entity1_label": "PERSON",
-        "entity2": "29 Mayıs 2025",
-        "entity2_label": "DATE",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Ruhsat Törenleri 18 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 11 Eylül 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 28 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 14 Ağustos 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 31 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 10 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 03 Temmuz 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 26 Haziran 2025 Ruhsat Töreni GÜNDEM RUHSAT TÖRENİ 12 Haziran 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ 29 Mayıs 2025 Ruhsat Töreni GÜNDEM HABER RUHSAT TÖRENİ « 1 2 3 4",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Etkinlikler Eğitim Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "Etkinlikler Eğitim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "31 » PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 1
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Tiyatro Advocato Müzik",
@@ -305,8 +135,10 @@
         "entity2": "Etkinlikler Eğitim Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "31 » PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 1
+        "sentence_idx": 1,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Aktiviteleri Spor Aktiviteleri",
@@ -314,8 +146,10 @@
         "entity2": "Etkinlikler Eğitim Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "31 » PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 1
+        "sentence_idx": 1,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Söyleşiler Daha Fazlası",
@@ -323,11 +157,56 @@
         "entity2": "Etkinlikler Eğitim Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "31 » PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 1
+        "sentence_idx": 1,
+        "extraction_method": "co_occurrence"
       }
     ],
     "total_sentences": 2,
-    "processed_sentences": 2
+    "processed_sentences": 2,
+    "fuzzy_merge_log": [
+      {
+        "primary": "Etkinlikler Ruhsat Törenleri",
+        "merged": [
+          "Ruhsat Töreni"
+        ],
+        "type": "PERSON",
+        "count": 2
+      },
+      {
+        "primary": "26 Haziran 2025",
+        "merged": [
+          "12 Haziran 2025"
+        ],
+        "type": "DATE",
+        "count": 2
+      },
+      {
+        "primary": "31 Temmuz 2025",
+        "merged": [
+          "10 Temmuz 2025",
+          "03 Temmuz 2025"
+        ],
+        "type": "DATE",
+        "count": 3
+      },
+      {
+        "primary": "18 Eylül 2025",
+        "merged": [
+          "11 Eylül 2025"
+        ],
+        "type": "DATE",
+        "count": 2
+      },
+      {
+        "primary": "28 Ağustos 2025",
+        "merged": [
+          "14 Ağustos 2025"
+        ],
+        "type": "DATE",
+        "count": 2
+      }
+    ]
   }
 }

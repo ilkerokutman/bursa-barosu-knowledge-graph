@@ -1,141 +1,107 @@
 {
   "url": "https://bursabarosu.org.tr/tr/baro",
   "title": "BURSA BAROSU - Baro",
-  "content": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:37.993200",
-  "processed_at": "2025-09-22T07:41:39.087467",
+  "content": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+  "scraped_at": "2025-09-22T14:04:57.494506",
+  "processed_at": "2025-09-22T14:05:04.559807",
   "nlp_result": {
     "entities": [
       {
         "text": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Baro Tarihçe Başkan",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "Yönetim Kurulu Disiplin",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "Kurulu Denetleme Kurulu",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "Türkiye Barolar Birliği",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Temsilcilikleri Bursa Barosu",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Personeli Merkezler Komisyonlar",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Servisler Aramızdan Ayrılanlar",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Baro Meclisi Basın",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Ana Dizin Baro",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
-        "text": "Etkinlikler Bilgi Bankası",
+        "text": "Etkinlikler Gündem Bilgi",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Merkezi Daha Fazlası",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "ANA SAYFA Baro",
-        "label": "ORGANIZATION",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "Temsilcilikleri Bursa Barosu",
-        "label": "ORGANIZATION",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "Aramızdan Ayrılanlar Baro",
-        "label": "ORGANIZATION",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "rılanlar Baro",
-        "label": "ORGANIZATION",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "Türkiye Barolar Birliği",
-        "label": "ORGANIZATION",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+      },
+      {
+        "text": "Aramızdan Ayrılanlar Baro",
+        "label": "ORGANIZATION",
+        "sentence_idx": 0,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+      },
+      {
+        "text": "Temsilcilikleri Bursa Barosu",
+        "label": "ORGANIZATION",
+        "sentence_idx": 0,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "İletişim İlan Merkezi",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Bursa",
         "label": "LOCATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       }
     ],
     "relationships": [
       {
         "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri",
         "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro",
+        "entity2": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri",
@@ -143,8 +109,10 @@
         "entity2": "Temsilcilikleri Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri",
@@ -152,35 +120,10 @@
         "entity2": "Aramızdan Ayrılanlar Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri",
-        "entity1_label": "PERSON",
-        "entity2": "rılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri",
@@ -188,8 +131,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri",
@@ -197,53 +142,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Tarihçe Başkan",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Tarihçe Başkan",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Tarihçe Başkan",
-        "entity1_label": "PERSON",
-        "entity2": "Aramızdan Ayrılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Tarihçe Başkan",
-        "entity1_label": "PERSON",
-        "entity2": "rılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Tarihçe Başkan",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Tarihçe Başkan",
@@ -251,8 +153,32 @@
         "entity2": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Baro Tarihçe Başkan",
+        "entity1_label": "PERSON",
+        "entity2": "Temsilcilikleri Bursa Barosu",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Baro Tarihçe Başkan",
+        "entity1_label": "PERSON",
+        "entity2": "Aramızdan Ayrılanlar Baro",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Tarihçe Başkan",
@@ -260,8 +186,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Tarihçe Başkan",
@@ -269,269 +197,54 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Yönetim Kurulu Disiplin",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Yönetim Kurulu Disiplin",
+        "entity1": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
         "entity1_label": "PERSON",
         "entity2": "Temsilcilikleri Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Yönetim Kurulu Disiplin",
+        "entity1": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
         "entity1_label": "PERSON",
         "entity2": "Aramızdan Ayrılanlar Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Yönetim Kurulu Disiplin",
-        "entity1_label": "PERSON",
-        "entity2": "rılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Yönetim Kurulu Disiplin",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Yönetim Kurulu Disiplin",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Yönetim Kurulu Disiplin",
+        "entity1": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
         "entity1_label": "PERSON",
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Yönetim Kurulu Disiplin",
+        "entity1": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
         "entity1_label": "PERSON",
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Kurulu Denetleme Kurulu",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Kurulu Denetleme Kurulu",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Kurulu Denetleme Kurulu",
-        "entity1_label": "PERSON",
-        "entity2": "Aramızdan Ayrılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Kurulu Denetleme Kurulu",
-        "entity1_label": "PERSON",
-        "entity2": "rılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Kurulu Denetleme Kurulu",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Kurulu Denetleme Kurulu",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Kurulu Denetleme Kurulu",
-        "entity1_label": "PERSON",
-        "entity2": "İletişim İlan Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Kurulu Denetleme Kurulu",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Türkiye Barolar Birliği",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Türkiye Barolar Birliği",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Türkiye Barolar Birliği",
-        "entity1_label": "PERSON",
-        "entity2": "Aramızdan Ayrılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Türkiye Barolar Birliği",
-        "entity1_label": "PERSON",
-        "entity2": "rılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Türkiye Barolar Birliği",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Türkiye Barolar Birliği",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Türkiye Barolar Birliği",
-        "entity1_label": "PERSON",
-        "entity2": "İletişim İlan Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Türkiye Barolar Birliği",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Temsilcilikleri Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Temsilcilikleri Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Temsilcilikleri Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Aramızdan Ayrılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Temsilcilikleri Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "rılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Temsilcilikleri Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Temsilcilikleri Bursa Barosu",
@@ -539,8 +252,21 @@
         "entity2": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Temsilcilikleri Bursa Barosu",
+        "entity1_label": "PERSON",
+        "entity2": "Aramızdan Ayrılanlar Baro",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Temsilcilikleri Bursa Barosu",
@@ -548,8 +274,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Temsilcilikleri Bursa Barosu",
@@ -557,53 +285,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Personeli Merkezler Komisyonlar",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Personeli Merkezler Komisyonlar",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Personeli Merkezler Komisyonlar",
-        "entity1_label": "PERSON",
-        "entity2": "Aramızdan Ayrılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Personeli Merkezler Komisyonlar",
-        "entity1_label": "PERSON",
-        "entity2": "rılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Personeli Merkezler Komisyonlar",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Personeli Merkezler Komisyonlar",
@@ -611,8 +296,32 @@
         "entity2": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Personeli Merkezler Komisyonlar",
+        "entity1_label": "PERSON",
+        "entity2": "Temsilcilikleri Bursa Barosu",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Personeli Merkezler Komisyonlar",
+        "entity1_label": "PERSON",
+        "entity2": "Aramızdan Ayrılanlar Baro",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Personeli Merkezler Komisyonlar",
@@ -620,8 +329,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Personeli Merkezler Komisyonlar",
@@ -629,53 +340,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Servisler Aramızdan Ayrılanlar",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Servisler Aramızdan Ayrılanlar",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Servisler Aramızdan Ayrılanlar",
-        "entity1_label": "PERSON",
-        "entity2": "Aramızdan Ayrılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Servisler Aramızdan Ayrılanlar",
-        "entity1_label": "PERSON",
-        "entity2": "rılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Servisler Aramızdan Ayrılanlar",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Servisler Aramızdan Ayrılanlar",
@@ -683,8 +351,32 @@
         "entity2": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Servisler Aramızdan Ayrılanlar",
+        "entity1_label": "PERSON",
+        "entity2": "Temsilcilikleri Bursa Barosu",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Servisler Aramızdan Ayrılanlar",
+        "entity1_label": "PERSON",
+        "entity2": "Aramızdan Ayrılanlar Baro",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Servisler Aramızdan Ayrılanlar",
@@ -692,8 +384,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Servisler Aramızdan Ayrılanlar",
@@ -701,53 +395,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Meclisi Basın",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Meclisi Basın",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Meclisi Basın",
-        "entity1_label": "PERSON",
-        "entity2": "Aramızdan Ayrılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Meclisi Basın",
-        "entity1_label": "PERSON",
-        "entity2": "rılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Meclisi Basın",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Meclisi Basın",
@@ -755,8 +406,32 @@
         "entity2": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Baro Meclisi Basın",
+        "entity1_label": "PERSON",
+        "entity2": "Temsilcilikleri Bursa Barosu",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Baro Meclisi Basın",
+        "entity1_label": "PERSON",
+        "entity2": "Aramızdan Ayrılanlar Baro",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Meclisi Basın",
@@ -764,8 +439,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Meclisi Basın",
@@ -773,53 +450,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ana Dizin Baro",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ana Dizin Baro",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ana Dizin Baro",
-        "entity1_label": "PERSON",
-        "entity2": "Aramızdan Ayrılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ana Dizin Baro",
-        "entity1_label": "PERSON",
-        "entity2": "rılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ana Dizin Baro",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -827,8 +461,32 @@
         "entity2": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Ana Dizin Baro",
+        "entity1_label": "PERSON",
+        "entity2": "Temsilcilikleri Bursa Barosu",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Ana Dizin Baro",
+        "entity1_label": "PERSON",
+        "entity2": "Aramızdan Ayrılanlar Baro",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -836,8 +494,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -845,125 +505,65 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Etkinlikler Bilgi Bankası",
-        "entity1_label": "PERSON",
-        "entity2": "Temsilcilikleri Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Etkinlikler Bilgi Bankası",
-        "entity1_label": "PERSON",
-        "entity2": "Aramızdan Ayrılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Etkinlikler Bilgi Bankası",
-        "entity1_label": "PERSON",
-        "entity2": "rılanlar Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Etkinlikler Bilgi Bankası",
-        "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Etkinlikler Bilgi Bankası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
-        "entity1_label": "PERSON",
-        "entity2": "İletişim İlan Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Etkinlikler Bilgi Bankası",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Merkezi Daha Fazlası",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Merkezi Daha Fazlası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "Temsilcilikleri Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Merkezi Daha Fazlası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "Aramızdan Ayrılanlar Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Merkezi Daha Fazlası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
-        "entity2": "rılanlar Baro",
+        "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Merkezi Daha Fazlası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
-        "entity2_label": "ORGANIZATION",
+        "entity2": "Bursa",
+        "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -971,8 +571,32 @@
         "entity2": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Merkezi Daha Fazlası",
+        "entity1_label": "PERSON",
+        "entity2": "Temsilcilikleri Bursa Barosu",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Merkezi Daha Fazlası",
+        "entity1_label": "PERSON",
+        "entity2": "Aramızdan Ayrılanlar Baro",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -980,8 +604,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -989,17 +615,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "ANA SAYFA Baro",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Aramızdan Ayrılanlar Baro",
@@ -1007,26 +626,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "rılanlar Baro",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "İletişim İlan Merkezi",
@@ -1034,11 +637,42 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       }
     ],
     "total_sentences": 1,
-    "processed_sentences": 1
+    "processed_sentences": 1,
+    "fuzzy_merge_log": [
+      {
+        "primary": "Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri",
+        "merged": [
+          "Yönetim Kurulu Disiplin",
+          "Kurulu Denetleme Kurulu",
+          "Türkiye Barolar Birliği"
+        ],
+        "type": "PERSON",
+        "count": 4
+      },
+      {
+        "primary": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği",
+        "merged": [
+          "ANA SAYFA Baro",
+          "Türkiye Barolar Birliği"
+        ],
+        "type": "ORGANIZATION",
+        "count": 3
+      },
+      {
+        "primary": "Aramızdan Ayrılanlar Baro",
+        "merged": [
+          "rılanlar Baro"
+        ],
+        "type": "ORGANIZATION",
+        "count": 2
+      }
+    ]
   }
 }

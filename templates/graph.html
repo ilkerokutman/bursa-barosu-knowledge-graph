@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🕸️ Bursa Barosu Bilgi Grafı - Görselleştirme</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+        
+        .header {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            background: rgba(0,0,0,0.1);
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .controls {
+            background: white;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .control-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+        }
+        
+        .btn-secondary {
+            background: #f8f9fa;
+            color: #333;
+            border: 1px solid #dee2e6;
+        }
+        
+        .btn-secondary:hover {
+            background: #e9ecef;
+        }
+        
+        #graph-container {
+            background: white;
+            margin: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+            position: relative;
+        }
+        
+        #graph-svg {
+            width: 100%;
+            height: 600px;
+            cursor: grab;
+        }
+        
+        #graph-svg:active {
+            cursor: grabbing;
+        }
+        
+        .node {
+            cursor: pointer;
+        }
+        
+        .node:hover {
+            filter: brightness(1.1);
+        }
+        
+        .link {
+            stroke: #999;
+            stroke-opacity: 0.6;
+            stroke-width: 1.5;
+        }
+        
+        .link.high-confidence {
+            stroke: #667eea;
+            stroke-width: 2.5;
+        }
+        
+        .link.medium-confidence {
+            stroke: #999;
+            stroke-width: 2;
+        }
+        
+        .link.low-confidence {
+            stroke: #ccc;
+            stroke-width: 1;
+        }
+        
+        .node-label {
+            font-size: 12px;
+            font-weight: bold;
+            text-anchor: middle;
+            dominant-baseline: middle;
+            pointer-events: none;
+            fill: white;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+        }
+        
+        .tooltip {
+            position: absolute;
+            background: rgba(0,0,0,0.8);
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 12px;
+            pointer-events: none;
+            z-index: 1000;
+            max-width: 200px;
+        }
+        
+        .legend {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(255,255,255,0.9);
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+        
+        .legend-color {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+        }
+        
+        .stats-panel {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: rgba(255,255,255,0.9);
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            min-width: 200px;
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 50px;
+            color: #667eea;
+            font-size: 18px;
+        }
+        
+        .error {
+            text-align: center;
+            padding: 50px;
+            color: #d63031;
+            font-size: 16px;
+        }
+        
+        .navigation {
+            background: rgba(255,255,255,0.1);
+            padding: 10px 20px;
+            text-align: center;
+        }
+        
+        .nav-link {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 8px 16px;
+            border-radius: 20px;
+            transition: background 0.3s;
+        }
+        
+        .nav-link:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        @media (max-width: 768px) {
+            .controls {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .control-group {
+                justify-content: center;
+            }
+            
+            #graph-svg {
+                height: 400px;
+            }
+            
+            .legend, .stats-panel {
+                position: relative;
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🕸️ Bursa Barosu Bilgi Grafı</h1>
+        <p>İnteraktif graf görselleştirme</p>
+        
+        <div class="navigation">
+            <a href="/" class="nav-link">🏠 Ana Sayfa</a>
+            <a href="/graph" class="nav-link">🕸️ Graf</a>
+            <a href="/stats" class="nav-link">📊 İstatistikler</a>
+        </div>
+    </div>
+    
+    <div class="controls">
+        <div class="control-group">
+            <input type="text" id="searchInput" placeholder="Graf içinde ara... (örn: metin öztosun, bursa)" style="padding: 10px; border: 1px solid #ddd; border-radius: 5px; width: 200px;">
+            <select id="typeFilter" style="padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+                <option value="all">Tüm Türler</option>
+                <option value="Person">👤 Kişi</option>
+                <option value="Organization">🏢 Kurum</option>
+                <option value="Location">📍 Konum</option>
+                <option value="Date">📅 Tarih</option>
+                <option value="Entity">🔹 Varlık</option>
+            </select>
+            <button class="btn btn-primary" onclick="loadGraph()">🔍 Filtrele & Yükle</button>
+        </div>
+        
+        <div class="control-group">
+            <button class="btn btn-secondary" onclick="clearFilters()">🗑️ Filtreleri Temizle</button>
+            <button class="btn btn-secondary" onclick="resetZoom()">🔍 Yakınlaştırmayı Sıfırla</button>
+        </div>
+        
+        <div class="control-group">
+            <label>Düğüm Boyutu:</label>
+            <input type="range" id="nodeSize" min="3" max="15" value="8" onchange="updateNodeSize()">
+        </div>
+        
+        <div class="control-group">
+            <label>Bağlantı Gücü:</label>
+            <input type="range" id="linkStrength" min="0.1" max="2" step="0.1" value="1" onchange="updateLinkStrength()">
+        </div>
+        
+        <div class="control-group">
+            <label>Sonuç Sayısı:</label>
+            <select id="limitSelect" style="padding: 5px; border: 1px solid #ddd; border-radius: 5px;">
+                <option value="25">25</option>
+                <option value="50" selected>50</option>
+                <option value="100">100</option>
+                <option value="200">200</option>
+            </select>
+        </div>
+        
+        <div class="control-group">
+            <label>
+                <input type="checkbox" id="showLabels" checked onchange="toggleLabels()">
+                Etiketleri Göster
+            </label>
+        </div>
+    </div>
+    
+    <div id="graph-container">
+        <div class="loading" id="loading">
+            🔄 Graf yükleniyor...
+        </div>
+        
+        <svg id="graph-svg" style="display: none;"></svg>
+        
+        <div class="stats-panel" id="statsPanel" style="display: none;">
+            <h4>📊 Graf İstatistikleri</h4>
+            <div id="statsContent"></div>
+        </div>
+        
+        <div class="legend" id="legend" style="display: none;">
+            <h4>🏷️ Düğüm Türleri</h4>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #667eea;"></div>
+                <span>👤 Kişi</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #764ba2;"></div>
+                <span>🏢 Kurum</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #f093fb;"></div>
+                <span>📍 Konum</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #4facfe;"></div>
+                <span>📅 Tarih</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #43e97b;"></div>
+                <span>🔹 Varlık</span>
+            </div>
+        </div>
+        
+        <div class="tooltip" id="tooltip" style="display: none;"></div>
+    </div>
+
+    <script>
+        let svg, g, simulation, nodes, links;
+        let nodeSize = 8;
+        let linkStrength = 1;
+        let showLabels = true;
+        
+        // SVG ve zoom setup
+        function initializeSVG() {
+            svg = d3.select("#graph-svg");
+            
+            const zoom = d3.zoom()
+                .scaleExtent([0.1, 10])
+                .on("zoom", (event) => {
+                    g.attr("transform", event.transform);
+                });
+            
+            svg.call(zoom);
+            
+            g = svg.append("g");
+        }
+        
+        // Graf yükleme
+        function loadGraph() {
+            document.getElementById('loading').style.display = 'block';
+            document.getElementById('graph-svg').style.display = 'none';
+            document.getElementById('statsPanel').style.display = 'none';
+            document.getElementById('legend').style.display = 'none';
+            
+            // Filtreleme parametrelerini al
+            const searchQuery = document.getElementById('searchInput').value.trim();
+            const typeFilter = document.getElementById('typeFilter').value;
+            const limit = document.getElementById('limitSelect').value;
+            
+            // URL parametrelerini oluştur
+            const params = new URLSearchParams();
+            if (searchQuery) params.append('query', searchQuery);
+            if (typeFilter && typeFilter !== 'all') params.append('type', typeFilter);
+            params.append('limit', limit);
+            
+            const url = '/api/graph-data?' + params.toString();
+            
+            fetch(url)
+                .then(response => response.json())
+                .then(data => {
+                    if (data.error) {
+                        showError(data.error);
+                        return;
+                    }
+                    
+                    renderGraph(data);
+                    showStats(data);
+                    showFilterInfo(data);
+                })
+                .catch(error => {
+                    showError('Graf yüklenirken hata oluştu: ' + error);
+                });
+        }
+        
+        // Graf render etme
+        function renderGraph(data) {
+            document.getElementById('loading').style.display = 'none';
+            document.getElementById('graph-svg').style.display = 'block';
+            document.getElementById('statsPanel').style.display = 'block';
+            document.getElementById('legend').style.display = 'block';
+            
+            // Önceki grafı temizle
+            g.selectAll("*").remove();
+            
+            nodes = data.nodes;
+            links = data.edges;
+            
+            // Simulation setup
+            simulation = d3.forceSimulation(nodes)
+                .force("link", d3.forceLink(links).id(d => d.id).strength(0.1))
+                .force("charge", d3.forceManyBody().strength(-300))
+                .force("center", d3.forceCenter(400, 300))
+                .force("collision", d3.forceCollide().radius(nodeSize + 5));
+            
+            // Bağlantıları çiz
+            const link = g.append("g")
+                .selectAll("line")
+                .data(links)
+                .enter().append("line")
+                .attr("class", d => `link ${getConfidenceClass(d.confidence)}`)
+                .style("stroke-width", d => Math.sqrt(d.confidence * 3));
+            
+            // Düğümleri çiz
+            const node = g.append("g")
+                .selectAll("circle")
+                .data(nodes)
+                .enter().append("circle")
+                .attr("class", d => {
+                    let classes = `node ${d.type.toLowerCase()}`;
+                    if (d.highlighted) classes += ' highlighted';
+                    return classes;
+                })
+                .attr("r", d => nodeSize + Math.sqrt(d.degree))
+                .style("fill", d => getNodeColor(d.type))
+                .style("stroke", d => d.highlighted ? '#ff6b6b' : getNodeStroke(d.type))
+                .style("stroke-width", d => d.highlighted ? '4px' : '2px')
+                .style("filter", d => d.highlighted ? 'drop-shadow(0 0 8px #ff6b6b)' : 'none')
+                .call(d3.drag()
+                    .on("start", dragstarted)
+                    .on("drag", dragged)
+                    .on("end", dragended))
+                .on("mouseover", showTooltip)
+                .on("mouseout", hideTooltip)
+                .on("click", nodeClicked);
+            
+            // Etiketler
+            const labels = g.append("g")
+                .selectAll("text")
+                .data(nodes)
+                .enter().append("text")
+                .attr("class", "node-label")
+                .text(d => d.name.length > 20 ? d.name.substring(0, 20) + "..." : d.name)
+                .style("display", showLabels ? "block" : "none");
+            
+            // Simulation tick
+            simulation.on("tick", () => {
+                link
+                    .attr("x1", d => d.source.x)
+                    .attr("y1", d => d.source.y)
+                    .attr("x2", d => d.target.x)
+                    .attr("y2", d => d.target.y);
+                
+                node
+                    .attr("cx", d => d.x)
+                    .attr("cy", d => d.y);
+                
+                labels
+                    .attr("x", d => d.x)
+                    .attr("y", d => d.y);
+            });
+        }
+        
+        // Güven seviyesi sınıfı
+        function getConfidenceClass(confidence) {
+            if (confidence > 0.8) return 'high-confidence';
+            if (confidence > 0.5) return 'medium-confidence';
+            return 'low-confidence';
+        }
+        
+        // Drag fonksiyonları
+        function dragstarted(event, d) {
+            if (!event.active) simulation.alphaTarget(0.3).restart();
+            d.fx = d.x;
+            d.fy = d.y;
+        }
+        
+        function dragged(event, d) {
+            d.fx = event.x;
+            d.fy = event.y;
+        }
+        
+        function dragended(event, d) {
+            if (!event.active) simulation.alphaTarget(0);
+            d.fx = null;
+            d.fy = null;
+        }
+        
+        // Tooltip fonksiyonları
+        function showTooltip(event, d) {
+            const tooltip = document.getElementById('tooltip');
+            tooltip.innerHTML = `
+                <strong>${d.name}</strong><br>
+                Tür: ${getTypeEmoji(d.type)} ${d.type}<br>
+                Bağlantı: ${d.degree} adet
+            `;
+            tooltip.style.display = 'block';
+            tooltip.style.left = (event.pageX + 10) + 'px';
+            tooltip.style.top = (event.pageY - 10) + 'px';
+        }
+        
+        function hideTooltip() {
+            document.getElementById('tooltip').style.display = 'none';
+        }
+        
+        // Düğüm tıklama
+        function nodeClicked(event, d) {
+            alert(`Düğüm: ${d.name}\nTür: ${d.type}\nBağlantı Sayısı: ${d.degree}`);
+        }
+        
+        // Yardımcı fonksiyonlar
+        function getTypeEmoji(type) {
+            const emojis = {
+                'Person': '👤',
+                'Organization': '🏢',
+                'Location': '📍',
+                'Date': '📅',
+                'Entity': '🔹'
+            };
+            return emojis[type] || '🔹';
+        }
+        
+        function getNodeColor(type) {
+            const colors = {
+                'Person': '#667eea',
+                'Organization': '#764ba2',
+                'Location': '#f093fb',
+                'Date': '#4facfe',
+                'Entity': '#43e97b'
+            };
+            return colors[type] || '#999999';
+        }
+        
+        function getNodeStroke(type) {
+            const strokes = {
+                'Person': '#5a6fd8',
+                'Organization': '#6a4190',
+                'Location': '#e081e9',
+                'Date': '#3d8bfe',
+                'Entity': '#38d169'
+            };
+            return strokes[type] || '#777777';
+        }
+        
+        function showStats(data) {
+            const statsContent = document.getElementById('statsContent');
+            const nodeTypes = {};
+            
+            data.nodes.forEach(node => {
+                nodeTypes[node.type] = (nodeTypes[node.type] || 0) + 1;
+            });
+            
+            let html = `
+                <div><strong>Düğüm:</strong> ${data.nodes.length}</div>
+                <div><strong>Bağlantı:</strong> ${data.edges.length}</div>
+                <hr style="margin: 10px 0;">
+            `;
+            
+            Object.entries(nodeTypes).forEach(([type, count]) => {
+                html += `<div>${getTypeEmoji(type)} ${type}: ${count}</div>`;
+            });
+            
+            statsContent.innerHTML = html;
+        }
+        
+        function showFilterInfo(data) {
+            if (data.query || data.type) {
+                const filterInfo = document.createElement('div');
+                filterInfo.id = 'filterInfo';
+                filterInfo.style.cssText = `
+                    position: absolute; top: 200px; left: 20px;
+                    background: rgba(255,107,107,0.9); color: white;
+                    padding: 10px; border-radius: 8px;
+                    font-size: 12px; max-width: 200px;
+                `;
+                
+                let html = '<strong>🔍 Aktif Filtreler:</strong><br>';
+                if (data.query) html += `Arama: "${data.query}"<br>`;
+                if (data.type && data.type !== 'all') html += `Tür: ${data.type}<br>`;
+                html += `Bulunan: ${data.total_found} düğüm`;
+                
+                filterInfo.innerHTML = html;
+                
+                // Önceki filter info'yu kaldır
+                const oldFilter = document.getElementById('filterInfo');
+                if (oldFilter) oldFilter.remove();
+                
+                document.getElementById('graph-container').appendChild(filterInfo);
+                
+                // 5 saniye sonra kaldır
+                setTimeout(() => {
+                    if (filterInfo.parentNode) filterInfo.remove();
+                }, 5000);
+            }
+        }
+        
+        function clearFilters() {
+            document.getElementById('searchInput').value = '';
+            document.getElementById('typeFilter').value = 'all';
+            document.getElementById('limitSelect').value = '50';
+            
+            // Filter info'yu kaldır
+            const filterInfo = document.getElementById('filterInfo');
+            if (filterInfo) filterInfo.remove();
+            
+            loadGraph();
+        }
+        
+        function showError(message) {
+            document.getElementById('loading').innerHTML = 
+                `<div class="error">❌ ${message}</div>`;
+        }
+        
+        // Kontrol fonksiyonları
+        function resetZoom() {
+            svg.transition().duration(750).call(
+                d3.zoom().transform,
+                d3.zoomIdentity
+            );
+        }
+        
+        function updateNodeSize() {
+            nodeSize = parseInt(document.getElementById('nodeSize').value);
+            if (simulation) {
+                g.selectAll(".node")
+                    .attr("r", d => nodeSize + Math.sqrt(d.degree))
+                    .style("fill", d => getNodeColor(d.type))
+                    .style("stroke", d => d.highlighted ? '#ff6b6b' : getNodeStroke(d.type))
+                    .style("stroke-width", d => d.highlighted ? '4px' : '2px');
+                simulation.force("collision", d3.forceCollide().radius(nodeSize + 5));
+                simulation.alpha(0.3).restart();
+            }
+        }
+        
+        function updateLinkStrength() {
+            linkStrength = parseFloat(document.getElementById('linkStrength').value);
+            if (simulation) {
+                simulation.force("link").strength(linkStrength * 0.1);
+                simulation.alpha(0.3).restart();
+            }
+        }
+        
+        function toggleLabels() {
+            showLabels = document.getElementById('showLabels').checked;
+            g.selectAll(".node-label")
+                .style("display", showLabels ? "block" : "none");
+        }
+        
+        // Sayfa yüklendiğinde
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeSVG();
+            loadGraph();
+            
+            // Enter tuşu ile arama
+            document.getElementById('searchInput').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    loadGraph();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

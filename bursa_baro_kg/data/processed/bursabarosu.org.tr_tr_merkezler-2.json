@@ -1,160 +1,106 @@
 {
   "url": "https://bursabarosu.org.tr/tr/merkezler-2",
   "title": "BURSA BAROSU - Merkezler",
-  "content": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:57.446337",
-  "processed_at": "2025-09-22T07:41:39.293231",
+  "content": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+  "scraped_at": "2025-09-22T14:04:25.844926",
+  "processed_at": "2025-09-22T14:05:04.327266",
   "nlp_result": {
     "entities": [
+      {
+        "text": "Hakları Merkezi Eğitim",
+        "label": "PERSON",
+        "sentence_idx": 0,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+      },
       {
         "text": "Baro Merkezler Avukat",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "Hakları Merkezi",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Koordinasyon Merkezi Çocuk",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "Hakları Merkezi Eğitim",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Merkezi Bursa Barosu",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "Eğitim Merkezi Genç",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Avukatlar Merkezi Kadın",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "Hakları Merkezi Staj",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "Eğitim Merkezi",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Ana Dizin Baro",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
-        "text": "Etkinlikler Bilgi Bankası",
+        "text": "Etkinlikler Gündem Bilgi",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Merkezi Daha Fazlası",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "ANA SAYFA Baro",
-        "label": "ORGANIZATION",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "Merkezi Bursa Barosu",
-        "label": "ORGANIZATION",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "Ana Dizin Baro",
-        "label": "ORGANIZATION",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Avukat Hakları Merkezi",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "ve Koordinasyon Merkezi",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
-        "text": "Koordinasyon Merkezi",
+        "text": "ANA SAYFA Baro",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
-        "text": "akları Merkezi",
+        "text": "Merkezi Bursa Barosu",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
-        "text": "Barosu Eğitim Merkezi",
+        "text": "Ana Dizin Baro",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "itim Merkezi",
-        "label": "ORGANIZATION",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
-      },
-      {
-        "text": "ukatlar Merkezi",
-        "label": "ORGANIZATION",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "İletişim İlan Merkezi",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Bursa",
         "label": "LOCATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Avukat",
         "label": "LEGAL_TERM",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       }
     ],
     "relationships": [
@@ -164,8 +110,10 @@
         "entity2": "ANA SAYFA Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Merkezler Avukat",
@@ -173,8 +121,10 @@
         "entity2": "Merkezi Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Merkezler Avukat",
@@ -182,8 +132,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Merkezler Avukat",
@@ -191,8 +143,10 @@
         "entity2": "Avukat Hakları Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Merkezler Avukat",
@@ -200,53 +154,10 @@
         "entity2": "ve Koordinasyon Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Merkezler Avukat",
-        "entity1_label": "PERSON",
-        "entity2": "Koordinasyon Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Merkezler Avukat",
-        "entity1_label": "PERSON",
-        "entity2": "akları Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Merkezler Avukat",
-        "entity1_label": "PERSON",
-        "entity2": "Barosu Eğitim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Merkezler Avukat",
-        "entity1_label": "PERSON",
-        "entity2": "itim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Merkezler Avukat",
-        "entity1_label": "PERSON",
-        "entity2": "ukatlar Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Merkezler Avukat",
@@ -254,8 +165,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Merkezler Avukat",
@@ -263,8 +176,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Merkezler Avukat",
@@ -272,242 +187,10 @@
         "entity2": "Avukat",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "Merkezi Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "Ana Dizin Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "Avukat Hakları Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "ve Koordinasyon Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "Koordinasyon Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "akları Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "Barosu Eğitim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "itim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "ukatlar Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "İletişim İlan Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "Avukat",
-        "entity2_label": "LEGAL_TERM",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Koordinasyon Merkezi Çocuk",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Koordinasyon Merkezi Çocuk",
-        "entity1_label": "PERSON",
-        "entity2": "Merkezi Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Koordinasyon Merkezi Çocuk",
-        "entity1_label": "PERSON",
-        "entity2": "Ana Dizin Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Koordinasyon Merkezi Çocuk",
-        "entity1_label": "PERSON",
-        "entity2": "Avukat Hakları Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Koordinasyon Merkezi Çocuk",
-        "entity1_label": "PERSON",
-        "entity2": "ve Koordinasyon Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Koordinasyon Merkezi Çocuk",
-        "entity1_label": "PERSON",
-        "entity2": "Koordinasyon Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Koordinasyon Merkezi Çocuk",
-        "entity1_label": "PERSON",
-        "entity2": "akları Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Koordinasyon Merkezi Çocuk",
-        "entity1_label": "PERSON",
-        "entity2": "Barosu Eğitim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Koordinasyon Merkezi Çocuk",
-        "entity1_label": "PERSON",
-        "entity2": "itim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Koordinasyon Merkezi Çocuk",
-        "entity1_label": "PERSON",
-        "entity2": "ukatlar Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Koordinasyon Merkezi Çocuk",
-        "entity1_label": "PERSON",
-        "entity2": "İletişim İlan Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Koordinasyon Merkezi Çocuk",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Koordinasyon Merkezi Çocuk",
-        "entity1_label": "PERSON",
-        "entity2": "Avukat",
-        "entity2_label": "LEGAL_TERM",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Hakları Merkezi Eğitim",
@@ -515,8 +198,10 @@
         "entity2": "ANA SAYFA Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Hakları Merkezi Eğitim",
@@ -524,8 +209,10 @@
         "entity2": "Merkezi Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Hakları Merkezi Eğitim",
@@ -533,8 +220,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Hakları Merkezi Eğitim",
@@ -542,8 +231,10 @@
         "entity2": "Avukat Hakları Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Hakları Merkezi Eğitim",
@@ -551,53 +242,10 @@
         "entity2": "ve Koordinasyon Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Eğitim",
-        "entity1_label": "PERSON",
-        "entity2": "Koordinasyon Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Eğitim",
-        "entity1_label": "PERSON",
-        "entity2": "akları Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Eğitim",
-        "entity1_label": "PERSON",
-        "entity2": "Barosu Eğitim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Eğitim",
-        "entity1_label": "PERSON",
-        "entity2": "itim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Eğitim",
-        "entity1_label": "PERSON",
-        "entity2": "ukatlar Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Hakları Merkezi Eğitim",
@@ -605,8 +253,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Hakları Merkezi Eğitim",
@@ -614,8 +264,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Hakları Merkezi Eğitim",
@@ -623,8 +275,98 @@
         "entity2": "Avukat",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Koordinasyon Merkezi Çocuk",
+        "entity1_label": "PERSON",
+        "entity2": "ANA SAYFA Baro",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Koordinasyon Merkezi Çocuk",
+        "entity1_label": "PERSON",
+        "entity2": "Merkezi Bursa Barosu",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Koordinasyon Merkezi Çocuk",
+        "entity1_label": "PERSON",
+        "entity2": "Ana Dizin Baro",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Koordinasyon Merkezi Çocuk",
+        "entity1_label": "PERSON",
+        "entity2": "Avukat Hakları Merkezi",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Koordinasyon Merkezi Çocuk",
+        "entity1_label": "PERSON",
+        "entity2": "ve Koordinasyon Merkezi",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Koordinasyon Merkezi Çocuk",
+        "entity1_label": "PERSON",
+        "entity2": "İletişim İlan Merkezi",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Koordinasyon Merkezi Çocuk",
+        "entity1_label": "PERSON",
+        "entity2": "Bursa",
+        "entity2_label": "LOCATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Koordinasyon Merkezi Çocuk",
+        "entity1_label": "PERSON",
+        "entity2": "Avukat",
+        "entity2_label": "LEGAL_TERM",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Bursa Barosu",
@@ -632,17 +374,10 @@
         "entity2": "ANA SAYFA Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Merkezi Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Merkezi Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Bursa Barosu",
@@ -650,8 +385,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Bursa Barosu",
@@ -659,8 +396,10 @@
         "entity2": "Avukat Hakları Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Bursa Barosu",
@@ -668,53 +407,10 @@
         "entity2": "ve Koordinasyon Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Merkezi Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Koordinasyon Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Merkezi Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "akları Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Merkezi Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Barosu Eğitim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Merkezi Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "itim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Merkezi Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "ukatlar Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Bursa Barosu",
@@ -722,8 +418,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Bursa Barosu",
@@ -731,8 +429,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Bursa Barosu",
@@ -740,125 +440,10 @@
         "entity2": "Avukat",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi Genç",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi Genç",
-        "entity1_label": "PERSON",
-        "entity2": "Merkezi Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi Genç",
-        "entity1_label": "PERSON",
-        "entity2": "Ana Dizin Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi Genç",
-        "entity1_label": "PERSON",
-        "entity2": "Avukat Hakları Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi Genç",
-        "entity1_label": "PERSON",
-        "entity2": "ve Koordinasyon Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi Genç",
-        "entity1_label": "PERSON",
-        "entity2": "Koordinasyon Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi Genç",
-        "entity1_label": "PERSON",
-        "entity2": "akları Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi Genç",
-        "entity1_label": "PERSON",
-        "entity2": "Barosu Eğitim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi Genç",
-        "entity1_label": "PERSON",
-        "entity2": "itim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi Genç",
-        "entity1_label": "PERSON",
-        "entity2": "ukatlar Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi Genç",
-        "entity1_label": "PERSON",
-        "entity2": "İletişim İlan Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi Genç",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi Genç",
-        "entity1_label": "PERSON",
-        "entity2": "Avukat",
-        "entity2_label": "LEGAL_TERM",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Avukatlar Merkezi Kadın",
@@ -866,8 +451,10 @@
         "entity2": "ANA SAYFA Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Avukatlar Merkezi Kadın",
@@ -875,8 +462,10 @@
         "entity2": "Merkezi Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Avukatlar Merkezi Kadın",
@@ -884,8 +473,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Avukatlar Merkezi Kadın",
@@ -893,8 +484,10 @@
         "entity2": "Avukat Hakları Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Avukatlar Merkezi Kadın",
@@ -902,53 +495,10 @@
         "entity2": "ve Koordinasyon Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Avukatlar Merkezi Kadın",
-        "entity1_label": "PERSON",
-        "entity2": "Koordinasyon Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Avukatlar Merkezi Kadın",
-        "entity1_label": "PERSON",
-        "entity2": "akları Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Avukatlar Merkezi Kadın",
-        "entity1_label": "PERSON",
-        "entity2": "Barosu Eğitim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Avukatlar Merkezi Kadın",
-        "entity1_label": "PERSON",
-        "entity2": "itim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Avukatlar Merkezi Kadın",
-        "entity1_label": "PERSON",
-        "entity2": "ukatlar Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Avukatlar Merkezi Kadın",
@@ -956,8 +506,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Avukatlar Merkezi Kadın",
@@ -965,8 +517,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Avukatlar Merkezi Kadın",
@@ -974,242 +528,10 @@
         "entity2": "Avukat",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Staj",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Staj",
-        "entity1_label": "PERSON",
-        "entity2": "Merkezi Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Staj",
-        "entity1_label": "PERSON",
-        "entity2": "Ana Dizin Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Staj",
-        "entity1_label": "PERSON",
-        "entity2": "Avukat Hakları Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Staj",
-        "entity1_label": "PERSON",
-        "entity2": "ve Koordinasyon Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Staj",
-        "entity1_label": "PERSON",
-        "entity2": "Koordinasyon Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Staj",
-        "entity1_label": "PERSON",
-        "entity2": "akları Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Staj",
-        "entity1_label": "PERSON",
-        "entity2": "Barosu Eğitim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Staj",
-        "entity1_label": "PERSON",
-        "entity2": "itim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Staj",
-        "entity1_label": "PERSON",
-        "entity2": "ukatlar Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Staj",
-        "entity1_label": "PERSON",
-        "entity2": "İletişim İlan Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Staj",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Hakları Merkezi Staj",
-        "entity1_label": "PERSON",
-        "entity2": "Avukat",
-        "entity2_label": "LEGAL_TERM",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "ANA SAYFA Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "Merkezi Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "Ana Dizin Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "Avukat Hakları Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "ve Koordinasyon Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "Koordinasyon Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "akları Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "Barosu Eğitim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "itim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "ukatlar Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "İletişim İlan Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Eğitim Merkezi",
-        "entity1_label": "PERSON",
-        "entity2": "Avukat",
-        "entity2_label": "LEGAL_TERM",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -1217,8 +539,10 @@
         "entity2": "ANA SAYFA Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -1226,17 +550,10 @@
         "entity2": "Merkezi Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ana Dizin Baro",
-        "entity1_label": "PERSON",
-        "entity2": "Ana Dizin Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -1244,8 +561,10 @@
         "entity2": "Avukat Hakları Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -1253,53 +572,10 @@
         "entity2": "ve Koordinasyon Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ana Dizin Baro",
-        "entity1_label": "PERSON",
-        "entity2": "Koordinasyon Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ana Dizin Baro",
-        "entity1_label": "PERSON",
-        "entity2": "akları Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ana Dizin Baro",
-        "entity1_label": "PERSON",
-        "entity2": "Barosu Eğitim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ana Dizin Baro",
-        "entity1_label": "PERSON",
-        "entity2": "itim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Ana Dizin Baro",
-        "entity1_label": "PERSON",
-        "entity2": "ukatlar Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -1307,8 +583,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -1316,8 +594,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -1325,125 +605,98 @@
         "entity2": "Avukat",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "ANA SAYFA Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "Merkezi Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "Avukat Hakları Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "ve Koordinasyon Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
-        "entity1_label": "PERSON",
-        "entity2": "Koordinasyon Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Etkinlikler Bilgi Bankası",
-        "entity1_label": "PERSON",
-        "entity2": "akları Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Etkinlikler Bilgi Bankası",
-        "entity1_label": "PERSON",
-        "entity2": "Barosu Eğitim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Etkinlikler Bilgi Bankası",
-        "entity1_label": "PERSON",
-        "entity2": "itim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Etkinlikler Bilgi Bankası",
-        "entity1_label": "PERSON",
-        "entity2": "ukatlar Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Etkinlikler Bilgi Bankası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "Avukat",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -1451,8 +704,10 @@
         "entity2": "ANA SAYFA Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -1460,8 +715,10 @@
         "entity2": "Merkezi Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -1469,8 +726,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -1478,8 +737,10 @@
         "entity2": "Avukat Hakları Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -1487,53 +748,10 @@
         "entity2": "ve Koordinasyon Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Merkezi Daha Fazlası",
-        "entity1_label": "PERSON",
-        "entity2": "Koordinasyon Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Merkezi Daha Fazlası",
-        "entity1_label": "PERSON",
-        "entity2": "akları Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Merkezi Daha Fazlası",
-        "entity1_label": "PERSON",
-        "entity2": "Barosu Eğitim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Merkezi Daha Fazlası",
-        "entity1_label": "PERSON",
-        "entity2": "itim Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Merkezi Daha Fazlası",
-        "entity1_label": "PERSON",
-        "entity2": "ukatlar Merkezi",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -1541,8 +759,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -1550,8 +770,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -1559,8 +781,10 @@
         "entity2": "Avukat",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "ANA SAYFA Baro",
@@ -1568,8 +792,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "ANA SAYFA Baro",
@@ -1577,8 +803,10 @@
         "entity2": "Avukat",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Avukat Hakları Merkezi",
@@ -1586,8 +814,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Avukat Hakları Merkezi",
@@ -1595,8 +825,10 @@
         "entity2": "Avukat",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "ve Koordinasyon Merkezi",
@@ -1604,8 +836,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "ve Koordinasyon Merkezi",
@@ -1613,98 +847,10 @@
         "entity2": "Avukat",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Koordinasyon Merkezi",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Koordinasyon Merkezi",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Avukat",
-        "entity2_label": "LEGAL_TERM",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "akları Merkezi",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "akları Merkezi",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Avukat",
-        "entity2_label": "LEGAL_TERM",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Barosu Eğitim Merkezi",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Barosu Eğitim Merkezi",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Avukat",
-        "entity2_label": "LEGAL_TERM",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "itim Merkezi",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "itim Merkezi",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Avukat",
-        "entity2_label": "LEGAL_TERM",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "ukatlar Merkezi",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "ukatlar Merkezi",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Avukat",
-        "entity2_label": "LEGAL_TERM",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "İletişim İlan Merkezi",
@@ -1712,8 +858,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "İletişim İlan Merkezi",
@@ -1721,8 +869,10 @@
         "entity2": "Avukat",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa",
@@ -1730,11 +880,45 @@
         "entity2": "Avukat",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Baro Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Bursa Barosu Eğitim Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       }
     ],
     "total_sentences": 1,
-    "processed_sentences": 1
+    "processed_sentences": 1,
+    "fuzzy_merge_log": [
+      {
+        "primary": "Hakları Merkezi Eğitim",
+        "merged": [
+          "Hakları Merkezi",
+          "Hakları Merkezi Staj",
+          "Eğitim Merkezi",
+          "Eğitim Merkezi Genç"
+        ],
+        "type": "PERSON",
+        "count": 5
+      },
+      {
+        "primary": "Avukat Hakları Merkezi",
+        "merged": [
+          "akları Merkezi",
+          "ukatlar Merkezi",
+          "Barosu Eğitim Merkezi",
+          "itim Merkezi"
+        ],
+        "type": "ORGANIZATION",
+        "count": 5
+      },
+      {
+        "primary": "ve Koordinasyon Merkezi",
+        "merged": [
+          "Koordinasyon Merkezi"
+        ],
+        "type": "ORGANIZATION",
+        "count": 2
+      }
+    ]
   }
 }

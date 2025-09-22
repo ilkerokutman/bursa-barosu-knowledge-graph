@@ -2,8 +2,8 @@
   "url": "https://bursabarosu.org.tr",
   "title": "BURSA BAROSU",
   "content": "BİLGİ DANIŞMA MERKEZİ Bilgi edinmenin en kısa yolu! Siz sorun, biz cevaplayalım BİLGİ EDİNME FORMUNU AÇ",
-  "scraped_at": "2025-09-19T17:35:04.259087",
-  "processed_at": "2025-09-22T07:41:38.483052",
+  "scraped_at": "2025-09-22T14:04:49.486143",
+  "processed_at": "2025-09-22T14:05:07.065721",
   "nlp_result": {
     "entities": [
       {
@@ -11,16 +11,20 @@
         "label": "ORGANIZATION",
         "sentence_idx": 0,
         "sentence": "BİLGİ DANIŞMA MERKEZİ Bilgi edinmenin en kısa yolu"
-      },
-      {
-        "text": "BİLGİ DANIŞMA",
-        "label": "ORGANIZATION",
-        "sentence_idx": 0,
-        "sentence": "BİLGİ DANIŞMA MERKEZİ Bilgi edinmenin en kısa yolu"
       }
     ],
     "relationships": [],
     "total_sentences": 2,
-    "processed_sentences": 2
+    "processed_sentences": 2,
+    "fuzzy_merge_log": [
+      {
+        "primary": "BİLGİ DANIŞMA MERKEZİ",
+        "merged": [
+          "BİLGİ DANIŞMA"
+        ],
+        "type": "ORGANIZATION",
+        "count": 2
+      }
+    ]
   }
 }

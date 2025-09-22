@@ -181,7 +181,7 @@ class GraphBuilder:
             logger.error(f"Varlık düğümü oluşturma hatası: {e}")
             return False
     
-    def create_relationship(self, entity1: Dict, entity2: Dict, relation_type: str, document_url: str = None) -> bool:
+    def create_relationship(self, entity1: Dict, entity2: Dict, relation_type: str, document_url: str, confidence: float = 1.0, extraction_method: str = 'unknown') -> bool:
         """
         İki varlık arasında ilişki oluştur
         
@@ -190,6 +190,8 @@ class GraphBuilder:
             entity2 (Dict): İkinci varlık  
             relation_type (str): İlişki türü
             document_url (str): İlişkinin bulunduğu doküman URL'i
+            confidence (float): İlişkinin güven skoru (0.0-1.0)
+            extraction_method (str): İlişki çıkarım yöntemi
             
         Returns:
             bool: Başarı durumu
@@ -209,6 +211,11 @@ class GraphBuilder:
                 MERGE (e1)-[r:{relation_type}]->(e2)
                 SET r.updated_at = datetime(),
                     r.strength = COALESCE(r.strength, 0) + 1,
+                    r.confidence = CASE 
+                        WHEN r.confidence IS NULL THEN $confidence
+                        ELSE (r.confidence + $confidence) / 2
+                    END,
+                    r.extraction_method = $extraction_method,
                     r.document_url = $document_url
                 RETURN r
                 """
@@ -216,7 +223,9 @@ class GraphBuilder:
                 result = session.run(query, {
                     'e1_key': e1_key,
                     'e2_key': e2_key,
-                    'document_url': document_url
+                    'document_url': document_url,
+                    'confidence': confidence,
+                    'extraction_method': extraction_method
                 })
                 
                 if result.single():
@@ -305,14 +314,44 @@ class GraphBuilder:
                 
                 logger.info(f"Graf istatistikleri: {stats}")
                 return stats
-                
         except Exception as e:
             logger.error(f"İstatistik alma hatası: {e}")
             return {}
     
+    def add_document_to_graph(self, url: str, title: str, content: str, entities: List[Dict], relationships: List[Dict]):
+        """Doküman ve ilişkili varlıkları grafa ekle"""
+        try:
+            # Doküman düğümü oluştur
+            document = {
+                'url': url,
+                'title': title,
+                'content': content
+            }
+            self.create_document_node(document)
+            
+            # Varlıkları ekle
+            for entity in entities:
+                self.add_entity(entity)
+            
+            # Varlıkları dokümanla bağla
+            self.link_entities_to_document(entities, url)
+            
+            # İlişkileri ekle
+            for relationship in relationships:
+                self.add_relationship(relationship)
+            
+            logger.info(f"Doküman grafa eklendi: {url}")
+            
+        except Exception as e:
+            logger.error(f"Doküman ekleme hatası {url}: {e}")
+    
+    def get_statistics(self) -> Dict:
+        """Graf istatistiklerini döndür (alias for get_graph_stats)"""
+        return self.get_graph_stats()
+
     def close(self):
         """Neo4j bağlantısını kapat"""
-        if hasattr(self, 'driver'):
+        if self.driver:
             self.driver.close()
             logger.info("Neo4j bağlantısı kapatıldı")
 

@@ -2,8 +2,8 @@
   "url": "https://bursabarosu.org.tr/tr/gundem-baro-medya-merkez-ve-komisyon-ebultenleri.html",
   "title": "BURSA BAROSU - Merkez ve Komisyon E-Bültenleri",
   "content": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:25.993877",
-  "processed_at": "2025-09-22T07:41:39.206612",
+  "scraped_at": "2025-09-22T14:04:51.145733",
+  "processed_at": "2025-09-22T14:05:12.056188",
   "nlp_result": {
     "entities": [
       {
@@ -31,32 +31,8 @@
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası"
       },
       {
-        "text": "Baro Medya",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası"
-      },
-      {
-        "text": "Bursa Barosu Dergisi",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası"
-      },
-      {
-        "text": "Bursa Barosu",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası"
-      },
-      {
         "text": "Baro Yayınları Daha",
         "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası"
-      },
-      {
-        "text": "SAYFA Gündem Baro",
-        "label": "ORGANIZATION",
         "sentence_idx": 0,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası"
       },
@@ -67,7 +43,7 @@
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası"
       },
       {
-        "text": "eni PAYLAŞ Baro",
+        "text": "SAYFA Gündem Baro",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası"
@@ -98,8 +74,10 @@
         "entity2": "SAYFA Gündem Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Gündem Baro Medya",
@@ -107,17 +85,10 @@
         "entity2": "E-Bülteni PAYLAŞ Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Gündem Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "eni PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Gündem Baro Medya",
@@ -125,8 +96,10 @@
         "entity2": "BaroTV Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Gündem Baro Medya",
@@ -134,8 +107,10 @@
         "entity2": "ve Yayınlar Merkez",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Gündem Baro Medya",
@@ -143,8 +118,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa Barosu Dergileri",
@@ -152,8 +129,10 @@
         "entity2": "SAYFA Gündem Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa Barosu Dergileri",
@@ -161,17 +140,10 @@
         "entity2": "E-Bülteni PAYLAŞ Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu Dergileri",
-        "entity1_label": "PERSON",
-        "entity2": "eni PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa Barosu Dergileri",
@@ -179,8 +151,10 @@
         "entity2": "BaroTV Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa Barosu Dergileri",
@@ -188,8 +162,10 @@
         "entity2": "ve Yayınlar Merkez",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa Barosu Dergileri",
@@ -197,8 +173,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Yayınlar Merkez",
@@ -206,8 +184,10 @@
         "entity2": "SAYFA Gündem Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Yayınlar Merkez",
@@ -215,17 +195,10 @@
         "entity2": "E-Bülteni PAYLAŞ Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Yayınlar Merkez",
-        "entity1_label": "PERSON",
-        "entity2": "eni PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Yayınlar Merkez",
@@ -233,8 +206,10 @@
         "entity2": "BaroTV Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Yayınlar Merkez",
@@ -242,8 +217,10 @@
         "entity2": "ve Yayınlar Merkez",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Yayınlar Merkez",
@@ -251,8 +228,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bültenleri Bilişim Hukuku",
@@ -260,8 +239,10 @@
         "entity2": "SAYFA Gündem Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bültenleri Bilişim Hukuku",
@@ -269,17 +250,10 @@
         "entity2": "E-Bülteni PAYLAŞ Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bültenleri Bilişim Hukuku",
-        "entity1_label": "PERSON",
-        "entity2": "eni PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bültenleri Bilişim Hukuku",
@@ -287,8 +261,10 @@
         "entity2": "BaroTV Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bültenleri Bilişim Hukuku",
@@ -296,8 +272,10 @@
         "entity2": "ve Yayınlar Merkez",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bültenleri Bilişim Hukuku",
@@ -305,170 +283,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "SAYFA Gündem Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "E-Bülteni PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "eni PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "BaroTV Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "ve Yayınlar Merkez",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu Dergisi",
-        "entity1_label": "PERSON",
-        "entity2": "SAYFA Gündem Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu Dergisi",
-        "entity1_label": "PERSON",
-        "entity2": "E-Bülteni PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu Dergisi",
-        "entity1_label": "PERSON",
-        "entity2": "eni PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu Dergisi",
-        "entity1_label": "PERSON",
-        "entity2": "BaroTV Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu Dergisi",
-        "entity1_label": "PERSON",
-        "entity2": "ve Yayınlar Merkez",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu Dergisi",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "SAYFA Gündem Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "E-Bülteni PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "eni PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "BaroTV Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "ve Yayınlar Merkez",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Yayınları Daha",
@@ -476,8 +294,10 @@
         "entity2": "SAYFA Gündem Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Yayınları Daha",
@@ -485,17 +305,10 @@
         "entity2": "E-Bülteni PAYLAŞ Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Yayınları Daha",
-        "entity1_label": "PERSON",
-        "entity2": "eni PAYLAŞ Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Yayınları Daha",
@@ -503,8 +316,10 @@
         "entity2": "BaroTV Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Yayınları Daha",
@@ -512,8 +327,10 @@
         "entity2": "ve Yayınlar Merkez",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Yayınları Daha",
@@ -521,8 +338,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "SAYFA Gündem Baro",
@@ -530,8 +349,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "E-Bülteni PAYLAŞ Baro",
@@ -539,17 +360,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "eni PAYLAŞ Baro",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "BaroTV Bursa Barosu",
@@ -557,8 +371,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "ve Yayınlar Merkez",
@@ -566,11 +382,40 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA Gündem Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Merkez ve Komisyon E-Bültenleri Bilişim Hukuku Komisyonu E-Bülteni PAYLAŞ Baro Medya BaroTV Bursa Barosu Dergisi Bursa Barosu E-bülten Baro Yayınları Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       }
     ],
     "total_sentences": 1,
-    "processed_sentences": 1
+    "processed_sentences": 1,
+    "fuzzy_merge_log": [
+      {
+        "primary": "Gündem Baro Medya",
+        "merged": [
+          "Baro Medya"
+        ],
+        "type": "PERSON",
+        "count": 2
+      },
+      {
+        "primary": "Bursa Barosu Dergileri",
+        "merged": [
+          "Bursa Barosu",
+          "Bursa Barosu Dergisi"
+        ],
+        "type": "PERSON",
+        "count": 3
+      },
+      {
+        "primary": "E-Bülteni PAYLAŞ Baro",
+        "merged": [
+          "eni PAYLAŞ Baro"
+        ],
+        "type": "ORGANIZATION",
+        "count": 2
+      }
+    ]
   }
 }

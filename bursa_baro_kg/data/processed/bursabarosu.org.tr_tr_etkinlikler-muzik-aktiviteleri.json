@@ -1,76 +1,76 @@
 {
   "url": "https://bursabarosu.org.tr/tr/etkinlikler-muzik-aktiviteleri",
   "title": "BURSA BAROSU - Müzik Aktiviteleri",
-  "content": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:31.729096",
-  "processed_at": "2025-09-22T07:41:39.151730",
+  "content": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+  "scraped_at": "2025-09-22T14:04:30.253636",
+  "processed_at": "2025-09-22T14:05:12.102641",
   "nlp_result": {
     "entities": [
+      {
+        "text": "Müziği Topluluğu Çalışmaları",
+        "label": "PERSON",
+        "sentence_idx": 0,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası"
+      },
       {
         "text": "Etkinlikler Müzik Aktiviteleri",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası"
-      },
-      {
-        "text": "Türk Müziği Topluluğu",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası"
       },
       {
         "text": "Çalışmaları Türk Halk",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası"
-      },
-      {
-        "text": "Müziği Topluluğu Çalışmaları",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası"
       },
       {
         "text": "Bursa Baro Orkestrası",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası"
       },
       {
-        "text": "Etkinlikler Tiyatro Advocato",
+        "text": "Etkinlikler Eğitim Merkezi",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası"
       },
       {
-        "text": "Müzik Aktiviteleri Spor",
+        "text": "Tiyatro Advocato Müzik",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası"
       },
       {
-        "text": "Aktiviteleri Ruhsat Törenleri",
+        "text": "Aktiviteleri Spor Aktiviteleri",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası"
       },
       {
         "text": "Söyleşiler Daha Fazlası",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası"
       },
       {
         "text": "Çalışmaları Bursa Baro",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası"
+      },
+      {
+        "text": "Etkinlikler Eğitim Merkezi",
+        "label": "ORGANIZATION",
+        "sentence_idx": 0,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası"
       },
       {
         "text": "Bursa",
         "label": "LOCATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası"
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası"
       }
     ],
     "relationships": [
@@ -80,8 +80,21 @@
         "entity2": "Çalışmaları Bursa Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Etkinlikler Müzik Aktiviteleri",
+        "entity1_label": "PERSON",
+        "entity2": "Etkinlikler Eğitim Merkezi",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Etkinlikler Müzik Aktiviteleri",
@@ -89,44 +102,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Türk Müziği Topluluğu",
-        "entity1_label": "PERSON",
-        "entity2": "Çalışmaları Bursa Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Türk Müziği Topluluğu",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Çalışmaları Türk Halk",
-        "entity1_label": "PERSON",
-        "entity2": "Çalışmaları Bursa Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Çalışmaları Türk Halk",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Müziği Topluluğu Çalışmaları",
@@ -134,8 +113,21 @@
         "entity2": "Çalışmaları Bursa Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Müziği Topluluğu Çalışmaları",
+        "entity1_label": "PERSON",
+        "entity2": "Etkinlikler Eğitim Merkezi",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Müziği Topluluğu Çalışmaları",
@@ -143,8 +135,43 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Çalışmaları Türk Halk",
+        "entity1_label": "PERSON",
+        "entity2": "Çalışmaları Bursa Baro",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Çalışmaları Türk Halk",
+        "entity1_label": "PERSON",
+        "entity2": "Etkinlikler Eğitim Merkezi",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Çalışmaları Türk Halk",
+        "entity1_label": "PERSON",
+        "entity2": "Bursa",
+        "entity2_label": "LOCATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa Baro Orkestrası",
@@ -152,8 +179,21 @@
         "entity2": "Çalışmaları Bursa Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Bursa Baro Orkestrası",
+        "entity1_label": "PERSON",
+        "entity2": "Etkinlikler Eğitim Merkezi",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa Baro Orkestrası",
@@ -161,62 +201,98 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Tiyatro Advocato",
+        "entity1": "Etkinlikler Eğitim Merkezi",
         "entity1_label": "PERSON",
         "entity2": "Çalışmaları Bursa Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Tiyatro Advocato",
+        "entity1": "Etkinlikler Eğitim Merkezi",
         "entity1_label": "PERSON",
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Müzik Aktiviteleri Spor",
+        "entity1": "Tiyatro Advocato Müzik",
         "entity1_label": "PERSON",
         "entity2": "Çalışmaları Bursa Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Müzik Aktiviteleri Spor",
+        "entity1": "Tiyatro Advocato Müzik",
+        "entity1_label": "PERSON",
+        "entity2": "Etkinlikler Eğitim Merkezi",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Tiyatro Advocato Müzik",
         "entity1_label": "PERSON",
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Aktiviteleri Ruhsat Törenleri",
+        "entity1": "Aktiviteleri Spor Aktiviteleri",
         "entity1_label": "PERSON",
         "entity2": "Çalışmaları Bursa Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Aktiviteleri Ruhsat Törenleri",
+        "entity1": "Aktiviteleri Spor Aktiviteleri",
+        "entity1_label": "PERSON",
+        "entity2": "Etkinlikler Eğitim Merkezi",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Aktiviteleri Spor Aktiviteleri",
         "entity1_label": "PERSON",
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Söyleşiler Daha Fazlası",
@@ -224,8 +300,21 @@
         "entity2": "Çalışmaları Bursa Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Söyleşiler Daha Fazlası",
+        "entity1_label": "PERSON",
+        "entity2": "Etkinlikler Eğitim Merkezi",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Söyleşiler Daha Fazlası",
@@ -233,8 +322,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Çalışmaları Bursa Baro",
@@ -242,11 +333,23 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Söyleşiler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       }
     ],
     "total_sentences": 1,
-    "processed_sentences": 1
+    "processed_sentences": 1,
+    "fuzzy_merge_log": [
+      {
+        "primary": "Müziği Topluluğu Çalışmaları",
+        "merged": [
+          "Türk Müziği Topluluğu"
+        ],
+        "type": "PERSON",
+        "count": 2
+      }
+    ]
   }
 }

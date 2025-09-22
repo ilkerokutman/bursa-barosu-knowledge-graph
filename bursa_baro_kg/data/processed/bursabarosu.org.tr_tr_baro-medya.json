@@ -1,126 +1,89 @@
 {
   "url": "https://bursabarosu.org.tr/tr/baro-medya",
   "title": "BURSA BAROSU - Baro Medya",
-  "content": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-  "scraped_at": "2025-09-19T17:35:05.452571",
-  "processed_at": "2025-09-22T07:41:38.767840",
+  "content": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+  "scraped_at": "2025-09-22T14:04:00.955033",
+  "processed_at": "2025-09-22T14:05:04.213375",
   "nlp_result": {
     "entities": [
-      {
-        "text": "Gündem Baro Medya",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
-      },
-      {
-        "text": "Bursa Barosu",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
-      },
       {
         "text": "Bursa Barosu Dergisi",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası"
+      },
+      {
+        "text": "Gündem Baro Medya",
+        "label": "PERSON",
+        "sentence_idx": 0,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası"
       },
       {
         "text": "Baro Yayınları Bursa",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
-      },
-      {
-        "text": "Gündem Sosyal Sorumluluk",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
-      },
-      {
-        "text": "Çalışmaları Baro Medya",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
-      },
-      {
-        "text": "Basında Bursa Barosu",
-        "label": "PERSON",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası"
       },
       {
         "text": "Basın Açıklamaları",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası"
       },
       {
-        "text": "Duyuruları Duyurular Daha",
+        "text": "Duyuruları Duyurular Haberler",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası"
       },
       {
-        "text": "SAYFA Gündem Baro",
-        "label": "ORGANIZATION",
+        "text": "Daha Fazlası",
+        "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası"
       },
       {
-        "text": "TV Bursa Barosu'na",
+        "text": "PAYLAŞ Gündem Baro",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası"
       },
       {
         "text": "görüntüleyin Bursa Barosu",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası"
       },
       {
         "text": "e-bültenleri görüntüleyin Baro",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
-      },
-      {
-        "text": "Sorumluluk Çalışmaları Baro",
-        "label": "ORGANIZATION",
-        "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası"
       },
       {
         "text": "kitapları görüntüleyin Merkez",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası"
       },
       {
         "text": "Bursa",
         "label": "LOCATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası"
       }
     ],
     "relationships": [
       {
         "entity1": "Gündem Baro Medya",
         "entity1_label": "PERSON",
-        "entity2": "SAYFA Gündem Baro",
+        "entity2": "PAYLAŞ Gündem Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Gündem Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "TV Bursa Barosu'na",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Gündem Baro Medya",
@@ -128,8 +91,10 @@
         "entity2": "görüntüleyin Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Gündem Baro Medya",
@@ -137,17 +102,10 @@
         "entity2": "e-bültenleri görüntüleyin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Gündem Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "Sorumluluk Çalışmaları Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Gündem Baro Medya",
@@ -155,8 +113,10 @@
         "entity2": "kitapları görüntüleyin Merkez",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Gündem Baro Medya",
@@ -164,89 +124,21 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "SAYFA Gündem Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "TV Bursa Barosu'na",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "görüntüleyin Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "e-bültenleri görüntüleyin Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Sorumluluk Çalışmaları Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "kitapları görüntüleyin Merkez",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa Barosu Dergisi",
         "entity1_label": "PERSON",
-        "entity2": "SAYFA Gündem Baro",
+        "entity2": "PAYLAŞ Gündem Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu Dergisi",
-        "entity1_label": "PERSON",
-        "entity2": "TV Bursa Barosu'na",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa Barosu Dergisi",
@@ -254,8 +146,10 @@
         "entity2": "görüntüleyin Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa Barosu Dergisi",
@@ -263,17 +157,10 @@
         "entity2": "e-bültenleri görüntüleyin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Bursa Barosu Dergisi",
-        "entity1_label": "PERSON",
-        "entity2": "Sorumluluk Çalışmaları Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa Barosu Dergisi",
@@ -281,8 +168,10 @@
         "entity2": "kitapları görüntüleyin Merkez",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bursa Barosu Dergisi",
@@ -290,26 +179,21 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Yayınları Bursa",
         "entity1_label": "PERSON",
-        "entity2": "SAYFA Gündem Baro",
+        "entity2": "PAYLAŞ Gündem Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Yayınları Bursa",
-        "entity1_label": "PERSON",
-        "entity2": "TV Bursa Barosu'na",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Yayınları Bursa",
@@ -317,8 +201,10 @@
         "entity2": "görüntüleyin Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Yayınları Bursa",
@@ -326,17 +212,10 @@
         "entity2": "e-bültenleri görüntüleyin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Baro Yayınları Bursa",
-        "entity1_label": "PERSON",
-        "entity2": "Sorumluluk Çalışmaları Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Yayınları Bursa",
@@ -344,8 +223,10 @@
         "entity2": "kitapları görüntüleyin Merkez",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baro Yayınları Bursa",
@@ -353,215 +234,21 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Gündem Sosyal Sorumluluk",
-        "entity1_label": "PERSON",
-        "entity2": "SAYFA Gündem Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Gündem Sosyal Sorumluluk",
-        "entity1_label": "PERSON",
-        "entity2": "TV Bursa Barosu'na",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Gündem Sosyal Sorumluluk",
-        "entity1_label": "PERSON",
-        "entity2": "görüntüleyin Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Gündem Sosyal Sorumluluk",
-        "entity1_label": "PERSON",
-        "entity2": "e-bültenleri görüntüleyin Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Gündem Sosyal Sorumluluk",
-        "entity1_label": "PERSON",
-        "entity2": "Sorumluluk Çalışmaları Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Gündem Sosyal Sorumluluk",
-        "entity1_label": "PERSON",
-        "entity2": "kitapları görüntüleyin Merkez",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Gündem Sosyal Sorumluluk",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Çalışmaları Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "SAYFA Gündem Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Çalışmaları Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "TV Bursa Barosu'na",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Çalışmaları Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "görüntüleyin Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Çalışmaları Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "e-bültenleri görüntüleyin Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Çalışmaları Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "Sorumluluk Çalışmaları Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Çalışmaları Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "kitapları görüntüleyin Merkez",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Çalışmaları Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Basında Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "SAYFA Gündem Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Basında Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "TV Bursa Barosu'na",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Basında Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "görüntüleyin Bursa Barosu",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Basında Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "e-bültenleri görüntüleyin Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Basında Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Sorumluluk Çalışmaları Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Basında Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "kitapları görüntüleyin Merkez",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Basında Bursa Barosu",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Basın Açıklamaları",
         "entity1_label": "PERSON",
-        "entity2": "SAYFA Gündem Baro",
+        "entity2": "PAYLAŞ Gündem Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Basın Açıklamaları",
-        "entity1_label": "PERSON",
-        "entity2": "TV Bursa Barosu'na",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Basın Açıklamaları",
@@ -569,8 +256,10 @@
         "entity2": "görüntüleyin Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Basın Açıklamaları",
@@ -578,17 +267,10 @@
         "entity2": "e-bültenleri görüntüleyin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Basın Açıklamaları",
-        "entity1_label": "PERSON",
-        "entity2": "Sorumluluk Çalışmaları Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Basın Açıklamaları",
@@ -596,8 +278,10 @@
         "entity2": "kitapları görüntüleyin Merkez",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Basın Açıklamaları",
@@ -605,89 +289,131 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Duyuruları Duyurular Daha",
+        "entity1": "Duyuruları Duyurular Haberler",
         "entity1_label": "PERSON",
-        "entity2": "SAYFA Gündem Baro",
+        "entity2": "PAYLAŞ Gündem Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Duyuruları Duyurular Daha",
-        "entity1_label": "PERSON",
-        "entity2": "TV Bursa Barosu'na",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Duyuruları Duyurular Daha",
+        "entity1": "Duyuruları Duyurular Haberler",
         "entity1_label": "PERSON",
         "entity2": "görüntüleyin Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Duyuruları Duyurular Daha",
+        "entity1": "Duyuruları Duyurular Haberler",
         "entity1_label": "PERSON",
         "entity2": "e-bültenleri görüntüleyin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Duyuruları Duyurular Daha",
-        "entity1_label": "PERSON",
-        "entity2": "Sorumluluk Çalışmaları Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Duyuruları Duyurular Daha",
+        "entity1": "Duyuruları Duyurular Haberler",
         "entity1_label": "PERSON",
         "entity2": "kitapları görüntüleyin Merkez",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Duyuruları Duyurular Daha",
+        "entity1": "Duyuruları Duyurular Haberler",
         "entity1_label": "PERSON",
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "SAYFA Gündem Baro",
+        "entity1": "Daha Fazlası",
+        "entity1_label": "PERSON",
+        "entity2": "PAYLAŞ Gündem Baro",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Daha Fazlası",
+        "entity1_label": "PERSON",
+        "entity2": "görüntüleyin Bursa Barosu",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Daha Fazlası",
+        "entity1_label": "PERSON",
+        "entity2": "e-bültenleri görüntüleyin Baro",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Daha Fazlası",
+        "entity1_label": "PERSON",
+        "entity2": "kitapları görüntüleyin Merkez",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Daha Fazlası",
+        "entity1_label": "PERSON",
+        "entity2": "Bursa",
+        "entity2_label": "LOCATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "PAYLAŞ Gündem Baro",
         "entity1_label": "ORGANIZATION",
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "TV Bursa Barosu'na",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "görüntüleyin Bursa Barosu",
@@ -695,8 +421,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "e-bültenleri görüntüleyin Baro",
@@ -704,17 +432,10 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
-      },
-      {
-        "entity1": "Sorumluluk Çalışmaları Baro",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "kitapları görüntüleyin Merkez",
@@ -722,11 +443,40 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA Gündem Baro Medya BaroTV Bursa Barosu'na ait tüm yayınları görüntüleyin Bursa Barosu Dergisi Bursa Barosu tarafından 3 aylık dönemlerde hazırlanan dergileri görüntüleyin Bursa Barosu E-bülten Bursa Barosu tarafından aylık olarak hazırlanan e-bültenleri görüntüleyin Baro Yayınları Bursa Barosu tarafından yayınlanan kitapları görüntüleyin Merkez ve Komisyon E-Bültenleri PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       }
     ],
     "total_sentences": 1,
-    "processed_sentences": 1
+    "processed_sentences": 1,
+    "fuzzy_merge_log": [
+      {
+        "primary": "Bursa Barosu Dergisi",
+        "merged": [
+          "Bursa Barosu",
+          "Basında Bursa Barosu"
+        ],
+        "type": "PERSON",
+        "count": 3
+      },
+      {
+        "primary": "PAYLAŞ Gündem Baro",
+        "merged": [
+          "SAYFA Gündem Baro"
+        ],
+        "type": "ORGANIZATION",
+        "count": 2
+      },
+      {
+        "primary": "görüntüleyin Bursa Barosu",
+        "merged": [
+          "TV Bursa Barosu'na"
+        ],
+        "type": "ORGANIZATION",
+        "count": 2
+      }
+    ]
   }
 }

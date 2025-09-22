@@ -1,70 +1,70 @@
 {
   "url": "https://bursabarosu.org.tr/tr/iletisim",
   "title": "BURSA BAROSU - İletişim",
-  "content": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-  "scraped_at": "2025-09-19T17:35:03.100001",
-  "processed_at": "2025-09-22T07:41:39.261327",
+  "content": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+  "scraped_at": "2025-09-22T14:04:07.370665",
+  "processed_at": "2025-09-22T14:05:06.363297",
   "nlp_result": {
     "entities": [
       {
         "text": "Bilgileri Banka Hesap",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Bilgileri Baronet Online",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Belge Talebi",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Rehber Bilgi Edinme",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Formu Sıkça Sorulan",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Ana Dizin Baro",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
-        "text": "Etkinlikler Bilgi Bankası",
+        "text": "Etkinlikler Gündem Bilgi",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Merkezi Daha Fazlası",
         "label": "PERSON",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "Ana Dizin Baro",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       },
       {
         "text": "İletişim İlan Merkezi",
         "label": "ORGANIZATION",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası"
       }
     ],
     "relationships": [
@@ -74,8 +74,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bilgileri Banka Hesap",
@@ -83,8 +85,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bilgileri Baronet Online",
@@ -92,8 +96,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bilgileri Baronet Online",
@@ -101,8 +107,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Belge Talebi",
@@ -110,8 +118,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Belge Talebi",
@@ -119,8 +129,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Rehber Bilgi Edinme",
@@ -128,8 +140,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Rehber Bilgi Edinme",
@@ -137,8 +151,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Formu Sıkça Sorulan",
@@ -146,8 +162,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Formu Sıkça Sorulan",
@@ -155,8 +173,10 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -164,8 +184,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ana Dizin Baro",
@@ -173,26 +195,32 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Etkinlikler Bilgi Bankası",
+        "entity1": "Etkinlikler Gündem Bilgi",
         "entity1_label": "PERSON",
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -200,8 +228,10 @@
         "entity2": "Ana Dizin Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Merkezi Daha Fazlası",
@@ -209,11 +239,14 @@
         "entity2": "İletişim İlan Merkezi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-        "sentence_idx": 0
+        "confidence": 0.5,
+        "sentence": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       }
     ],
     "total_sentences": 1,
-    "processed_sentences": 1
+    "processed_sentences": 1,
+    "fuzzy_merge_log": []
   }
 }

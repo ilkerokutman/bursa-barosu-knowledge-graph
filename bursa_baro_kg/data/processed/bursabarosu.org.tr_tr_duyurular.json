@@ -1,9 +1,9 @@
 {
   "url": "https://bursabarosu.org.tr/tr/duyurular",
   "title": "BURSA BAROSU - Duyurular",
-  "content": "ANA SAYFA Gündem Duyurular KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA KONFERANS | KİRA HUKUKU 5 Temmuz 2025 - 13:30 - BAOB Ortak Salon DUYURU KONFERANS KONFERANS | İflas İdare Memurluğu ve Tasfiye Uygulamalarında Karşılaşılan Sorunlar 21.06.2025 | 13:00-17:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS KONFERANS Oto Sigortalarında Yargıtay Kararları Işığında Güncel Gelişmeler 14.06.2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:34.186984",
-  "processed_at": "2025-09-22T07:41:39.136503",
+  "content": "ANA SAYFA Gündem Duyurular KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA KONFERANS | KİRA HUKUKU 5 Temmuz 2025 - 13:30 - BAOB Ortak Salon DUYURU KONFERANS KONFERANS | İflas İdare Memurluğu ve Tasfiye Uygulamalarında Karşılaşılan Sorunlar 21.06.2025 | 13:00-17:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS KONFERANS Oto Sigortalarında Yargıtay Kararları Işığında Güncel Gelişmeler 14.06.2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+  "scraped_at": "2025-09-22T14:04:13.897886",
+  "processed_at": "2025-09-22T14:05:04.251737",
   "nlp_result": {
     "entities": [
       {
@@ -25,24 +25,6 @@
         "sentence": "Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31"
       },
       {
-        "text": "EĞİTİMLERİ BURSA BAROSU",
-        "label": "ORGANIZATION",
-        "sentence_idx": 6,
-        "sentence": "ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20"
-      },
-      {
-        "text": "BURSA",
-        "label": "LOCATION",
-        "sentence_idx": 6,
-        "sentence": "ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20"
-      },
-      {
-        "text": "18 Temmuz 2025",
-        "label": "DATE",
-        "sentence_idx": 6,
-        "sentence": "ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20"
-      },
-      {
         "text": "Cihangir Pub Podyumpark",
         "label": "PERSON",
         "sentence_idx": 7,
@@ -61,10 +43,64 @@
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV"
       },
       {
-        "text": "| BURSA BAROSU",
+        "text": "Ortak Salon",
+        "label": "PERSON",
+        "sentence_idx": 9,
+        "sentence": "CENGİZ GÖRAL anısına DUYURU YARIŞMA KONFERANS | KİRA HUKUKU 5 Temmuz 2025 - 13:30 - BAOB Ortak Salon DUYURU KONFERANS KONFERANS | İflas İdare Memurluğu ve Tasfiye Uygulamalarında Karşılaşılan Sorunlar 21"
+      },
+      {
+        "text": "Tasfiye Uygulamalarında Karşılaşılan",
+        "label": "PERSON",
+        "sentence_idx": 9,
+        "sentence": "CENGİZ GÖRAL anısına DUYURU YARIŞMA KONFERANS | KİRA HUKUKU 5 Temmuz 2025 - 13:30 - BAOB Ortak Salon DUYURU KONFERANS KONFERANS | İflas İdare Memurluğu ve Tasfiye Uygulamalarında Karşılaşılan Sorunlar 21"
+      },
+      {
+        "text": "Oto Sigortalarında Yargıtay",
+        "label": "PERSON",
+        "sentence_idx": 12,
+        "sentence": "Özgür Aksoy Konferans Salonu DUYURU KONFERANS KONFERANS Oto Sigortalarında Yargıtay Kararları Işığında Güncel Gelişmeler 14"
+      },
+      {
+        "text": "Kararları Işığında Güncel",
+        "label": "PERSON",
+        "sentence_idx": 12,
+        "sentence": "Özgür Aksoy Konferans Salonu DUYURU KONFERANS KONFERANS Oto Sigortalarında Yargıtay Kararları Işığında Güncel Gelişmeler 14"
+      },
+      {
+        "text": "Gündem Baro Medya",
+        "label": "PERSON",
+        "sentence_idx": 14,
+        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası"
+      },
+      {
+        "text": "Basında Bursa Barosu",
+        "label": "PERSON",
+        "sentence_idx": 14,
+        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası"
+      },
+      {
+        "text": "Basın Açıklamaları",
+        "label": "PERSON",
+        "sentence_idx": 14,
+        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası"
+      },
+      {
+        "text": "Duyuruları Duyurular Haberler",
+        "label": "PERSON",
+        "sentence_idx": 14,
+        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası"
+      },
+      {
+        "text": "Daha Fazlası",
+        "label": "PERSON",
+        "sentence_idx": 14,
+        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası"
+      },
+      {
+        "text": "EĞİTİMLERİ BURSA BAROSU",
         "label": "ORGANIZATION",
-        "sentence_idx": 7,
-        "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV"
+        "sentence_idx": 6,
+        "sentence": "ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20"
       },
       {
         "text": "Adliye Mahkemesi",
@@ -77,6 +113,24 @@
         "label": "ORGANIZATION",
         "sentence_idx": 7,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV"
+      },
+      {
+        "text": "Oto Sigortalarında Yargıtay",
+        "label": "ORGANIZATION",
+        "sentence_idx": 12,
+        "sentence": "Özgür Aksoy Konferans Salonu DUYURU KONFERANS KONFERANS Oto Sigortalarında Yargıtay Kararları Işığında Güncel Gelişmeler 14"
+      },
+      {
+        "text": "PAYLAŞ Gündem Baro",
+        "label": "ORGANIZATION",
+        "sentence_idx": 14,
+        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası"
+      },
+      {
+        "text": "BURSA",
+        "label": "LOCATION",
+        "sentence_idx": 6,
+        "sentence": "ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20"
       },
       {
         "text": "İSTANBUL",
@@ -95,78 +149,6 @@
         "label": "LEGAL_TERM",
         "sentence_idx": 7,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV"
-      },
-      {
-        "text": "Ortak Salon",
-        "label": "PERSON",
-        "sentence_idx": 9,
-        "sentence": "CENGİZ GÖRAL anısına DUYURU YARIŞMA KONFERANS | KİRA HUKUKU 5 Temmuz 2025 - 13:30 - BAOB Ortak Salon DUYURU KONFERANS KONFERANS | İflas İdare Memurluğu ve Tasfiye Uygulamalarında Karşılaşılan Sorunlar 21"
-      },
-      {
-        "text": "Tasfiye Uygulamalarında Karşılaşılan",
-        "label": "PERSON",
-        "sentence_idx": 9,
-        "sentence": "CENGİZ GÖRAL anısına DUYURU YARIŞMA KONFERANS | KİRA HUKUKU 5 Temmuz 2025 - 13:30 - BAOB Ortak Salon DUYURU KONFERANS KONFERANS | İflas İdare Memurluğu ve Tasfiye Uygulamalarında Karşılaşılan Sorunlar 21"
-      },
-      {
-        "text": "5 Temmuz 2025",
-        "label": "DATE",
-        "sentence_idx": 9,
-        "sentence": "CENGİZ GÖRAL anısına DUYURU YARIŞMA KONFERANS | KİRA HUKUKU 5 Temmuz 2025 - 13:30 - BAOB Ortak Salon DUYURU KONFERANS KONFERANS | İflas İdare Memurluğu ve Tasfiye Uygulamalarında Karşılaşılan Sorunlar 21"
-      },
-      {
-        "text": "Oto Sigortalarında Yargıtay",
-        "label": "PERSON",
-        "sentence_idx": 12,
-        "sentence": "Özgür Aksoy Konferans Salonu DUYURU KONFERANS KONFERANS Oto Sigortalarında Yargıtay Kararları Işığında Güncel Gelişmeler 14"
-      },
-      {
-        "text": "Kararları Işığında Güncel",
-        "label": "PERSON",
-        "sentence_idx": 12,
-        "sentence": "Özgür Aksoy Konferans Salonu DUYURU KONFERANS KONFERANS Oto Sigortalarında Yargıtay Kararları Işığında Güncel Gelişmeler 14"
-      },
-      {
-        "text": "Oto Sigortalarında Yargıtay",
-        "label": "ORGANIZATION",
-        "sentence_idx": 12,
-        "sentence": "Özgür Aksoy Konferans Salonu DUYURU KONFERANS KONFERANS Oto Sigortalarında Yargıtay Kararları Işığında Güncel Gelişmeler 14"
-      },
-      {
-        "text": "Gündem Sosyal Sorumluluk",
-        "label": "PERSON",
-        "sentence_idx": 14,
-        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
-      },
-      {
-        "text": "Çalışmaları Baro Medya",
-        "label": "PERSON",
-        "sentence_idx": 14,
-        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
-      },
-      {
-        "text": "Basında Bursa Barosu",
-        "label": "PERSON",
-        "sentence_idx": 14,
-        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
-      },
-      {
-        "text": "Basın Açıklamaları",
-        "label": "PERSON",
-        "sentence_idx": 14,
-        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
-      },
-      {
-        "text": "Duyuruları Duyurular Daha",
-        "label": "PERSON",
-        "sentence_idx": 14,
-        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
-      },
-      {
-        "text": "Sorumluluk Çalışmaları Baro",
-        "label": "ORGANIZATION",
-        "sentence_idx": 14,
-        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası"
       }
     ],
     "relationships": [
@@ -176,35 +158,43 @@
         "entity2": "BURSA",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20",
-        "sentence_idx": 6
+        "sentence_idx": 6,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "EĞİTİMLERİ BURSA BAROSU",
         "entity1_label": "ORGANIZATION",
-        "entity2": "18 Temmuz 2025",
+        "entity2": "7 TEMMUZ 2025",
         "entity2_label": "DATE",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20",
-        "sentence_idx": 6
+        "sentence_idx": 6,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "BURSA",
         "entity1_label": "LOCATION",
-        "entity2": "18 Temmuz 2025",
+        "entity2": "7 TEMMUZ 2025",
         "entity2_label": "DATE",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20",
-        "sentence_idx": 6
+        "sentence_idx": 6,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Cihangir Pub Podyumpark",
         "entity1_label": "PERSON",
-        "entity2": "| BURSA BAROSU",
+        "entity2": "EĞİTİMLERİ BURSA BAROSU",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Cihangir Pub Podyumpark",
@@ -212,8 +202,10 @@
         "entity2": "Adliye Mahkemesi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Cihangir Pub Podyumpark",
@@ -221,8 +213,10 @@
         "entity2": "İSTANBUL TAHKİM MERKEZİ",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Cihangir Pub Podyumpark",
@@ -230,8 +224,10 @@
         "entity2": "BURSA",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Cihangir Pub Podyumpark",
@@ -239,8 +235,10 @@
         "entity2": "İSTANBUL",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Cihangir Pub Podyumpark",
@@ -248,8 +246,10 @@
         "entity2": "7 TEMMUZ 2025",
         "entity2_label": "DATE",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Cihangir Pub Podyumpark",
@@ -257,17 +257,21 @@
         "entity2": "Mahkemesi",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bölge Adliye Mahkemesi",
         "entity1_label": "PERSON",
-        "entity2": "| BURSA BAROSU",
+        "entity2": "EĞİTİMLERİ BURSA BAROSU",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bölge Adliye Mahkemesi",
@@ -275,8 +279,10 @@
         "entity2": "Adliye Mahkemesi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bölge Adliye Mahkemesi",
@@ -284,8 +290,10 @@
         "entity2": "İSTANBUL TAHKİM MERKEZİ",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bölge Adliye Mahkemesi",
@@ -293,8 +301,10 @@
         "entity2": "BURSA",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bölge Adliye Mahkemesi",
@@ -302,8 +312,10 @@
         "entity2": "İSTANBUL",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bölge Adliye Mahkemesi",
@@ -311,8 +323,10 @@
         "entity2": "7 TEMMUZ 2025",
         "entity2_label": "DATE",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Bölge Adliye Mahkemesi",
@@ -320,17 +334,21 @@
         "entity2": "Mahkemesi",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Konferans Salonu",
         "entity1_label": "PERSON",
-        "entity2": "| BURSA BAROSU",
+        "entity2": "EĞİTİMLERİ BURSA BAROSU",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Konferans Salonu",
@@ -338,8 +356,10 @@
         "entity2": "Adliye Mahkemesi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Konferans Salonu",
@@ -347,8 +367,10 @@
         "entity2": "İSTANBUL TAHKİM MERKEZİ",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Konferans Salonu",
@@ -356,8 +378,10 @@
         "entity2": "BURSA",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Konferans Salonu",
@@ -365,8 +389,10 @@
         "entity2": "İSTANBUL",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Konferans Salonu",
@@ -374,8 +400,10 @@
         "entity2": "7 TEMMUZ 2025",
         "entity2_label": "DATE",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Konferans Salonu",
@@ -383,44 +411,32 @@
         "entity2": "Mahkemesi",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "| BURSA BAROSU",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "BURSA",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "| BURSA BAROSU",
+        "entity1": "EĞİTİMLERİ BURSA BAROSU",
         "entity1_label": "ORGANIZATION",
         "entity2": "İSTANBUL",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "| BURSA BAROSU",
-        "entity1_label": "ORGANIZATION",
-        "entity2": "7 TEMMUZ 2025",
-        "entity2_label": "DATE",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "| BURSA BAROSU",
+        "entity1": "EĞİTİMLERİ BURSA BAROSU",
         "entity1_label": "ORGANIZATION",
         "entity2": "Mahkemesi",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Adliye Mahkemesi",
@@ -428,8 +444,10 @@
         "entity2": "BURSA",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Adliye Mahkemesi",
@@ -437,8 +455,10 @@
         "entity2": "İSTANBUL",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Adliye Mahkemesi",
@@ -446,8 +466,10 @@
         "entity2": "7 TEMMUZ 2025",
         "entity2_label": "DATE",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Adliye Mahkemesi",
@@ -455,8 +477,10 @@
         "entity2": "Mahkemesi",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "İSTANBUL TAHKİM MERKEZİ",
@@ -464,8 +488,10 @@
         "entity2": "BURSA",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "İSTANBUL TAHKİM MERKEZİ",
@@ -473,8 +499,10 @@
         "entity2": "İSTANBUL",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "İSTANBUL TAHKİM MERKEZİ",
@@ -482,8 +510,10 @@
         "entity2": "7 TEMMUZ 2025",
         "entity2_label": "DATE",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "İSTANBUL TAHKİM MERKEZİ",
@@ -491,26 +521,21 @@
         "entity2": "Mahkemesi",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "BURSA",
         "entity1_label": "LOCATION",
-        "entity2": "7 TEMMUZ 2025",
-        "entity2_label": "DATE",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
-      },
-      {
-        "entity1": "BURSA",
-        "entity1_label": "LOCATION",
         "entity2": "Mahkemesi",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "İSTANBUL",
@@ -518,8 +543,10 @@
         "entity2": "7 TEMMUZ 2025",
         "entity2_label": "DATE",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "İSTANBUL",
@@ -527,8 +554,10 @@
         "entity2": "Mahkemesi",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "7 TEMMUZ 2025",
@@ -536,26 +565,32 @@
         "entity2": "Mahkemesi",
         "entity2_label": "LEGAL_TERM",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV",
-        "sentence_idx": 7
+        "sentence_idx": 7,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Ortak Salon",
         "entity1_label": "PERSON",
-        "entity2": "5 Temmuz 2025",
+        "entity2": "7 TEMMUZ 2025",
         "entity2_label": "DATE",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "CENGİZ GÖRAL anısına DUYURU YARIŞMA KONFERANS | KİRA HUKUKU 5 Temmuz 2025 - 13:30 - BAOB Ortak Salon DUYURU KONFERANS KONFERANS | İflas İdare Memurluğu ve Tasfiye Uygulamalarında Karşılaşılan Sorunlar 21",
-        "sentence_idx": 9
+        "sentence_idx": 9,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Tasfiye Uygulamalarında Karşılaşılan",
         "entity1_label": "PERSON",
-        "entity2": "5 Temmuz 2025",
+        "entity2": "7 TEMMUZ 2025",
         "entity2_label": "DATE",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "CENGİZ GÖRAL anısına DUYURU YARIŞMA KONFERANS | KİRA HUKUKU 5 Temmuz 2025 - 13:30 - BAOB Ortak Salon DUYURU KONFERANS KONFERANS | İflas İdare Memurluğu ve Tasfiye Uygulamalarında Karşılaşılan Sorunlar 21",
-        "sentence_idx": 9
+        "sentence_idx": 9,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Özgür Aksoy Konferans",
@@ -563,17 +598,10 @@
         "entity2": "Oto Sigortalarında Yargıtay",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "Özgür Aksoy Konferans Salonu DUYURU KONFERANS KONFERANS Oto Sigortalarında Yargıtay Kararları Işığında Güncel Gelişmeler 14",
-        "sentence_idx": 12
-      },
-      {
-        "entity1": "Oto Sigortalarında Yargıtay",
-        "entity1_label": "PERSON",
-        "entity2": "Oto Sigortalarında Yargıtay",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Özgür Aksoy Konferans Salonu DUYURU KONFERANS KONFERANS Oto Sigortalarında Yargıtay Kararları Işığında Güncel Gelişmeler 14",
-        "sentence_idx": 12
+        "sentence_idx": 12,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Kararları Işığında Güncel",
@@ -581,53 +609,43 @@
         "entity2": "Oto Sigortalarında Yargıtay",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "Özgür Aksoy Konferans Salonu DUYURU KONFERANS KONFERANS Oto Sigortalarında Yargıtay Kararları Işığında Güncel Gelişmeler 14",
-        "sentence_idx": 12
+        "sentence_idx": 12,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Gündem Sosyal Sorumluluk",
+        "entity1": "Gündem Baro Medya",
         "entity1_label": "PERSON",
-        "entity2": "Sorumluluk Çalışmaları Baro",
+        "entity2": "PAYLAŞ Gündem Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 14
+        "confidence": 0.5,
+        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 14,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Gündem Sosyal Sorumluluk",
+        "entity1": "Gündem Baro Medya",
         "entity1_label": "PERSON",
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 14
-      },
-      {
-        "entity1": "Çalışmaları Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "Sorumluluk Çalışmaları Baro",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 14
-      },
-      {
-        "entity1": "Çalışmaları Baro Medya",
-        "entity1_label": "PERSON",
-        "entity2": "Bursa",
-        "entity2_label": "LOCATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 14
+        "confidence": 0.5,
+        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 14,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Basında Bursa Barosu",
         "entity1_label": "PERSON",
-        "entity2": "Sorumluluk Çalışmaları Baro",
+        "entity2": "PAYLAŞ Gündem Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 14
+        "confidence": 0.5,
+        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 14,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Basında Bursa Barosu",
@@ -635,17 +653,21 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 14
+        "confidence": 0.5,
+        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 14,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Basın Açıklamaları",
         "entity1_label": "PERSON",
-        "entity2": "Sorumluluk Çalışmaları Baro",
+        "entity2": "PAYLAŞ Gündem Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 14
+        "confidence": 0.5,
+        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 14,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Basın Açıklamaları",
@@ -653,38 +675,87 @@
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 14
+        "confidence": 0.5,
+        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 14,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Duyuruları Duyurular Daha",
+        "entity1": "Duyuruları Duyurular Haberler",
         "entity1_label": "PERSON",
-        "entity2": "Sorumluluk Çalışmaları Baro",
+        "entity2": "PAYLAŞ Gündem Baro",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 14
+        "confidence": 0.5,
+        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 14,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Duyuruları Duyurular Daha",
+        "entity1": "Duyuruları Duyurular Haberler",
         "entity1_label": "PERSON",
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 14
+        "confidence": 0.5,
+        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 14,
+        "extraction_method": "co_occurrence"
       },
       {
-        "entity1": "Sorumluluk Çalışmaları Baro",
+        "entity1": "Daha Fazlası",
+        "entity1_label": "PERSON",
+        "entity2": "PAYLAŞ Gündem Baro",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 14,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "Daha Fazlası",
+        "entity1_label": "PERSON",
+        "entity2": "Bursa",
+        "entity2_label": "LOCATION",
+        "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
+        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 14,
+        "extraction_method": "co_occurrence"
+      },
+      {
+        "entity1": "PAYLAŞ Gündem Baro",
         "entity1_label": "ORGANIZATION",
         "entity2": "Bursa",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-        "sentence_idx": 14
+        "confidence": 0.5,
+        "sentence": "2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Haberler Daha Fazlası",
+        "sentence_idx": 14,
+        "extraction_method": "co_occurrence"
       }
     ],
     "total_sentences": 15,
-    "processed_sentences": 11
+    "processed_sentences": 11,
+    "fuzzy_merge_log": [
+      {
+        "primary": "EĞİTİMLERİ BURSA BAROSU",
+        "merged": [
+          "| BURSA BAROSU"
+        ],
+        "type": "ORGANIZATION",
+        "count": 2
+      },
+      {
+        "primary": "7 TEMMUZ 2025",
+        "merged": [
+          "18 Temmuz 2025",
+          "5 Temmuz 2025"
+        ],
+        "type": "DATE",
+        "count": 3
+      }
+    ]
   }
 }

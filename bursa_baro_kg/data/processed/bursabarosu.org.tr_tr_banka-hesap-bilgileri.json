@@ -2,8 +2,8 @@
   "url": "https://bursabarosu.org.tr/tr/banka-hesap-bilgileri",
   "title": "BURSA BAROSU - Banka Hesap Bilgileri",
   "content": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:19.194637",
-  "processed_at": "2025-09-22T07:41:38.585110",
+  "scraped_at": "2025-09-22T14:03:56.558252",
+  "processed_at": "2025-09-22T14:05:11.430758",
   "nlp_result": {
     "entities": [
       {
@@ -74,8 +74,10 @@
         "entity2": "Adı: BURSA BAROSU",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Banka Hesap Bilgileri",
@@ -83,8 +85,10 @@
         "entity2": "BAROSU BAŞKANLIĞI",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Banka Hesap Bilgileri",
@@ -92,8 +96,10 @@
         "entity2": "BURSA",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Türkiye Ekonomi Bankası",
@@ -101,8 +107,10 @@
         "entity2": "Adı: BURSA BAROSU",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Türkiye Ekonomi Bankası",
@@ -110,8 +118,10 @@
         "entity2": "BAROSU BAŞKANLIĞI",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Türkiye Ekonomi Bankası",
@@ -119,8 +129,10 @@
         "entity2": "BURSA",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Demirtaş Şubesi Hesap",
@@ -128,8 +140,10 @@
         "entity2": "Adı: BURSA BAROSU",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Demirtaş Şubesi Hesap",
@@ -137,8 +151,10 @@
         "entity2": "BAROSU BAŞKANLIĞI",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Demirtaş Şubesi Hesap",
@@ -146,8 +162,10 @@
         "entity2": "BURSA",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baronet Online",
@@ -155,8 +173,10 @@
         "entity2": "Adı: BURSA BAROSU",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baronet Online",
@@ -164,8 +184,10 @@
         "entity2": "BAROSU BAŞKANLIĞI",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Baronet Online",
@@ -173,8 +195,10 @@
         "entity2": "BURSA",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Rehber Bilgi Edinme",
@@ -182,8 +206,10 @@
         "entity2": "Adı: BURSA BAROSU",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Rehber Bilgi Edinme",
@@ -191,8 +217,10 @@
         "entity2": "BAROSU BAŞKANLIĞI",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Rehber Bilgi Edinme",
@@ -200,8 +228,10 @@
         "entity2": "BURSA",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Formu Sıkça Sorulan",
@@ -209,8 +239,10 @@
         "entity2": "Adı: BURSA BAROSU",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Formu Sıkça Sorulan",
@@ -218,8 +250,10 @@
         "entity2": "BAROSU BAŞKANLIĞI",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Formu Sıkça Sorulan",
@@ -227,8 +261,10 @@
         "entity2": "BURSA",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Sorular Daha Fazlası",
@@ -236,8 +272,10 @@
         "entity2": "Adı: BURSA BAROSU",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Sorular Daha Fazlası",
@@ -245,8 +283,10 @@
         "entity2": "BAROSU BAŞKANLIĞI",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Sorular Daha Fazlası",
@@ -254,8 +294,10 @@
         "entity2": "BURSA",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "Adı: BURSA BAROSU",
@@ -263,8 +305,10 @@
         "entity2": "BURSA",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       },
       {
         "entity1": "BAROSU BAŞKANLIĞI",
@@ -272,11 +316,14 @@
         "entity2": "BURSA",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
+        "confidence": 0.5,
         "sentence": "ANA SAYFA İletişim Banka Hesap Bilgileri Türkiye Ekonomi Bankası - Demirtaş Şubesi Hesap Adı: BURSA BAROSU BAŞKANLIĞI IBAN: TR390003200000000121297913 PAYLAŞ İletişim Banka Hesap Bilgileri Baronet Online İşlemler Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular Daha Fazlası",
-        "sentence_idx": 0
+        "sentence_idx": 0,
+        "extraction_method": "co_occurrence"
       }
     ],
     "total_sentences": 1,
-    "processed_sentences": 1
+    "processed_sentences": 1,
+    "fuzzy_merge_log": []
   }
 }
