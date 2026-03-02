@@ -1,13 +1,13 @@
 {
   "url": "https://bursabarosu.org.tr/tr/baro-ilce-temsilcilikleri",
   "title": "BURSA BAROSU - İlçe Temsilcilikleri",
-  "content": "ANA SAYFA Baro İlçe Temsilcilikleri GEMLİK AV. ONURHAN KÖSE +90 224 514 30 54 İNEGÖL AV. EGEMEN AVCI +90 555 169 16 16 İZNİK AV. GAMZE OLGUN +90 224 757 10 45 KARACABEY AV. GÜLŞAH KOCACIKLI ÜNEN +90 224 676 99 77 MUDANYA AV. TUĞRUL CENGİZ +90 224 543 00 20 MUSTAFAKEMALPAŞA AV. GÜRKAN ESEN +90 224 613 80 80 ORHANGAZİ AV. BURAK SIR +90 224 573 00 76 YENİŞEHİR AV. FULDEN ZANBAK +90 537 562 57 20 PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
-  "scraped_at": "2025-09-22T10:24:26.438118",
-  "processed_at": "2025-09-22T10:24:35.760147",
+  "content": "ANA SAYFA Baro İlçe Temsilcilikleri GEMLİK AV. ONURHAN KÖSE +90 224 514 30 54 İNEGÖL AV. EGEMEN AVCI +90 555 169 16 16 İZNİK AV. GAMZE OLGUN +90 224 757 10 45 KARACABEY AV. GÜLŞAH KOCACIKLI ÜNEN +90 224 676 99 77 MUDANYA AV. TUĞRUL CENGİZ +90 224 543 00 20 MUSTAFAKEMALPAŞA AV. GÜRKAN ESEN +90 224 613 80 80 ORHANGAZİ AV. BURAK SIR +90 224 573 00 76 YENİŞEHİR AV. FULDEN ZANBAK +90 537 562 57 20 PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
+  "scraped_at": "2025-09-30T10:06:39.165943",
+  "processed_at": "2025-09-30T13:08:14.048366",
   "nlp_result": {
     "entities": [
       {
-        "text": "Baro",
+        "text": "Bar",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null
@@ -79,13 +79,7 @@
         "sentence": null
       },
       {
-        "text": "KAR",
-        "label": "LOCATION",
-        "sentence_idx": null,
-        "sentence": null
-      },
-      {
-        "text": "##ACABEY",
+        "text": "KARACABEY",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null
@@ -145,7 +139,7 @@
         "sentence": null
       },
       {
-        "text": "Türkiye Barolar Birliği",
+        "text": "Türkiye Barolar Birliği Deleg",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null
@@ -165,21 +159,21 @@
     ],
     "relationships": [
       {
-        "entity1": "Baro",
+        "entity1": "Bar",
         "entity1_label": "ORGANIZATION",
         "entity2": "GE",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro İlçe Temsilcilikleri GEMLİK AV",
+        "sentence": "ANA SAYFA Baro İlçe Temsilcilikleri GEMLİK AV.",
         "sentence_idx": 0
       },
       {
-        "entity1": "Baro",
+        "entity1": "Bar",
         "entity1_label": "ORGANIZATION",
         "entity2": "G",
         "entity2_label": "PERSON",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro İlçe Temsilcilikleri GEMLİK AV",
+        "sentence": "ANA SAYFA Baro İlçe Temsilcilikleri GEMLİK AV.",
         "sentence_idx": 0
       },
       {
@@ -188,7 +182,7 @@
         "entity2": "G",
         "entity2_label": "PERSON",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ANA SAYFA Baro İlçe Temsilcilikleri GEMLİK AV",
+        "sentence": "ANA SAYFA Baro İlçe Temsilcilikleri GEMLİK AV.",
         "sentence_idx": 0
       },
       {
@@ -197,7 +191,7 @@
         "entity2": "İN",
         "entity2_label": "LOCATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ONURHAN KÖSE +90 224 514 30 54 İNEGÖL AV",
+        "sentence": "ONURHAN KÖSE +90 224 514 30 54 İNEGÖL AV.",
         "sentence_idx": 1
       },
       {
@@ -206,7 +200,7 @@
         "entity2": "G",
         "entity2_label": "PERSON",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "ONURHAN KÖSE +90 224 514 30 54 İNEGÖL AV",
+        "sentence": "ONURHAN KÖSE +90 224 514 30 54 İNEGÖL AV.",
         "sentence_idx": 1
       },
       {
@@ -215,7 +209,7 @@
         "entity2": "EGEMEN AVCI",
         "entity2_label": "PERSON",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "EGEMEN AVCI +90 555 169 16 16 İZNİK AV",
+        "sentence": "EGEMEN AVCI +90 555 169 16 16 İZNİK AV.",
         "sentence_idx": 2
       },
       {
@@ -224,7 +218,7 @@
         "entity2": "İZNİK",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "EGEMEN AVCI +90 555 169 16 16 İZNİK AV",
+        "sentence": "EGEMEN AVCI +90 555 169 16 16 İZNİK AV.",
         "sentence_idx": 2
       },
       {
@@ -233,7 +227,7 @@
         "entity2": "İZNİK",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "EGEMEN AVCI +90 555 169 16 16 İZNİK AV",
+        "sentence": "EGEMEN AVCI +90 555 169 16 16 İZNİK AV.",
         "sentence_idx": 2
       },
       {
@@ -242,16 +236,16 @@
         "entity2": "G",
         "entity2_label": "PERSON",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "EGEMEN AVCI +90 555 169 16 16 İZNİK AV",
+        "sentence": "EGEMEN AVCI +90 555 169 16 16 İZNİK AV.",
         "sentence_idx": 2
       },
       {
         "entity1": "G",
         "entity1_label": "PERSON",
-        "entity2": "KAR",
-        "entity2_label": "LOCATION",
+        "entity2": "KARACABEY",
+        "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "GAMZE OLGUN +90 224 757 10 45 KARACABEY AV",
+        "sentence": "GAMZE OLGUN +90 224 757 10 45 KARACABEY AV.",
         "sentence_idx": 3
       },
       {
@@ -260,7 +254,7 @@
         "entity2": "MUDANYA",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "GÜLŞAH KOCACIKLI ÜNEN +90 224 676 99 77 MUDANYA AV",
+        "sentence": "GÜLŞAH KOCACIKLI ÜNEN +90 224 676 99 77 MUDANYA AV.",
         "sentence_idx": 4
       },
       {
@@ -269,7 +263,7 @@
         "entity2": "MUDANYA",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "GÜLŞAH KOCACIKLI ÜNEN +90 224 676 99 77 MUDANYA AV",
+        "sentence": "GÜLŞAH KOCACIKLI ÜNEN +90 224 676 99 77 MUDANYA AV.",
         "sentence_idx": 4
       },
       {
@@ -278,7 +272,7 @@
         "entity2": "MUSTAFAKEMALPAŞA",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "TUĞRUL CENGİZ +90 224 543 00 20 MUSTAFAKEMALPAŞA AV",
+        "sentence": "TUĞRUL CENGİZ +90 224 543 00 20 MUSTAFAKEMALPAŞA AV.",
         "sentence_idx": 5
       },
       {
@@ -287,7 +281,7 @@
         "entity2": "MUSTAFAKEMALPAŞA",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "TUĞRUL CENGİZ +90 224 543 00 20 MUSTAFAKEMALPAŞA AV",
+        "sentence": "TUĞRUL CENGİZ +90 224 543 00 20 MUSTAFAKEMALPAŞA AV.",
         "sentence_idx": 5
       },
       {
@@ -296,7 +290,7 @@
         "entity2": "ORHANGAZİ AV",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "GÜRKAN ESEN +90 224 613 80 80 ORHANGAZİ AV",
+        "sentence": "GÜRKAN ESEN +90 224 613 80 80 ORHANGAZİ AV.",
         "sentence_idx": 6
       },
       {
@@ -305,25 +299,25 @@
         "entity2": "ORHANGAZİ AV",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "GÜRKAN ESEN +90 224 613 80 80 ORHANGAZİ AV",
+        "sentence": "GÜRKAN ESEN +90 224 613 80 80 ORHANGAZİ AV.",
         "sentence_idx": 6
       },
       {
-        "entity1": "Baro",
+        "entity1": "Bar",
         "entity1_label": "ORGANIZATION",
         "entity2": "FULDEN ZANBAK",
         "entity2_label": "PERSON",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "FULDEN ZANBAK +90 537 562 57 20 PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
+        "sentence": "FULDEN ZANBAK +90 537 562 57 20 PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
         "sentence_idx": 8
       },
       {
         "entity1": "FULDEN ZANBAK",
         "entity1_label": "PERSON",
-        "entity2": "Türkiye Barolar Birliği",
+        "entity2": "Türkiye Barolar Birliği Deleg",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "FULDEN ZANBAK +90 537 562 57 20 PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
+        "sentence": "FULDEN ZANBAK +90 537 562 57 20 PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
         "sentence_idx": 8
       },
       {
@@ -332,7 +326,7 @@
         "entity2": "Bursa Barosu",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "FULDEN ZANBAK +90 537 562 57 20 PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
+        "sentence": "FULDEN ZANBAK +90 537 562 57 20 PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
         "sentence_idx": 8
       },
       {
@@ -341,7 +335,7 @@
         "entity2": "Baro Meclisi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "FULDEN ZANBAK +90 537 562 57 20 PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
+        "sentence": "FULDEN ZANBAK +90 537 562 57 20 PAYLAŞ Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti Daha Fazlası",
         "sentence_idx": 8
       }
     ],

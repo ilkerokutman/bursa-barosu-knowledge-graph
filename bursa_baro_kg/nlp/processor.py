@@ -4,7 +4,7 @@ SpaCy mevcut olmadığı için regex tabanlı basit NLP işlemleri yapar.
 """
 import re
 import logging
-from typing import List, Dict, Tuple
+from typing import List, Dict, Tuple, Optional
 import sys
 import os
 
@@ -16,14 +16,16 @@ from config import (
     USE_TRANSFORMERS_NER,
     NER_MODEL_NAME,
     USE_STANZA,
+    LOG_LEVEL,
 )
 
 # Normalizasyon yardımcıları
 from nlp.normalizer import normalize_text
 
 # Logging ayarları
-logging.basicConfig(level=logging.INFO)
+logging.basicConfig(level=getattr(logging, LOG_LEVEL, logging.INFO))
 logger = logging.getLogger(__name__)
+logger.setLevel(getattr(logging, LOG_LEVEL, logging.INFO))
 
 
 class NLPProcessor:
@@ -33,7 +35,17 @@ class NLPProcessor:
         """NLP Processor'ı başlat"""
         self.use_spacy = USE_SPACY
         self.use_transformers_ner = USE_TRANSFORMERS_NER
-        
+        self.use_stanza = USE_STANZA
+
+        self._initialize_spacy()
+        self._initialize_transformers_ner()
+        self._initialize_stanza()
+
+        if not self.use_spacy:
+            logger.info("Regex tabanlı NLP işleme kullanılıyor")
+            self._init_regex_patterns()
+
+    def _initialize_spacy(self):
         if self.use_spacy:
             try:
                 import spacy
@@ -42,8 +54,8 @@ class NLPProcessor:
             except Exception as e:
                 logger.warning(f"SpaCy yüklenemedi: {e}. Regex tabanlı işleme kullanılacak.")
                 self.use_spacy = False
-        
-        # Transformer tabanlı NER
+
+    def _initialize_transformers_ner(self):
         self.ner_pipeline = None
         if self.use_transformers_ner:
             try:
@@ -57,10 +69,19 @@ class NLPProcessor:
             except Exception as e:
                 logger.warning(f"Transformers NER yüklenemedi: {e}. Regex tabanlı işleme kullanılacak.")
                 self.use_transformers_ner = False
-        
-        if not self.use_spacy:
-            logger.info("Regex tabanlı NLP işleme kullanılıyor")
-            self._init_regex_patterns()
+
+    def _initialize_stanza(self):
+        self.stanza_nlp = None
+        if self.use_stanza:
+            try:
+                import stanza
+                # Stanza'yı sadece bağımlılık analizi için kullanacağız
+                stanza.download('tr', processors='tokenize,pos,lemma,depparse')
+                self.stanza_nlp = stanza.Pipeline('tr', processors='tokenize,pos,lemma,depparse')
+                logger.info("Stanza pipeline (depparse) yüklendi.")
+            except Exception as e:
+                logger.warning(f"Stanza yüklenemedi: {e}. Anlamsal ilişki çıkarımı devre dışı.")
+                self.use_stanza = False
     
     def _init_regex_patterns(self):
         """Gelişmiş regex pattern'lerini başlat"""
@@ -154,8 +175,12 @@ class NLPProcessor:
         entities = []
         relationships = []
         
-        # Cümlelere böl (basit)
-        sentences = re.split(r'[.!?]+', text)
+        # Cümlelere böl (Stanza varsa daha akıllı, yoksa basit regex)
+        if self.use_stanza and self.stanza_nlp:
+            doc = self.stanza_nlp(text)
+            sentences = [s.text for s in doc.sentences]
+        else:
+            sentences = re.split(r'[.!?]+', text)
         
         # NER çalıştır ve cümlelere dağıt
         label_map = {
@@ -224,30 +249,83 @@ class NLPProcessor:
                             'sentence': s,
                             'sentence_idx': sentence_idx,
                         })
-        
-        # Duplicate temizliği (regex yöntemindekiyle aynı mantık)
-        unique_entities = []
-        seen_entities = set()
-        for entity in entities:
-            key = (entity['text'].lower(), entity['label'])
-            if key not in seen_entities:
-                seen_entities.add(key)
-                unique_entities.append(entity)
-        
-        unique_relationships = []
-        seen_relationships = set()
-        for rel in relationships:
-            key = (rel['entity1'].lower(), rel['entity2'].lower(), rel['relation_type'])
-            if key not in seen_relationships:
-                seen_relationships.add(key)
-                unique_relationships.append(rel)
-        
+
+        # Anlamsal ilişki çıkarımı (Stanza varsa)
+        if self.use_stanza and self.stanza_nlp:
+            semantic_relations = self._extract_semantic_relations(doc, entities)
+            relationships.extend(semantic_relations)
+
+        # Duplicate temizliği
+        unique_entities, unique_relationships = self._deduplicate(entities, relationships)
+
         return {
             'entities': unique_entities,
             'relationships': unique_relationships,
             'total_sentences': len(sentences),
             'processed_sentences': len([s for s in sentences if len(s.strip()) >= 10])
         }
+
+    def _extract_semantic_relations(self, doc, entities: List[Dict]) -> List[Dict]:
+        """Stanza dependency parse sonuçlarını kullanarak anlamsal ilişkileri çıkarır."""
+        semantic_relations = []
+        # Varlıkları metinlerine göre hızlı erişim için haritala
+        entity_map = {e['text']: e for e in entities}
+
+        # Kural: [PERSON] [ORGANIZATION]'ın [ROLÜ]
+        # Örnek: "Bursa Barosu Başkanı Av. Gürkan Altun"
+        # (Av. Gürkan Altun) -[HAS_ROLE {role: 'Başkan'}]-> (Bursa Barosu)
+        role_keywords = ['başkanı', 'başkan', 'üyesi', 'dekanı', 'müdürü', 'rektörü']
+
+        for sentence in doc.sentences:
+            logger.debug(f"\n--- Cümle Analizi: '{sentence.text}' ---")
+            sent_entities = [e for e in entities if e['text'] in sentence.text]
+            if len(sent_entities) < 2:
+                logger.debug("Cümlede 2'den az varlık bulundu, atlanıyor.")
+                continue
+            
+            logger.debug(f"Cümledeki Varlıklar: {[e['text'] for e in sent_entities]}")
+            # Cümlenin dependency parse ağacını logla
+            # sentence.print_dependencies() # Bu stdout'a yazar, log için manuel formatlayalım
+            dep_parse_str = "\n".join([f"  {word.id}\t{word.text}\t{word.lemma}\t{word.upos}\t{word.head}\t{word.deprel}" for word in sentence.words])
+            logger.debug(f"Dependency Parse:\nID\tTEXT\tLEMMA\tUPOS\tHEAD\tDEPREL\n{dep_parse_str}")
+
+            for word in sentence.words:
+                if word.lemma in role_keywords:
+                    logger.debug(f"KURAL TETİKLENDİ: '{word.text}' (lemma: {word.lemma}) rol kelimesi bulundu.")
+                    
+                    # Basitleştirilmiş yaklaşım: Cümledeki PERSON ve ORGANIZATION varlıklarını bul
+                    # Eğer her ikisi de varsa, aralarında HAS_ROLE ilişkisi kur
+                    person_entities = [e for e in sent_entities if e['label'] == 'PERSON']
+                    org_entities = [e for e in sent_entities if e['label'] == 'ORGANIZATION']
+                    
+                    if person_entities and org_entities:
+                        # İlk kişi ve ilk kurum varlığını kullan
+                        person_entity = person_entities[0]
+                        org_entity = org_entities[0]
+                        
+                        logger.debug(f"KURAL ADAYLARI: Kişi='{person_entity['text']}', Kurum='{org_entity['text']}', Rol='{word.text}'")
+                        logger.info(f"** ANLAMSAL İLİŞKİ BULUNDU **: {person_entity['text']} -({word.text})-> {org_entity['text']}")
+                        
+                        semantic_relations.append({
+                            'entity1': person_entity['text'],
+                            'entity1_label': 'PERSON',
+                            'entity2': org_entity['text'],
+                            'entity2_label': 'ORGANIZATION',
+                            'relation_type': 'HAS_ROLE',
+                            'properties': {'role': word.text},
+                            'sentence': sentence.text,
+                        })
+                    else:
+                        logger.debug(f"Cümlede yeterli varlık yok. PERSON: {len(person_entities)}, ORGANIZATION: {len(org_entities)}")
+
+        return semantic_relations
+
+    def _find_entity_for_word(self, word, entities: List[Dict], target_label: str) -> Optional[Dict]:
+        """Bir Stanza kelimesini kapsayan doğru etiketteki varlığı bulur."""
+        for entity in entities:
+            if entity['label'] == target_label and word.text in entity['text']:
+                return entity
+        return None
     
     def _process_with_regex(self, text: str) -> Dict:
         """Regex ile metin işleme"""
@@ -373,22 +451,8 @@ class NLPProcessor:
                         relationships.append(relationship)
         
         # Duplicate'leri temizle
-        unique_entities = []
-        seen_entities = set()
-        for entity in entities:
-            entity_key = (entity['text'].lower(), entity['label'])
-            if entity_key not in seen_entities:
-                seen_entities.add(entity_key)
-                unique_entities.append(entity)
-        
-        unique_relationships = []
-        seen_relationships = set()
-        for rel in relationships:
-            rel_key = (rel['entity1'].lower(), rel['entity2'].lower(), rel['relation_type'])
-            if rel_key not in seen_relationships:
-                seen_relationships.add(rel_key)
-                unique_relationships.append(rel)
-        
+        unique_entities, unique_relationships = self._deduplicate(entities, relationships)
+
         result = {
             'entities': unique_entities,
             'relationships': unique_relationships,
@@ -401,13 +465,39 @@ class NLPProcessor:
         return result
 
 
+    def _deduplicate(self, entities: List[Dict], relationships: List[Dict]) -> Tuple[List[Dict], List[Dict]]:
+        """Varlık ve ilişki listelerindeki tekrarları kaldırır."""
+        unique_entities = []
+        seen_entities = set()
+        for entity in entities:
+            key = (entity['text'].lower(), entity['label'])
+            if key not in seen_entities:
+                seen_entities.add(key)
+                unique_entities.append(entity)
+
+        unique_relationships = []
+        seen_relationships = set()
+        for rel in relationships:
+            # İlişki yönünü normalleştir (alfabetik olarak sırala)
+            e1, e2 = sorted([rel['entity1'].lower(), rel['entity2'].lower()])
+            key = (e1, e2, rel['relation_type'])
+            if key not in seen_relationships:
+                seen_relationships.add(key)
+                unique_relationships.append(rel)
+
+        return unique_entities, unique_relationships
+
 # Test fonksiyonu
 if __name__ == "__main__":
+    # Stanza'yı test için etkinleştir
+    os.environ['USE_STANZA'] = 'true'
+    from config import USE_STANZA
+    
     processor = NLPProcessor()
     
     # Test metni
     test_text = """
-    Bursa Barosu Başkanı Ahmet Yılmaz, 15 Ocak 2024 tarihinde İstanbul'da düzenlenen 
+    Bursa Barosu Başkanı Av. Gürkan Altun, 15 Ocak 2024 tarihinde İstanbul'da düzenlenen 
     toplantıya katıldı. Toplantıda Adalet Bakanlığı temsilcileri de hazır bulundu. 
     Bursa Üniversitesi Hukuk Fakültesi Dekanı Prof. Dr. Mehmet Özkan da konuşma yaptı.
     """
@@ -420,7 +510,8 @@ if __name__ == "__main__":
     
     print("\n=== BULUNAN İLİŞKİLER ===")
     for rel in result['relationships']:
-        print(f"- {rel['entity1']} ({rel['entity1_label']}) -> {rel['relation_type']} -> {rel['entity2']} ({rel['entity2_label']})")
+        props = rel.get('properties', '')
+        print(f"- {rel['entity1']} -> {rel['relation_type']} {props} -> {rel['entity2']}")
     
     print(f"\nToplam cümle: {result['total_sentences']}")
     print(f"İşlenen cümle: {result['processed_sentences']}")

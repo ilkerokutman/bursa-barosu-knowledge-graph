@@ -1,9 +1,9 @@
 {
   "url": "http://bursabarosu.org.tr/tr/merkezler-genc-avukatlar-merkezi-1.html",
   "title": "BURSA BAROSU - Genç Avukatlar Merkezi",
-  "content": "ANA SAYFA Baro Merkezler Genç Avukatlar Merkezi Yönerge Yönetim Kurulu ve Üyeler PAYLAŞ Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:14.588572",
-  "processed_at": "2025-09-22T10:24:59.415731",
+  "content": "ANA SAYFA Baro Merkezler Genç Avukatlar Merkezi Yönerge Yönetim Kurulu ve Üyeler PAYLAŞ Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi Daha Fazlası",
+  "scraped_at": "2025-09-30T12:33:00.640901",
+  "processed_at": "2025-09-30T12:59:16.389574",
   "nlp_result": {
     "entities": [
       {
@@ -37,6 +37,12 @@
         "sentence": null
       },
       {
+        "text": "Genç Avukatlar Merkezi",
+        "label": "ORGANIZATION",
+        "sentence_idx": null,
+        "sentence": null
+      },
+      {
         "text": "Kadın Hakları Merkezi",
         "label": "ORGANIZATION",
         "sentence_idx": null,
@@ -46,7 +52,7 @@
         "text": "Avukat",
         "label": "LEGAL_TERM",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Genç Avukatlar Merkezi Yönerge Yönetim Kurulu ve Üyeler PAYLAŞ Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Genç Avukatlar Merkezi Yönerge Yönetim Kurulu ve Üyeler PAYLAŞ Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi Daha Fazlası"
       }
     ],
     "relationships": [],

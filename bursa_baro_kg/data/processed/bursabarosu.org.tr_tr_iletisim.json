@@ -1,13 +1,13 @@
 {
   "url": "https://bursabarosu.org.tr/tr/iletisim",
   "title": "BURSA BAROSU - İletişim",
-  "content": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-  "scraped_at": "2025-09-19T17:35:03.100001",
-  "processed_at": "2025-09-22T10:24:58.466328",
+  "content": "ANA SAYFA İletişim İletişim Bilgileri Banka Hesap Bilgileri Baronet Online İşlemler Belge Talebi - Aidat ödeme Rehber Bilgi Edinme Formu Sıkça Sorulan Sorular PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+  "scraped_at": "2025-09-30T10:06:34.351299",
+  "processed_at": "2025-09-30T12:59:00.882903",
   "nlp_result": {
     "entities": [
       {
-        "text": "Baronet Online İşlem",
+        "text": "Baronet Online",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null
@@ -25,19 +25,19 @@
         "sentence": null
       },
       {
-        "text": "Baro",
+        "text": "Dizi",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null
       },
       {
-        "text": "Bilgi Bankası",
+        "text": "Bar",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null
       },
       {
-        "text": "Merkezi",
+        "text": "Gündem Bilgi Bankası",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null

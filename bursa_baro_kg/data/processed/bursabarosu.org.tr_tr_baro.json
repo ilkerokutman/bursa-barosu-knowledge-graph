@@ -1,9 +1,9 @@
 {
   "url": "https://bursabarosu.org.tr/tr/baro",
   "title": "BURSA BAROSU - Baro",
-  "content": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:37.993200",
-  "processed_at": "2025-09-22T10:24:46.867522",
+  "content": "ANA SAYFA Baro Tarihçe Başkan Yönetim Kurulu Disiplin Kurulu Denetleme Kurulu Türkiye Barolar Birliği Delegeleri İlçe Temsilcilikleri Bursa Barosu Personeli Merkezler Komisyonlar Servisler Aramızdan Ayrılanlar Baro Meclisi Basın Kiti PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+  "scraped_at": "2025-09-30T11:55:27.838759",
+  "processed_at": "2025-09-30T12:57:07.482001",
   "nlp_result": {
     "entities": [
       {
@@ -37,13 +37,7 @@
         "sentence": null
       },
       {
-        "text": "Kit",
-        "label": "ORGANIZATION",
-        "sentence_idx": null,
-        "sentence": null
-      },
-      {
-        "text": "Bilgi Bankası",
+        "text": "Bankası",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null

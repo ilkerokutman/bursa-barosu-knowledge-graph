@@ -1,9 +1,9 @@
 {
   "url": "https://bursabarosu.org.tr/tr/servisler",
   "title": "BURSA BAROSU - Servisler",
-  "content": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:30.583113",
-  "processed_at": "2025-09-22T10:25:02.663111",
+  "content": "ANA SAYFA Baro Servisler CMK Servisi Adli Yardım Uzlaşma PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+  "scraped_at": "2025-09-30T08:47:34.888813",
+  "processed_at": "2025-09-30T12:59:26.761204",
   "nlp_result": {
     "entities": [
       {
@@ -25,7 +25,7 @@
         "sentence": null
       },
       {
-        "text": "Baro",
+        "text": "Bar",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null
@@ -37,7 +37,7 @@
         "sentence": null
       },
       {
-        "text": "Merkezi",
+        "text": "İlan",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null

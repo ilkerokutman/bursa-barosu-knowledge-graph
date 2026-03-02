@@ -195,7 +195,7 @@ class GraphBuilder:
             logger.error(f"Varlık düğümü oluşturma hatası: {e}")
             return False
     
-    def create_relationship(self, entity1: Dict, entity2: Dict, relation_type: str, document_url: str = None) -> bool:
+    def create_relationship(self, entity1: Dict, entity2: Dict, relation_type: str, document_url: str = None, properties: Dict = None) -> bool:
         """
         İki varlık arasında ilişki oluştur
         
@@ -203,7 +203,8 @@ class GraphBuilder:
             entity1 (Dict): İlk varlık
             entity2 (Dict): İkinci varlık  
             relation_type (str): İlişki türü
-            document_url (str): İlişkinin bulunduğu doküman URL'i
+            document_url (str, optional): İlişkinin bulunduğu doküman URL'i.
+            properties (Dict, optional): İlişkiye eklenecek ek özellikler.
             
         Returns:
             bool: Başarı durumu
@@ -216,22 +217,36 @@ class GraphBuilder:
             e1_key = make_key(entity1_name)
             e2_key = make_key(entity2_name)
             
+            params = {
+                'e1_key': e1_key,
+                'e2_key': e2_key,
+                'document_url': document_url
+            }
+
             with self.driver.session() as session:
+                # SET ifadesini dinamik olarak oluştur
+                set_clauses = [
+                    "r.updated_at = datetime()",
+                    "r.strength = COALESCE(r.strength, 0) + 1",
+                    "r.document_url = $document_url"
+                ]
+                if properties:
+                    for key, value in properties.items():
+                        param_name = f"prop_{key}"
+                        set_clauses.append(f"r.{key} = ${param_name}")
+                        params[param_name] = value
+
+                set_query_part = ", ".join(set_clauses)
+
                 query = f"""
                 MATCH (e1:{entity1_label} {{normalized_key: $e1_key}})
                 MATCH (e2:{entity2_label} {{normalized_key: $e2_key}})
                 MERGE (e1)-[r:{relation_type}]->(e2)
-                SET r.updated_at = datetime(),
-                    r.strength = COALESCE(r.strength, 0) + 1,
-                    r.document_url = $document_url
+                SET {set_query_part}
                 RETURN r
                 """
                 
-                result = session.run(query, {
-                    'e1_key': e1_key,
-                    'e2_key': e2_key,
-                    'document_url': document_url
-                })
+                result = session.run(query, params)
                 
                 if result.single():
                     logger.debug(f"İlişki oluşturuldu: {entity1_name} -{relation_type}-> {entity2_name}")

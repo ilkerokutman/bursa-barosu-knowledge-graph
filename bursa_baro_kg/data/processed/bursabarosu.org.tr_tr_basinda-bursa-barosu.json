@@ -1,9 +1,9 @@
 {
   "url": "https://bursabarosu.org.tr/tr/basinda-bursa-barosu",
   "title": "BURSA BAROSU - Basında Bursa Barosu",
-  "content": "ANA SAYFA Gündem Basında Bursa Barosu Dijital Basında Bursa Barosu Yazılı Basında Bursa Barosu PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:39.222233",
-  "processed_at": "2025-09-22T10:24:49.283536",
+  "content": "ANA SAYFA Gündem Basında Bursa Barosu Dijital Basında Bursa Barosu Yazılı Basında Bursa Barosu PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları Duyurular Haberler Daha Fazlası",
+  "scraped_at": "2025-09-30T10:36:45.444901",
+  "processed_at": "2025-09-30T12:57:35.505934",
   "nlp_result": {
     "entities": [
       {
@@ -14,12 +14,6 @@
       },
       {
         "text": "Baro Medya",
-        "label": "ORGANIZATION",
-        "sentence_idx": null,
-        "sentence": null
-      },
-      {
-        "text": "TBB",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null

@@ -1,9 +1,9 @@
 {
   "url": "https://bursabarosu.org.tr/tr/gundem",
   "title": "BURSA BAROSU - Gündem",
-  "content": "ANA SAYFA Gündem Haberler Haberler, Haber Arşivi ve İlgili Haber Fotografları Duyurular Bursa Barosu Duyuruları, Duyuru Arşivi ve Görseller TBB Duyuruları Türkiye Barolar Birliği Duyuruları Basın Açıklamaları Basın Açıklamaları, Basın Açıklamaları Arşivi ve İlgili Fotograflar Basında Bursa Barosu Dijital ve Yazılı Basında Yer Alan Bursa Barosu Haberleri Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Sosyal Sorumluluk Çalışmaları PAYLAŞ Ana Dizin Baro Etkinlikler Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:23.714915",
-  "processed_at": "2025-09-22T10:24:56.101399",
+  "content": "ANA SAYFA Gündem Haberler Haberler, Haber Arşivi ve İlgili Haber Fotografları Duyurular Bursa Barosu Duyuruları, Duyuru Arşivi ve Görseller TBB Duyuruları Türkiye Barolar Birliği Duyuruları Basın Açıklamaları Basın Açıklamaları, Basın Açıklamaları Arşivi ve İlgili Fotograflar Basında Bursa Barosu Dijital ve Yazılı Basında Yer Alan Bursa Barosu Haberleri Baro Medya Baro TV, Bursa Barosu Dergileri, E-bültenleri ve Yayınlar Sosyal Sorumluluk Çalışmaları PAYLAŞ Ana Dizin Baro Etkinlikler Gündem Bilgi Bankası İletişim İlan Merkezi Daha Fazlası",
+  "scraped_at": "2025-09-30T11:35:18.849883",
+  "processed_at": "2025-09-30T12:58:41.023089",
   "nlp_result": {
     "entities": [
       {
@@ -37,13 +37,19 @@
         "sentence": null
       },
       {
-        "text": "##o",
+        "text": "Gündem Bilgi Bankası",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null
       },
       {
-        "text": "Bilgi Bankası",
+        "text": "İletişim",
+        "label": "ORGANIZATION",
+        "sentence_idx": null,
+        "sentence": null
+      },
+      {
+        "text": "Merkezi",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null

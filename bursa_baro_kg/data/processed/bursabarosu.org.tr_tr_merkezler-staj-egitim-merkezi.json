@@ -1,9 +1,9 @@
 {
   "url": "https://bursabarosu.org.tr/tr/merkezler-staj-egitim-merkezi",
   "title": "BURSA BAROSU - Staj Eğitim Merkezi",
-  "content": "ANA SAYFA Baro Merkezler Staj Eğitim Merkezi Duyurular Tanıtım ve Amaç Staj Yürütme Kurulu Staj İşlemleri Ruhsat İşlemleri Stajyer Listesi Ders Programı Farazi Dava ve Duruşma Çalışması Yönerge PAYLAŞ Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:54.037442",
-  "processed_at": "2025-09-22T10:24:59.933223",
+  "content": "ANA SAYFA Baro Merkezler Staj Eğitim Merkezi Duyurular Tanıtım ve Amaç Staj Yürütme Kurulu Staj İşlemleri Ruhsat İşlemleri Stajyer Listesi Ders Programı Farazi Dava ve Duruşma Çalışması Yönerge PAYLAŞ Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi Daha Fazlası",
+  "scraped_at": "2025-09-30T10:36:44.057646",
+  "processed_at": "2025-09-30T12:59:19.669403",
   "nlp_result": {
     "entities": [
       {
@@ -19,7 +19,7 @@
         "sentence": null
       },
       {
-        "text": "Yürütme Kurulu",
+        "text": "Yürütme",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null
@@ -31,7 +31,13 @@
         "sentence": null
       },
       {
-        "text": "Farazi Dava ve Duruşma Çalışması",
+        "text": "Farazi Dava ve Duruş",
+        "label": "ORGANIZATION",
+        "sentence_idx": null,
+        "sentence": null
+      },
+      {
+        "text": "Çalışması",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null
@@ -49,7 +55,13 @@
         "sentence": null
       },
       {
-        "text": "Çocuk Hakları Merkezi Eğitim Merkezi",
+        "text": "Çocuk Hakları Merkezi",
+        "label": "ORGANIZATION",
+        "sentence_idx": null,
+        "sentence": null
+      },
+      {
+        "text": "Genç Avukatlar Merkezi",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null
@@ -64,13 +76,13 @@
         "text": "Avukat",
         "label": "LEGAL_TERM",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Staj Eğitim Merkezi Duyurular Tanıtım ve Amaç Staj Yürütme Kurulu Staj İşlemleri Ruhsat İşlemleri Stajyer Listesi Ders Programı Farazi Dava ve Duruşma Çalışması Yönerge PAYLAŞ Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Staj Eğitim Merkezi Duyurular Tanıtım ve Amaç Staj Yürütme Kurulu Staj İşlemleri Ruhsat İşlemleri Stajyer Listesi Ders Programı Farazi Dava ve Duruşma Çalışması Yönerge PAYLAŞ Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi Daha Fazlası"
       },
       {
         "text": "Dava",
         "label": "LEGAL_TERM",
         "sentence_idx": 0,
-        "sentence": "ANA SAYFA Baro Merkezler Staj Eğitim Merkezi Duyurular Tanıtım ve Amaç Staj Yürütme Kurulu Staj İşlemleri Ruhsat İşlemleri Stajyer Listesi Ders Programı Farazi Dava ve Duruşma Çalışması Yönerge PAYLAŞ Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Eğitim Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi Daha Fazlası"
+        "sentence": "ANA SAYFA Baro Merkezler Staj Eğitim Merkezi Duyurular Tanıtım ve Amaç Staj Yürütme Kurulu Staj İşlemleri Ruhsat İşlemleri Stajyer Listesi Ders Programı Farazi Dava ve Duruşma Çalışması Yönerge PAYLAŞ Merkezler Avukat Hakları Merkezi CMK Eğitim ve Koordinasyon Merkezi Çocuk Hakları Merkezi Genç Avukatlar Merkezi Kadın Hakları Merkezi Staj Eğitim Merkezi Daha Fazlası"
       }
     ],
     "relationships": [],

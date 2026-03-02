@@ -1,11 +1,17 @@
 {
   "url": "https://bursabarosu.org.tr/tr/duyurular",
   "title": "BURSA BAROSU - Duyurular",
-  "content": "ANA SAYFA Gündem Duyurular KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA KONFERANS | KİRA HUKUKU 5 Temmuz 2025 - 13:30 - BAOB Ortak Salon DUYURU KONFERANS KONFERANS | İflas İdare Memurluğu ve Tasfiye Uygulamalarında Karşılaşılan Sorunlar 21.06.2025 | 13:00-17:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS KONFERANS Oto Sigortalarında Yargıtay Kararları Işığında Güncel Gelişmeler 14.06.2025 | 10:00 | BAM KONFERANS SALONU DUYURU KONFERANS « 1 2 3 4 » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları TBB Duyuruları Duyurular Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:34.186984",
-  "processed_at": "2025-09-22T10:24:51.531243",
+  "content": "ANA SAYFA Gündem Duyurular KONFERANS \"Cebri İcra Kanun Taslağı Takip ve İflas Hukuku Bağlamında Yenilikler\" 04.10.2025 Cumartesi | 12:30-16:45 | Yer: BAOB Av. Özgür Aksoy Konferans Salonu DUYURU KONFERANS TBB ile Ankara Üniversitesi TÖMER arasında yapılan indirim protokolü. DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ... » PAYLAŞ Gündem Sosyal Sorumluluk Çalışmaları Baro Medya Basında Bursa Barosu Basın Açıklamaları Duyurular Haberler Daha Fazlası",
+  "scraped_at": "2025-09-30T08:55:03.967299",
+  "processed_at": "2025-09-30T12:57:46.768116",
   "nlp_result": {
     "entities": [
+      {
+        "text": "Cebri İcra Kanun Taslağı Takip ve İflas Hukuku",
+        "label": "ORGANIZATION",
+        "sentence_idx": null,
+        "sentence": null
+      },
       {
         "text": "BAOB",
         "label": "ORGANIZATION",
@@ -21,6 +27,24 @@
       {
         "text": "Özgür Aksoy",
         "label": "PERSON",
+        "sentence_idx": null,
+        "sentence": null
+      },
+      {
+        "text": "TBB",
+        "label": "ORGANIZATION",
+        "sentence_idx": null,
+        "sentence": null
+      },
+      {
+        "text": "Ankara Üniversitesi TÖMER",
+        "label": "ORGANIZATION",
+        "sentence_idx": null,
+        "sentence": null
+      },
+      {
+        "text": "Balıkesir Üniversitesi",
+        "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null
       },
@@ -49,13 +73,7 @@
         "sentence": null
       },
       {
-        "text": "##25",
-        "label": "ORGANIZATION",
-        "sentence_idx": null,
-        "sentence": null
-      },
-      {
-        "text": "Cihangir Pub Podyump",
+        "text": "Cihangir Pub Podyumpark",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null
@@ -73,7 +91,7 @@
         "sentence": null
       },
       {
-        "text": "##MUZ",
+        "text": "##M",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null
@@ -85,43 +103,13 @@
         "sentence": null
       },
       {
-        "text": "AV. ÖZGÜR AKSOY",
-        "label": "PERSON",
-        "sentence_idx": null,
-        "sentence": null
-      },
-      {
         "text": "CENGİZ GÖRAL",
         "label": "PERSON",
         "sentence_idx": null,
         "sentence": null
       },
       {
-        "text": "KİRA HUKUK",
-        "label": "ORGANIZATION",
-        "sentence_idx": null,
-        "sentence": null
-      },
-      {
-        "text": "İflas İdare Memurluğu ve Tasfiye",
-        "label": "ORGANIZATION",
-        "sentence_idx": null,
-        "sentence": null
-      },
-      {
-        "text": "Oto Sigorta",
-        "label": "ORGANIZATION",
-        "sentence_idx": null,
-        "sentence": null
-      },
-      {
-        "text": "Yargıtay",
-        "label": "ORGANIZATION",
-        "sentence_idx": null,
-        "sentence": null
-      },
-      {
-        "text": "BAM",
+        "text": "Sorumluluk",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null
@@ -133,54 +121,60 @@
         "sentence": null
       },
       {
-        "text": "TBB",
-        "label": "ORGANIZATION",
-        "sentence_idx": null,
-        "sentence": null
-      },
-      {
         "text": "18 Temmuz 2025",
         "label": "DATE",
-        "sentence_idx": 6,
+        "sentence_idx": 10,
         "sentence": "ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20"
       },
       {
         "text": "7 TEMMUZ 2025",
         "label": "DATE",
-        "sentence_idx": 7,
+        "sentence_idx": 11,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV"
       },
       {
         "text": "Mahkemesi",
         "label": "LEGAL_TERM",
-        "sentence_idx": 7,
+        "sentence_idx": 11,
         "sentence": "00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV"
-      },
-      {
-        "text": "5 Temmuz 2025",
-        "label": "DATE",
-        "sentence_idx": 9,
-        "sentence": "CENGİZ GÖRAL anısına DUYURU YARIŞMA KONFERANS | KİRA HUKUKU 5 Temmuz 2025 - 13:30 - BAOB Ortak Salon DUYURU KONFERANS KONFERANS | İflas İdare Memurluğu ve Tasfiye Uygulamalarında Karşılaşılan Sorunlar 21"
       }
     ],
     "relationships": [
       {
-        "entity1": "Özgür Aksoy",
-        "entity1_label": "PERSON",
-        "entity2": "SPOR HUKUK",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31",
-        "sentence_idx": 3
-      },
-      {
-        "entity1": "SPOR HUKUK",
+        "entity1": ".",
         "entity1_label": "ORGANIZATION",
         "entity2": "Özgür Aksoy",
         "entity2_label": "PERSON",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31",
-        "sentence_idx": 3
+        "sentence": "Özgür Aksoy Konferans Salonu DUYURU KONFERANS TBB ile Ankara Üniversitesi TÖMER arasında yapılan indirim protokolü.",
+        "sentence_idx": 1
+      },
+      {
+        "entity1": "Özgür Aksoy",
+        "entity1_label": "PERSON",
+        "entity2": "TBB",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "sentence": "Özgür Aksoy Konferans Salonu DUYURU KONFERANS TBB ile Ankara Üniversitesi TÖMER arasında yapılan indirim protokolü.",
+        "sentence_idx": 1
+      },
+      {
+        "entity1": "Özgür Aksoy",
+        "entity1_label": "PERSON",
+        "entity2": "Ankara Üniversitesi TÖMER",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "sentence": "Özgür Aksoy Konferans Salonu DUYURU KONFERANS TBB ile Ankara Üniversitesi TÖMER arasında yapılan indirim protokolü.",
+        "sentence_idx": 1
+      },
+      {
+        "entity1": "BAOB",
+        "entity1_label": "ORGANIZATION",
+        "entity2": "Özgür Aksoy",
+        "entity2_label": "PERSON",
+        "relation_type": "MENTIONED_WITH",
+        "sentence": "DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ...",
+        "sentence_idx": 2
       },
       {
         "entity1": "BAOB",
@@ -188,56 +182,146 @@
         "entity2": "CENGİZ GÖRAL",
         "entity2_label": "PERSON",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "CENGİZ GÖRAL anısına DUYURU YARIŞMA KONFERANS | KİRA HUKUKU 5 Temmuz 2025 - 13:30 - BAOB Ortak Salon DUYURU KONFERANS KONFERANS | İflas İdare Memurluğu ve Tasfiye Uygulamalarında Karşılaşılan Sorunlar 21",
-        "sentence_idx": 9
+        "sentence": "DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ...",
+        "sentence_idx": 2
       },
       {
-        "entity1": "CENGİZ GÖRAL",
-        "entity1_label": "PERSON",
-        "entity2": "KİRA HUKUK",
-        "entity2_label": "ORGANIZATION",
+        "entity1": ".",
+        "entity1_label": "ORGANIZATION",
+        "entity2": "CENGİZ GÖRAL",
+        "entity2_label": "PERSON",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "CENGİZ GÖRAL anısına DUYURU YARIŞMA KONFERANS | KİRA HUKUKU 5 Temmuz 2025 - 13:30 - BAOB Ortak Salon DUYURU KONFERANS KONFERANS | İflas İdare Memurluğu ve Tasfiye Uygulamalarında Karşılaşılan Sorunlar 21",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "CENGİZ GÖRAL",
-        "entity1_label": "PERSON",
-        "entity2": "BAOB",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "CENGİZ GÖRAL anısına DUYURU YARIŞMA KONFERANS | KİRA HUKUKU 5 Temmuz 2025 - 13:30 - BAOB Ortak Salon DUYURU KONFERANS KONFERANS | İflas İdare Memurluğu ve Tasfiye Uygulamalarında Karşılaşılan Sorunlar 21",
-        "sentence_idx": 9
-      },
-      {
-        "entity1": "CENGİZ GÖRAL",
-        "entity1_label": "PERSON",
-        "entity2": "İflas İdare Memurluğu ve Tasfiye",
-        "entity2_label": "ORGANIZATION",
-        "relation_type": "MENTIONED_WITH",
-        "sentence": "CENGİZ GÖRAL anısına DUYURU YARIŞMA KONFERANS | KİRA HUKUKU 5 Temmuz 2025 - 13:30 - BAOB Ortak Salon DUYURU KONFERANS KONFERANS | İflas İdare Memurluğu ve Tasfiye Uygulamalarında Karşılaşılan Sorunlar 21",
-        "sentence_idx": 9
+        "sentence": "DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ...",
+        "sentence_idx": 2
       },
       {
         "entity1": "Özgür Aksoy",
         "entity1_label": "PERSON",
-        "entity2": "Oto Sigorta",
+        "entity2": "Balıkesir Üniversitesi",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "Özgür Aksoy Konferans Salonu DUYURU KONFERANS KONFERANS Oto Sigortalarında Yargıtay Kararları Işığında Güncel Gelişmeler 14",
-        "sentence_idx": 12
+        "sentence": "DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ...",
+        "sentence_idx": 2
       },
       {
         "entity1": "Özgür Aksoy",
         "entity1_label": "PERSON",
-        "entity2": "Yargıtay",
+        "entity2": "SPOR HUKUK",
         "entity2_label": "ORGANIZATION",
         "relation_type": "MENTIONED_WITH",
-        "sentence": "Özgür Aksoy Konferans Salonu DUYURU KONFERANS KONFERANS Oto Sigortalarında Yargıtay Kararları Işığında Güncel Gelişmeler 14",
-        "sentence_idx": 12
+        "sentence": "DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ...",
+        "sentence_idx": 2
+      },
+      {
+        "entity1": "Özgür Aksoy",
+        "entity1_label": "PERSON",
+        "entity2": "BURSA BAROSU",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "sentence": "DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ...",
+        "sentence_idx": 2
+      },
+      {
+        "entity1": "Özgür Aksoy",
+        "entity1_label": "PERSON",
+        "entity2": "Cihangir Pub Podyumpark",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "sentence": "DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ...",
+        "sentence_idx": 2
+      },
+      {
+        "entity1": "Özgür Aksoy",
+        "entity1_label": "PERSON",
+        "entity2": "BURSA BAROSU & İSTANBUL TAHK",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "sentence": "DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ...",
+        "sentence_idx": 2
+      },
+      {
+        "entity1": "Özgür Aksoy",
+        "entity1_label": "PERSON",
+        "entity2": "MERKEZ",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "sentence": "DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ...",
+        "sentence_idx": 2
+      },
+      {
+        "entity1": "Özgür Aksoy",
+        "entity1_label": "PERSON",
+        "entity2": "Bölge Adliye Mahkemesi Konferans",
+        "entity2_label": "ORGANIZATION",
+        "relation_type": "MENTIONED_WITH",
+        "sentence": "DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ...",
+        "sentence_idx": 2
+      },
+      {
+        "entity1": "Balıkesir Üniversitesi",
+        "entity1_label": "ORGANIZATION",
+        "entity2": "CENGİZ GÖRAL",
+        "entity2_label": "PERSON",
+        "relation_type": "MENTIONED_WITH",
+        "sentence": "DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ...",
+        "sentence_idx": 2
+      },
+      {
+        "entity1": "SPOR HUKUK",
+        "entity1_label": "ORGANIZATION",
+        "entity2": "CENGİZ GÖRAL",
+        "entity2_label": "PERSON",
+        "relation_type": "MENTIONED_WITH",
+        "sentence": "DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ...",
+        "sentence_idx": 2
+      },
+      {
+        "entity1": "BURSA BAROSU",
+        "entity1_label": "ORGANIZATION",
+        "entity2": "CENGİZ GÖRAL",
+        "entity2_label": "PERSON",
+        "relation_type": "MENTIONED_WITH",
+        "sentence": "DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ...",
+        "sentence_idx": 2
+      },
+      {
+        "entity1": "Cihangir Pub Podyumpark",
+        "entity1_label": "ORGANIZATION",
+        "entity2": "CENGİZ GÖRAL",
+        "entity2_label": "PERSON",
+        "relation_type": "MENTIONED_WITH",
+        "sentence": "DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ...",
+        "sentence_idx": 2
+      },
+      {
+        "entity1": "BURSA BAROSU & İSTANBUL TAHK",
+        "entity1_label": "ORGANIZATION",
+        "entity2": "CENGİZ GÖRAL",
+        "entity2_label": "PERSON",
+        "relation_type": "MENTIONED_WITH",
+        "sentence": "DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ...",
+        "sentence_idx": 2
+      },
+      {
+        "entity1": "MERKEZ",
+        "entity1_label": "ORGANIZATION",
+        "entity2": "CENGİZ GÖRAL",
+        "entity2_label": "PERSON",
+        "relation_type": "MENTIONED_WITH",
+        "sentence": "DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ...",
+        "sentence_idx": 2
+      },
+      {
+        "entity1": "Bölge Adliye Mahkemesi Konferans",
+        "entity1_label": "ORGANIZATION",
+        "entity2": "CENGİZ GÖRAL",
+        "entity2_label": "PERSON",
+        "relation_type": "MENTIONED_WITH",
+        "sentence": "DUYURU Balıkesir Üniversitesi Rektörlüğünün İSALAJ-2026 Sempozyum Daveti DUYURU KONFERANS: \"Dilekçe Yazma Teknikleri\" 23.08.2025 | 12:00-15:00 | BAOB Av.Özgür Aksoy Konferans Salonu DUYURU KONFERANS SPOR HUKUKUNDA AVUKATLIK 31.07.2025-18:00-BAOB AV.ÖZGÜR AKSOY KONFERANS SALONU DUYURU BİRİLİKİŞİLİK ALT UZMANLIK EĞİTİMLERİ BURSA BAROSU - ULUSEM İŞBİRLİĞİ İLE DUYURU EĞİTİM YAZ PARTİSİ 18 Temmuz 2025 Cuma - Saat:20.00 - Cihangir Pub Podyumpark DUYURU TAHKİM GÜNÜ | BURSA BAROSU & İSTANBUL TAHKİM MERKEZİ (ISTAC) 7 TEMMUZ 2025 PAZARTESİ | 14:00-16:00 Bölge Adliye Mahkemesi Konferans Salonu DUYURU ŞİİR YARIŞMASI - 2025 AV.ÖZGÜR AKSOY anısına DUYURU YARIŞMA MAKALE YARIŞMASI - 2025 AV.CENGİZ GÖRAL anısına DUYURU YARIŞMA « 1 2 3 4 ...",
+        "sentence_idx": 2
       }
     ],
-    "total_sentences": 15,
-    "processed_sentences": 11
+    "total_sentences": 4,
+    "processed_sentences": 4
   }
 }

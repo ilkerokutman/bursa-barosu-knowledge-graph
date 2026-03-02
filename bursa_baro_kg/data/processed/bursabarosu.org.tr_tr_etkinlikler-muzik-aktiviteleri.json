@@ -1,9 +1,9 @@
 {
   "url": "https://bursabarosu.org.tr/tr/etkinlikler-muzik-aktiviteleri",
   "title": "BURSA BAROSU - Müzik Aktiviteleri",
-  "content": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Tiyatro Advocato Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
-  "scraped_at": "2025-09-19T17:34:31.729096",
-  "processed_at": "2025-09-22T10:24:52.843404",
+  "content": "ANA SAYFA Etkinlikler Müzik Aktiviteleri Türk Müziği Topluluğu Çalışmaları Türk Halk Müziği Topluluğu Çalışmaları Bursa Baro Orkestrası PAYLAŞ Etkinlikler Eğitim Merkezi Müzik Aktiviteleri Spor Aktiviteleri Ruhsat Törenleri Söyleşiler Daha Fazlası",
+  "scraped_at": "2025-09-30T09:58:48.782124",
+  "processed_at": "2025-09-30T12:57:56.766825",
   "nlp_result": {
     "entities": [
       {
@@ -25,7 +25,13 @@
         "sentence": null
       },
       {
-        "text": "Tiyatro Advocato Müzik Aktiv",
+        "text": "Eğitim Merkezi",
+        "label": "ORGANIZATION",
+        "sentence_idx": null,
+        "sentence": null
+      },
+      {
+        "text": "Ak",
         "label": "ORGANIZATION",
         "sentence_idx": null,
         "sentence": null

@@ -217,7 +217,8 @@ class BursaBaroKnowledgeGraph:
                         entity1, 
                         entity2, 
                         relationship['relation_type'],
-                        processed_data['url']
+                        document_url=processed_data['url'],
+                        properties=relationship.get('properties')
                     )
                 
                 graph_count += 1
